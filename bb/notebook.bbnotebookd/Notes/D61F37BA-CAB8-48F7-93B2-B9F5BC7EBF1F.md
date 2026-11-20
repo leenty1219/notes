@@ -1,123 +1,55 @@
-                                                                                                                                                                                                                                                                              
-┌────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐  
-│ 点 │ 需求                                                                                                               │ 代码位置                                                                                                                                       │  
-├────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤  
-│ A  │ 数据导入功能权限校验。无权限时 toast「暂无导入权限,请联系账本管理员」。                                            │ SCPermissionManager.queryDataImportEntryPermission(码 10000102),在 SCSettingContentViewController.m 和 SCSettingCardTableViewCell.m 点击处调用 │  
-├────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤  
-│ B  │ 记账新增权限校验。点击上传时即时查询,无权限则 toast 拦截,AI 导入因此整批阻断,且发生在权益校验之前,不消耗限免次数。 │ SCDataImportControllerV2.handleUploadFile                                                                                                      │  
-├────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤  
-│ C  │ AI 导入部分成功反馈:提示条、结果弹窗、导入失败明细页,以及 import_record_num 等三个条数字段。                       │ SCImportAIResultController、SCImportAIFailureController、SCDataImportModelV2                                                                   │  
-└────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘  
+ A. 本次新增代码的问题(建议修改)
 
+ Standards 硬违规
+ 1. SCImportParseResultController.swift 新增的两行超过 120 字符:
+     - hasUnselectedRequiredCategory 的首个 guard,约 L231。
+     - if model.ruleConfigType.isRecognitionEditable, let accountList = ...。
+ 2. 魔法数字:
+     - scopeTipView 里的 layoutMargins 取值 16。
+     - SCImportAIResultController.swift:143 的 .offset(4)。
+ 3. SCImportAIResultController.swift:215 渐变色直接写了 "#F1B47E" 和 "#EBA05E",没用现成的 ._eba05e。
+ 4. SCImportAIFailureController.swift:23-31 在 init 里订阅 $errorMessage,并且先用空 onBack 创建 rootView,再替换。
+ 5. 新增业务判断缺单测,违反 design-rules.md §1.3:
+     - queryHasRestrictedVisibility 的异步路径,包括失败时按"不受限"处理。
+     - hasUnselectedRequiredCategory、pendingAccounts、canCreate。
+ 6. 线程:SCImportTransactionsController.swift:319 在回调里自己 DispatchQueue.main.async。design-rules.md §1.1 要求由 ViewModel 切主线程。
 
-## 1.本次需求重点(目标)：
-	* 1.数据导入权限支持独立配置，不与记账权限开关联动。
-	* 2.角色有数据导入权限时，可进行通用导入(微信/支付宝/随手记)和 AI 导入。
-	* 3.实际导入时，以记账权限(新建/修改/删除/查看)及其基础资料范围控制可创建的数据。
-	* 4.AI 导入在范围受限时按单条流水降级，不因少量异常导致整批失败。
-## 2.权限设置
-	权限设置属于H5范畴，App咱不考虑
-## 3.导入前校验
-	1.从账本设置页面点击‘数据导入’要校验当前用户是否有数据导入权限，如果有就进入数据导入页面，如果没有toast提示：“暂无导入权限，请联系账本管理员”
-	2.进入数据导入页面，点击‘上传文件’按钮，要查询当前用户是否有流水新增权限，有就继续执行导入步骤，没有就toast提示：“暂无新增流水权限，无法导入\n请联系账本管理员”
-## 4.导入中校验
-	1.AI导入服务端会返回成功m条，失败n条，失败支持跳转到失败界面。
-			2.普通导入（微信/支付宝/随手记）服务端会告知我们当前用户是否可以新增支出分类/是否可以新增收入分类/是否可以新增成员/是否可以新增项目.....,如果当前用户有了某种权限，就允许使用服务端返回的预设类别。比如服务端在支出分类中智能识别到一个新增分类‘A’，如果当前用户有新增分类的权限，那么就允许用户直接下一步以及点击支出分类去重新匹配时直接确定（类似放弃转换到现有分类）。如果用户没有新增权限，那么就必须使用现有权限，下一步就不能点击，必须去支出分类中匹配现有分类，不能使用服务端新增的智能分类
-	上面举例的支出分类它是必填项，所以不允许下一步。如果是项目就允许下一步。必填项是：支出分类&收入分类&账户
-	
-	前面的前提是服务端rule_config_type == 1代表当前用户有这个选择的权限，如果rule_config_type == 3，那么用户就没有修改识别的分类权限。也没有下一步按钮，下一步按钮是‘确定导入’，只能直接导入
-	
+ 判断项和异味
+ - Feature Envy。 hasUnselectedRequiredCategory、pendingAccounts、canCreate 在 VC 里读 dataPermission 做业务判断,按 design-rules.md §1.2 应下沉到 ViewModel 或 Model。
+ - 重复判断。 ruleConfigType.isRecognitionEditable 在同一文件出现至少 4 次。
+ - Duplicated Code。 ItemSnapshot 的 init 和 restore 逐字段复制。
+ - Repeated Switches。 canCreate(_:permission:) 与 displayName 的判断都按 ResultType 分支。
+ - Primitive Obsession。 SCImportAIResultSummary 的条数全是 String,还带 "0" 兜底。
+ - SCImportAIResultController.present(...) 同时负责构造 VC、绑定回调和 push。
+ - SCPermissionCodeDataImportFeature(10000102)与已有的 SCPermissionCodeDataImport(10000209)名字相近,容易用错。
+ - 内存与时序:
+     - SCSettingContentViewController.m 的 block 直接用了 self,建议 weak。
+     - SCSettingCardTableViewCell.m 在异步回调里才取 topViewController。
+     - 权限回调是否在主线程,需要确认。
 
-## 5.导入后权限
-	1.点击‘导入记录’不需要权限限制，当前服务端已经限制可见范围。
-	2.点击AI导入记录，弹起导入结果可再次查看导入明细。
-	3.在导入明细页面右上角的‘批量编辑’和单击流水去编辑前要查看当前用户数据导入编辑权限：
-		如果权限为修改所有流水，那么和线上保持一致去编辑。
-		如果权限为仅修改自己创建的流水，点击其他人的导入记录要toast错误提示:数据权限不足
-		如果权限为自定义范围，编辑无权限的流水同样提示：数据权限不足
-	这里主要是在流水编辑和批量编辑页面做处理。
+ 安全
+ - 低危:queryIsAuthorizedWithCode: 注释写"不读缓存、失败按无权限处理",但底层 tryCacheIfRespondErrorGET 在请求失败时会返回磁盘缓存,与注释不符。这是新增代码引出的问题。
 
+ Spec(Confluence 对照):上一条列出的 5 项(第 1 至第 5 项),加上这几项:
+ - 失败数大于 0 且成功数为 0 时,标题与弹窗不一致。
+ - 首页终态提示条是否被清除。
+ - 重选分类后一级 code 可能为 nil。
+ - 范围蔓延:提交 54f7240ee1、c487cebb69、2f41c021c8。
 
+ B. 历史遗留问题(由你确认是否修改)
 
+ 1. SCImportTransactionsController.swift 共 937 行,SCImportParseResultController.swift 共 620 行,都超过 lint-swift.md 的 400 行上限。本分支又在里面增加了行数。
+ 2. SCImportDataUploadingCell.swift:157,160 和 SCDataImportModelV2.swift:164 有 print,不在本次 diff 内。
+ 3. SCSettingContentViewController.m:1394 有 #if defined(DEBUG) 历史代码。
+ 4. 权限请求走 tryCacheIfRespondErrorGET,失败时回退磁盘缓存。这是 RESTClient+SCTryCacheWhenNoNetwork.m 的既有行为,会让所有"即时"权限查询在失败时用缓存。
+ 5. 权限判断依赖 queryPermissionsWithPermissionCode: 的回调线程,既有调用方有的自己切主线程,有的没有。
+ 6. SCDataImportModelV2.swift 里 SCDataImportParseResultImportNumRespVo 等既有 Codable 模型是否都要兼容字符串型数字。本次只给新增字段加了兼容。
 
- 二、未完成或缺失
+ 待你定的优先项
 
- 1. rule_config_type == 3 完全没有处理。 模型里解码了 ruleConfigType，但没有任何业务代码读它。需求要求：为 3 时不能改识别的分类，没有「下一步」，按钮是「确定导入」，只能直接导入。目前预览页仍可进入分类页修改。这是 4.2 里最明确的一项缺失。
- 2. 5.2「点击 AI 导入记录，弹起导入结果」没有做。 弹窗只在导入页的 uploadSuccess 状态触发。SCImportDataRecordsController.swift:316-333 的记录列表点击仍直接进入明细。SCImportAIResultController 的注释还写着「导入记录页不提供」，这和需求冲突。
- 3. 5.3 里「仅自己创建」和「自定义范围」的逐条判断没有做。 requireEditPermission 只判断有没有 transactionEdit 码，不区分流水创建人或范围。如果这部分打算交给服务端，需要确认编辑页或批量编辑页在服务端报错时会提示「数据权限不足」。我没找到这句文案，全仓库搜不到「数据权限不足
-    」。
- 4. 无权限提示文案不一致。 现在 toast 用「没有编辑流水的权限」，需求是「数据权限不足」。
- 5. 无新增权限的 toast 文案少了换行。 代码是 "暂无新增流水权限，无法导入，请联系账本管理员"，需求是 "…无法导入\n请联系账本管理员"。
-
- 三、与需求描述有出入，需要你确认
-
- - 普通导入没有按 data_permission 区分类型。 需求说有权限就用服务端预设类别，没权限就必须重选。目前只有分类（收入/支出）受 can_create_category 控制。canCreateProject、canCreateMerchant、canCreateMember 只改了文案，不影响按钮，这符合「项目允许下一步」。但需求是否要求项目、
-   成员无新增权限时去掉「新增项」，请确认。
- - hasUnselectedRequiredCategory 的判断条件。 它用 childCategory.code 为空来判断「未重选」。服务端新识别出的分类，code 是否一定为空，需要确认。
- - 导入页的提示条文案与需求的分工。 item.hasFailure 以 failureRecordNum > 0 为准，没有处理全部失败（成功为 0）的展示。你需要确认全失败的表现是否符合预期。
- - 编辑权限被检查了两次。 RecordTransactionRouter.gotoEditRecord 内部本来就会查 transactionEdit 并 toast。现在导入页先查一次，通过后路由再查一次，缓存无权限时会弹两次 loading。先查是为了避免导航栏被隐藏后无法恢复，原因成立，但最好改成「路由返回是否拦截」，或者统一只在一处
-   检查。
-
-
-
-iOS App 里用 WKWebView 打开网页并自动播放音频,需要四项配置。                                                                                                                                                                                                                    
-                                                                                                                                                                                                                                                                                 
- 1. 取消手势限制(必需)                                                                                                                                                                                                                                                           
-                                                                                                                                                                                                                                                                                 
- ```swift                                                                                                                                                                                                                                                                        
-let config = WKWebViewConfiguration()
-config.mediaTypesRequiringUserActionForPlayback = []   // 等同 WKAudiovisualMediaTypeNone
-let web = WKWebView(frame: .zero, configuration: config)
- ```                                                                                                                                                                                                                                                                             
-                                                                                                                                                                                                                                                                                 
- ```objc                                                                                                                                                                                                                                                                         
-config.mediaTypesRequiringUserActionForPlayback = WKAudiovisualMediaTypeNone;
- ```                                                                                                                                                                                                                                                                             
-                                                                                                                                                                                                                                                                                 
- 只做音频不需要 allowsInlineMediaPlayback 和 playsinline,它们只管视频是否内联。                                                                                                                                                                                                  
-                                                                                                                                                                                                                                                                                 
- 2. 音频会话(静音开关打开时也要出声,必需)                                                                                                                                                                                                                                        
-                                                                                                                                                                                                                                                                                 
- 在加载网页之前设置:                                                                                                                                                                                                                                                             
-                                                                                                                                                                                                                                                                                 
- ```swift                                                                                                                                                                                                                                                                        
-let s = AVAudioSession.sharedInstance()
-try? s.setCategory(.playback, mode: .default, options: [])
-try? s.setActive(true)
- ```                                                                                                                                                                                                                                                                             
-                                                                                                                                                                                                                                                                                 
- 文档写明 playback 类别在静音开关打开或锁屏时音频仍会继续。需要和其他 App 的音频共存,加 .mixWithOthers。                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                 
- 3. 后台和锁屏继续播放(按需)                                                                                                                                                                                                                                                     
-                                                                                                                                                                                                                                                                                 
- Info.plist 的 UIBackgroundModes 加 audio,否则切后台后会停。                                                                                                                                                                                                                     
-                                                                                                                                                                                                                                                                                 
- 4. 页面不自己播放时,注入 JS(按需,是我的推断,文档里没有)                                                                                                                                                                                                                         
-                                                                                                                                                                                                                                                                                 
- 页面没有 autoplay,也不调用 play() 时,第 1 项配置只是放开限制,不会触发播放。用 WKUserScript 在 .atDocumentEnd 注入:                                                                                                                                                              
-                                                                                                                                                                                                                                                                                 
- ```swift                                                                                                                                                                                                                                                                        
-let js = """
-(function(){
-  function go(){ document.querySelectorAll('audio,video').forEach(function(m){ m.play().catch(function(){}); }); }
-  go();
-  new MutationObserver(go).observe(document.documentElement,{childList:true,subtree:true});
-})();
-"""
-config.userContentController.addUserScript(
-    WKUserScript(source: js, injectionTime: .atDocumentEnd, forMainFrameOnly: false))
- ```                                                                                                                                                                                                                                                                             
-                                                                                                                                                                                                                                                                                 
- forMainFrameOnly: false 用来覆盖 iframe 里的播放器。MutationObserver 用来处理后续动态插入的元素。                                                                                                                                                                               
-                                                                                                                                                                                                                                                                                 
- 注意点                                                                                                                                                                                                                                                                          
- - 第 1、2 项的行为在文档里有明确依据,第 4 项没有。                                                                                                                                                                                                                              
- - 有些页面的播放器要点击后才创建媒体元素,注入 JS 帮不上,需要另外模拟点击。                                                                                                                                                                                                      
- - 这些行为我没有在真机上验证。验证时至少看三个场景:静音开关打开、锁屏、其他 App 正在播放音频。
-
-
-
-
+ 1. 向后端确认 rule_config_type 各值的含义和缺失时的行为。
+ 2. 向产品确认:导入明细提示的显示条件、编辑拦截的粒度与文案、消息中心是否在本期范围、失败数大于 0 且成功数为 0 的展示。
+ 3. A 部分的 Standards 硬违规,按你的规则改动量不大,可以独立处理。
 
 
 

@@ -1,0 +1,6 @@
+[package]
+name = "exercises"
+description = "练习题：把 todo!() 填掉，让 cargo test 全绿"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true

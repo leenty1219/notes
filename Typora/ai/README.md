@@ -14,6 +14,7 @@
 | [herdr.md](herdr.md) | Herdr 会话、布局、pane、workspace、agent 管理 |
 | [omx.md](omx.md) | oh-my-codex 启动、任务队列、团队运行时、工作流关键词 |
 | [oh-my-pi.md](oh-my-pi.md) | oh-my-pi 安装、入口、模型角色、工具、关键词、扩展 |
+| [skills.md](skills.md) | Agent Skills 速查：13 个已装 skill 逐个说明、依赖关系差异、可复制实例 |
 
 ## 使用建议
 

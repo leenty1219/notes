@@ -1,0 +1,15 @@
+[package]
+name = "lab"
+description = "Rust 学习实验室：只依赖标准库，每个 src/bin/*.rs 是一个可运行的演示"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+# 第 14 章演示（c14_features）用的 feature。features 声明在包级别，会作用于整个 lab 包，
+# 所以统一加 c14- 前缀避免和别的章节撞名；不启用任何 feature 时其他 bin 完全不受影响。
+[features]
+default = []
+c14-verbose = []
+c14-fancy = []
+# feature 可以“蕴含”别的 feature：启用 c14-all 等于同时启用前两个
+c14-all = ["c14-verbose", "c14-fancy"]
