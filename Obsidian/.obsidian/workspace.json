@@ -215,6 +215,10 @@
   },
   "active": "c1baefd2ed37fbbf",
   "lastOpenFiles": [
+    "feidee/test/pi-obsidian-memory write test.md",
+    "feidee/test/index.md",
+    "feidee/test",
+    "feidee/index.md",
     "feidee",
     "iphone-duo",
     "Codes/Sui/Sui.md",
@@ -236,7 +240,6 @@
     "Go/Codes/Swift",
     "Go/Codes/Sui/Sui.md",
     "Go/Codes/Sui",
-    "Go/Codes",
     "Sui/工作内容.md",
     "Mac/Mac.md",
     "iOS/Swift/Combine.md",
@@ -247,8 +250,6 @@
     "iOS/通用/日期解析.md",
     "iOS/通用/Carthage.md",
     "iOS/通用/基础知识.md",
-    "逆向/frida/基础使用.md",
-    "逆向/frida/官方文档.md",
-    "逆向/frida/工具链安装.md"
+    "逆向/frida/基础使用.md"
   ]
 }
