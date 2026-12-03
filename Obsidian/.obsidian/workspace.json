@@ -215,6 +215,8 @@
   },
   "active": "c1baefd2ed37fbbf",
   "lastOpenFiles": [
+    "feidee",
+    "iphone-duo",
     "Codes/Sui/Sui.md",
     "Codes/Swift/RxSwift.md",
     "Codes/Swift/Moya.md",
@@ -247,7 +249,6 @@
     "iOS/通用/基础知识.md",
     "逆向/frida/基础使用.md",
     "逆向/frida/官方文档.md",
-    "逆向/frida/工具链安装.md",
-    "iOS/通用/GCD.md"
+    "逆向/frida/工具链安装.md"
   ]
 }
