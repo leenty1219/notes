@@ -1,0 +1,31 @@
+---
+title: "contentKeySession(_:didProvide:)"
+path: /documentation/avfoundation/avcontentkeyrecipient/contentkeysession(_:didprovide:)
+url: https://developer.apple.com/documentation/avfoundation/avcontentkeyrecipient/contentkeysession(_:didprovide:)
+kind: method
+module: AVFoundation
+platforms: "iOS 14.5+, iPadOS 14.5+, Mac Catalyst 14.5+, macOS 11.3+, tvOS 14.5+, visionOS 1.0+, watchOS 7.4+"
+---
+
+# contentKeySession(_:didProvide:)
+
+*Instance Method*
+
+Tells the recipient that a content key is available.
+
+**Availability:** iOS 14.5+, iPadOS 14.5+, Mac Catalyst 14.5+, macOS 11.3+, tvOS 14.5+, visionOS 1.0+, watchOS 7.4+
+
+```swift
+optional func contentKeySession(_ contentKeySession: AVContentKeySession, didProvide contentKey: AVContentKey)
+```
+
+## Parameters
+
+- `contentKeySession`: The current content key session.
+- `contentKey`: A content key to use with objects that support manual attachment of keys, such as [`CMSampleBuffer`](../../coremedia/cmsamplebuffer.md).
+
+## See Also
+
+### Verifying decryption key requirements
+
+- [`mayRequireContentKeysForMediaDataProcessing`](mayrequirecontentkeysformediadataprocessing.md) — A Boolean value that indicates whether the recipient requires decryption keys for media data to enable processing.

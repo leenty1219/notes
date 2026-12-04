@@ -1,0 +1,28 @@
+---
+title: "insertingTiledIntermediate()"
+path: /documentation/coreimage/ciimage/insertingtiledintermediate()
+url: https://developer.apple.com/documentation/coreimage/ciimage/insertingtiledintermediate()
+kind: method
+module: Core Image
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+"
+---
+
+# insertingTiledIntermediate()
+
+*Instance Method*
+
+Create an image that inserts a intermediate that is cached in tiles
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+
+
+```swift
+func insertingTiledIntermediate() -> CIImage
+```
+
+## Return Value
+
+ An autoreleased [`CIImage`](../ciimage.md).
+
+## Discussion
+
+This intermediate will be cacheable even if [`cacheIntermediates`](../cicontextoption/cacheintermediates.md) is false.

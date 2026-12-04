@@ -1,0 +1,60 @@
+---
+title: "finishRoute(with:metadata:completion:)"
+path: /documentation/healthkit/hkworkoutroutebuilder/finishroute(with:metadata:completion:)
+url: https://developer.apple.com/documentation/healthkit/hkworkoutroutebuilder/finishroute(with:metadata:completion:)
+kind: method
+module: HealthKit
+platforms: "iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 4.0+"
+---
+
+# finishRoute(with:metadata:completion:)
+
+*Instance Method*
+
+Creates, saves, and associates the route with the provided workout.
+
+**Availability:** iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 4.0+
+
+```swift
+func finishRoute(with workout: HKWorkout, metadata: [String : Any]?, completion: @escaping @Sendable (HKWorkoutRoute?, (any Error)?) -> Void)
+```
+*Platforms: iOS, iPadOS, Mac Catalyst, macOS, visionOS, watchOS*
+
+```swift
+func finishRoute(with workout: HKWorkout, metadata: [String : Any]?) async throws -> HKWorkoutRoute
+```
+*Platforms: iOS, iPadOS, Mac Catalyst, macOS, visionOS, watchOS*
+
+## Parameters
+
+- `workout`: The workout to associate with the route. You must have already saved this workout to the HealthKit store.
+- `metadata`: The metadata dictionary can contain extra information describing this sample. The dictionary’s keys are all [`NSString`](../../foundation/nsstring.md) objects. The values may be [`HKQuantity`](../hkquantity.md), [`NSString`](../../foundation/nsstring.md), [`NSNumber`](../../foundation/nsnumber.md), or [`NSDate`](../../foundation/nsdate.md) objects. For a complete list of predefined metadata keys, see [Metadata Keys](../metadata-keys.md).
+
+  Using predefined keys helps facilitate sharing data between apps; however, you are also encouraged to create your own custom keys as needed to extend the HealthKit quantity sample’s capabilities.
+- `completion`: A block called after the system has saved the route data. The system passes the block the following parameters:
+
+  - **`workoutRoute`**: The workout route, or `nil` if an error occurred. If successful, the system has already associated the route with the provided workout and saved it to the HealthKit store.
+- **`error`**: An object that describes the error, if an error has occurred; otherwise, `nil`.
+
+## Mentioned in
+
+- [Creating a workout route](../creating-a-workout-route.md)
+
+## Discussion
+
+Call this method after adding all the route data to the builder. The builder creates the route and saves it to the HealthKit store. It also associates the route with the provided workout. You cannot associate the route with another workout.
+
+> **Note**
+>
+>  You must call [`finishRoute(with:metadata:completion:)`](finishroute(with_metadata_completion_)~74df6b.md) before the system deallocates the builder. Failure to do so results in a loss of all route data added to the builder.
+
+This method fails if you haven’t added any location data to the builder. The completion handler returns an error and `nil` for the route.
+
+Additionally, this method invalidates the builder. Any further calls to the builder returns an error. To subsequently access the workout route, use a query (for example, an [`HKSampleQuery`](../hksamplequery.md) object).
+
+## See Also
+
+### Building the route
+
+- [`insertRouteData(_:completion:)`](insertroutedata(__completion_)~421912.md) — Adds route data to the builder.
+- [`addMetadata(_:completion:)`](addmetadata(__completion_)~b72d5e.md) — Adds metadata to the builder.

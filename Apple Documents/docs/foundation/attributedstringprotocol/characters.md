@@ -1,0 +1,33 @@
+---
+title: "characters"
+path: /documentation/foundation/attributedstringprotocol/characters
+url: https://developer.apple.com/documentation/foundation/attributedstringprotocol/characters
+kind: property
+module: Foundation
+platforms: "iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+"
+---
+
+# characters
+
+*Instance Property*
+
+The characters of the attributed string, as a view into the underlying string.
+
+**Availability:** iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+
+
+```swift
+var characters: AttributedString.CharacterView { get }
+```
+
+## Discussion
+
+Use the [`characters`](characters.md) view when you want to look for specific string content. You can then use the resulting ranges to set attributes for specific parts of the [`AttributedString`](../attributedstring.md) or [`AttributedSubstring`](../attributedsubstring.md).
+
+You can also use this property to mutate the attributed string, using [`RangeReplaceableCollection`](../../swift/rangereplaceablecollection.md) methods, such as `insert(_:at:)` and [`append(_:)`](../../swift/rangereplaceablecollection/append(__)~1fd0af.md). Inserted characters inherit any attributes present at the insertion point.
+
+## See Also
+
+### Accessing Views into the Attributed String
+
+- [`unicodeScalars`](unicodescalars.md) — The Unicode scalars of the attributed string, as a view into the underlying string.
+- [`runs`](runs.md) — The attributed runs of the attributed string, as a view into the underlying string.

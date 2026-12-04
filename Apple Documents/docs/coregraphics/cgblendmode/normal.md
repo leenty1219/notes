@@ -1,0 +1,40 @@
+---
+title: "CGBlendMode.normal"
+path: /documentation/coregraphics/cgblendmode/normal
+url: https://developer.apple.com/documentation/coregraphics/cgblendmode/normal
+kind: case
+module: Core Graphics
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS"
+---
+
+# CGBlendMode.normal
+
+*Case*
+
+Paints the source image samples over the background image samples.
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS
+
+```swift
+case normal
+```
+
+## See Also
+
+### Constants
+
+- [`CGBlendMode.multiply`](multiply.md) — Multiplies the source image samples with the background image samples. This results in colors that are at least as dark as either of the two contributing sample colors.
+- [`CGBlendMode.screen`](screen.md) — Multiplies the inverse of the source image samples with the inverse of the background image samples, resulting in colors that are at least as light as either of the two contributing sample colors.
+- [`CGBlendMode.overlay`](overlay.md)
+- [`CGBlendMode.darken`](darken.md)
+- [`CGBlendMode.lighten`](lighten.md)
+- [`CGBlendMode.colorDodge`](colordodge.md) — Brightens the background image samples to reflect the source image samples. Source image sample values that specify black do not produce a change.
+- [`CGBlendMode.colorBurn`](colorburn.md) — Darkens the background image samples to reflect the source image samples. Source image sample values that specify white do not produce a change.
+- [`CGBlendMode.softLight`](softlight.md)
+- [`CGBlendMode.hardLight`](hardlight.md)
+- [`CGBlendMode.difference`](difference.md)
+- [`CGBlendMode.exclusion`](exclusion.md) — Produces an effect similar to that produced by [`CGBlendMode.difference`](difference.md), but with lower contrast. Source image sample values that are black don’t produce a change; white inverts the background color values.
+- [`CGBlendMode.hue`](hue.md) — Uses the luminance and saturation values of the background with the hue of the source image.
+- [`CGBlendMode.saturation`](saturation.md) — Uses the luminance and hue values of the background with the saturation of the source image. Areas of the background that have no saturation (that is, pure gray areas) don’t produce a change.
+- [`CGBlendMode.color`](color.md) — Uses the luminance values of the background with the hue and saturation values of the source image. This mode preserves the gray levels in the image. You can use this mode to color monochrome images or to tint color images.
+- [`CGBlendMode.luminosity`](luminosity.md) — Uses the hue and saturation of the background with the luminance of the source image. This mode creates an effect that is inverse to the effect created by [`CGBlendMode.color`](color.md).

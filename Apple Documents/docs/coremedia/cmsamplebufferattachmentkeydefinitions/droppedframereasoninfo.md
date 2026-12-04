@@ -1,0 +1,24 @@
+---
+title: "droppedFrameReasonInfo"
+path: /documentation/coremedia/cmsamplebufferattachmentkeydefinitions/droppedframereasoninfo
+url: https://developer.apple.com/documentation/coremedia/cmsamplebufferattachmentkeydefinitions/droppedframereasoninfo
+kind: property
+module: Core Media
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+"
+---
+
+# droppedFrameReasonInfo
+
+*Type Property*
+
+Indicates additional information regarding the dropped video frame.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+
+
+```swift
+static let droppedFrameReasonInfo: CVAttachmentKeyDefinition<CMSampleBufferAttachmentKeyDefinitions.ShouldPropagate, CMDroppedFrameReason.Info>
+```
+
+## Discussion
+
+Sample buffers with this attachment contain no image or data buffer. They mark a dropped video frame. If present, this attachment provides additional information about the reason described by the [`droppedFrameReason`](droppedframereason.md) key.

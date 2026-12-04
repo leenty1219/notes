@@ -1,0 +1,2 @@
+docs/** -diff linguist-vendored
+*.md text eol=lf

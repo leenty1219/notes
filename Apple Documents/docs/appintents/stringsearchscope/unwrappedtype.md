@@ -1,0 +1,25 @@
+---
+title: "StringSearchScope.UnwrappedType"
+path: /documentation/appintents/stringsearchscope/unwrappedtype
+url: https://developer.apple.com/documentation/appintents/stringsearchscope/unwrappedtype
+kind: typealias
+module: App Intents
+platforms: "iOS 17.2+, iPadOS 17.2+, Mac Catalyst 17.2+, macOS 14.2+, tvOS 17.2+, visionOS, watchOS 10.2+"
+---
+
+# StringSearchScope.UnwrappedType
+
+*Type Alias*
+
+**Availability:** iOS 17.2+, iPadOS 17.2+, Mac Catalyst 17.2+, macOS 14.2+, tvOS 17.2+, visionOS, watchOS 10.2+
+
+```swift
+typealias UnwrappedType = StringSearchScope
+```
+
+## See Also
+
+### Getting the related types
+
+- [`StringSearchScope.Specification`](specification.md)
+- [`StringSearchScope.ValueType`](valuetype.md)

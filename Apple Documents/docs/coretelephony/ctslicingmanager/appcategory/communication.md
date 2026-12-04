@@ -1,0 +1,31 @@
+---
+title: "CTSlicingManager.AppCategory.communication"
+path: /documentation/coretelephony/ctslicingmanager/appcategory/communication
+url: https://developer.apple.com/documentation/coretelephony/ctslicingmanager/appcategory/communication
+kind: case
+module: Core Telephony
+platforms: "iOS 26.3+, iPadOS 26.3+, Mac Catalyst 26.3+"
+---
+
+# CTSlicingManager.AppCategory.communication
+
+*Case*
+
+An application category for voice, video calling, and messaging services.
+
+**Availability:** iOS 26.3+, iPadOS 26.3+, Mac Catalyst 26.3+
+
+```swift
+case communication
+```
+
+## Discussion
+
+Communication slices provide optimized routing for voice and video calling, messaging, and other real-time communication services. Use this category for VoIP, video conferencing, and instant messaging applications.
+
+## See Also
+
+### App categories
+
+- [`CTSlicingManager.AppCategory.gaming`](gaming.md) — An application category for gaming traffic requiring low latency.
+- [`CTSlicingManager.AppCategory.streaming`](streaming.md) — An application category for audio and video streaming services.

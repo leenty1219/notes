@@ -1,0 +1,18 @@
+---
+title: "eventStream"
+path: /documentation/avfoundation/avmetriceventstream/eventstream
+url: https://developer.apple.com/documentation/avfoundation/avmetriceventstream/eventstream
+kind: method
+module: AVFoundation
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+"
+---
+
+# eventStream
+
+*Type Method*
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+
+
+```occ
++ (instancetype) eventStream;
+```

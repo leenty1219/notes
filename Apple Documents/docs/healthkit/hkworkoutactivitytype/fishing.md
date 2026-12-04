@@ -1,0 +1,31 @@
+---
+title: "HKWorkoutActivityType.fishing"
+path: /documentation/healthkit/hkworkoutactivitytype/fishing
+url: https://developer.apple.com/documentation/healthkit/hkworkoutactivitytype/fishing
+kind: case
+module: HealthKit
+platforms: "iOS 8.0+, iPadOS 8.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# HKWorkoutActivityType.fishing
+
+*Case*
+
+The constant for fishing.
+
+**Availability:** iOS 8.0+, iPadOS 8.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+case fishing
+```
+
+## See Also
+
+### Outdoor activities
+
+- [`HKWorkoutActivityType.climbing`](climbing.md) — The constant for climbing.
+- [`HKWorkoutActivityType.equestrianSports`](equestriansports.md) — The constant for activities that involve riding a horse, including polo, horse racing, and horse riding.
+- [`HKWorkoutActivityType.golf`](golf.md) — The constant for playing golf.
+- [`HKWorkoutActivityType.hiking`](hiking.md) — The constant for hiking.
+- [`HKWorkoutActivityType.hunting`](hunting.md) — The constant for hunting.
+- [`HKWorkoutActivityType.play`](play.md) — The constant for play-based activities like tag, dodgeball, hopscotch, tetherball, and playing on a jungle gym.

@@ -1,0 +1,36 @@
+---
+title: "NSUserName()"
+path: /documentation/foundation/nsusername()
+url: https://developer.apple.com/documentation/foundation/nsusername()
+kind: func
+module: Foundation
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# NSUserName()
+
+*Function*
+
+Returns the logon name of the current user.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+func NSUserName() -> String
+```
+
+## Return Value
+
+The logon name of the current user.
+
+## See Also
+
+### Accessing user directories
+
+- [`homeDirectoryForCurrentUser`](filemanager/homedirectoryforcurrentuser.md) — The home directory for the current user.
+- [`NSHomeDirectory()`](nshomedirectory().md) — Returns the path to either the user’s or application’s home directory, depending on the platform.
+- [`NSFullUserName()`](nsfullusername().md) — Returns a string containing the full name of the current user.
+- [`homeDirectory(forUser:)`](filemanager/homedirectory(foruser_)~c970c9.md) — Returns the home directory for the specified user.
+- [`NSHomeDirectoryForUser(_:)`](nshomedirectoryforuser(__)~1b0d22.md) — Returns the path to a given user’s home directory.
+- [`temporaryDirectory`](filemanager/temporarydirectory.md) — The temporary directory for the current user.
+- [`NSTemporaryDirectory()`](nstemporarydirectory().md) — Returns the path of the temporary directory for the current user.

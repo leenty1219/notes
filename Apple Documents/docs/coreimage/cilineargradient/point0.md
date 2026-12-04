@@ -1,0 +1,28 @@
+---
+title: "point0"
+path: /documentation/coreimage/cilineargradient/point0
+url: https://developer.apple.com/documentation/coreimage/cilineargradient/point0
+kind: property
+module: Core Image
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS"
+---
+
+# point0
+
+*Instance Property*
+
+The starting position of the gradient.
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS
+
+```swift
+var point0: CGPoint { get set }
+```
+
+## See Also
+
+### Instance Properties
+
+- [`color0`](color0.md) — The first color to use in the gradient.
+- [`color1`](color1.md) — The second color to use in the gradient.
+- [`point1`](point1.md) — The ending position of the gradient.

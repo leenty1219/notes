@@ -1,0 +1,18 @@
+---
+title: "init(URL:trackID:sourceTimeRange:targetTimeRange:)"
+path: /documentation/avfoundation/avcompositiontracksegment/init(url:trackid:sourcetimerange:targettimerange:)-9shbx
+url: https://developer.apple.com/documentation/avfoundation/avcompositiontracksegment/init(url:trackid:sourcetimerange:targettimerange:)-9shbx
+kind: init
+module: AVFoundation
+platforms: "iOS 4.0+, iPadOS 4.0+, Mac Catalyst 13.1+, macOS 10.7+, tvOS 9.0+, visionOS 1.0+, watchOS 1.0+"
+---
+
+# init(URL:trackID:sourceTimeRange:targetTimeRange:)
+
+*Initializer*
+
+**Availability:** iOS 4.0+, iPadOS 4.0+, Mac Catalyst 13.1+, macOS 10.7+, tvOS 9.0+, visionOS 1.0+, watchOS 1.0+
+
+```swift
+init(URL: URL, trackID: CMPersistentTrackID, sourceTimeRange: CMTimeRange, targetTimeRange: CMTimeRange)
+```

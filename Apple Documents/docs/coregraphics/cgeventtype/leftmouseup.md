@@ -1,0 +1,40 @@
+---
+title: "CGEventType.leftMouseUp"
+path: /documentation/coregraphics/cgeventtype/leftmouseup
+url: https://developer.apple.com/documentation/coregraphics/cgeventtype/leftmouseup
+kind: case
+module: Core Graphics
+platforms: "Mac Catalyst, macOS"
+---
+
+# CGEventType.leftMouseUp
+
+*Case*
+
+Specifies a mouse up event with the left button.
+
+**Availability:** Mac Catalyst, macOS
+
+```swift
+case leftMouseUp
+```
+
+## See Also
+
+### Constants
+
+- [`CGEventType.null`](null.md) — Specifies a null event.
+- [`CGEventType.leftMouseDown`](leftmousedown.md) — Specifies a mouse down event with the left button.
+- [`CGEventType.rightMouseDown`](rightmousedown.md) — Specifies a mouse down event with the right button.
+- [`CGEventType.rightMouseUp`](rightmouseup.md) — Specifies a mouse up event with the right button.
+- [`CGEventType.mouseMoved`](mousemoved.md) — Specifies a mouse moved event.
+- [`CGEventType.leftMouseDragged`](leftmousedragged.md) — Specifies a mouse drag event with the left button down.
+- [`CGEventType.rightMouseDragged`](rightmousedragged.md) — Specifies a mouse drag event with the right button down.
+- [`CGEventType.keyDown`](keydown.md) — Specifies a key down event.
+- [`CGEventType.keyUp`](keyup.md) — Specifies a key up event.
+- [`CGEventType.flagsChanged`](flagschanged.md) — Specifies a key changed event for a modifier or status key.
+- [`CGEventType.scrollWheel`](scrollwheel.md) — Specifies a scroll wheel moved event.
+- [`CGEventType.tabletPointer`](tabletpointer.md) — Specifies a tablet pointer event.
+- [`CGEventType.tabletProximity`](tabletproximity.md) — Specifies a tablet proximity event.
+- [`CGEventType.otherMouseDown`](othermousedown.md) — Specifies a mouse down event with one of buttons 2-31.
+- [`CGEventType.otherMouseUp`](othermouseup.md) — Specifies a mouse up event with one of buttons 2-31.

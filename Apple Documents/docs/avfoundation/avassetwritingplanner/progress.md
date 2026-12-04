@@ -1,0 +1,24 @@
+---
+title: "progress"
+path: /documentation/avfoundation/avassetwritingplanner/progress
+url: https://developer.apple.com/documentation/avfoundation/avassetwritingplanner/progress
+kind: property
+module: AVFoundation
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+"
+---
+
+# progress
+
+*Instance Property*
+
+The current progress of the AVAssetWritingPlanner.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+
+
+```swift
+var progress: AVAssetWritingPlannerProgress { get }
+```
+
+## Discussion
+
+Returns an AVAssetWritingPlannerProgress object that can be queried for per-track and overall progress information.

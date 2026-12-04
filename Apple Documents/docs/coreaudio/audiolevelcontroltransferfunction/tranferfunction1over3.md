@@ -1,0 +1,38 @@
+---
+title: "AudioLevelControlTransferFunction.tranferFunction1Over3"
+path: /documentation/coreaudio/audiolevelcontroltransferfunction/tranferfunction1over3
+url: https://developer.apple.com/documentation/coreaudio/audiolevelcontroltransferfunction/tranferfunction1over3
+kind: case
+module: Core Audio
+platforms: "Mac Catalyst, macOS"
+---
+
+# AudioLevelControlTransferFunction.tranferFunction1Over3
+
+*Case*
+
+**Availability:** Mac Catalyst, macOS
+
+```swift
+case tranferFunction1Over3
+```
+
+## See Also
+
+### Constants
+
+- [`AudioLevelControlTransferFunction.tranferFunction10Over1`](tranferfunction10over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction11Over1`](tranferfunction11over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction12Over1`](tranferfunction12over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction1Over2`](tranferfunction1over2.md)
+- [`AudioLevelControlTransferFunction.tranferFunction2Over1`](tranferfunction2over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction3Over1`](tranferfunction3over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction3Over2`](tranferfunction3over2.md)
+- [`AudioLevelControlTransferFunction.tranferFunction3Over4`](tranferfunction3over4.md)
+- [`AudioLevelControlTransferFunction.tranferFunction4Over1`](tranferfunction4over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction5Over1`](tranferfunction5over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction6Over1`](tranferfunction6over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction7Over1`](tranferfunction7over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction8Over1`](tranferfunction8over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunction9Over1`](tranferfunction9over1.md)
+- [`AudioLevelControlTransferFunction.tranferFunctionLinear`](tranferfunctionlinear.md)

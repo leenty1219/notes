@@ -1,0 +1,20 @@
+---
+title: "blockSize"
+path: /documentation/corevideo/cvpixelformatdescription/pixellayout/blocksize
+url: https://developer.apple.com/documentation/corevideo/cvpixelformatdescription/pixellayout/blocksize
+kind: property
+module: Core Video
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# blockSize
+
+*Instance Property*
+
+Used to assist with allocating memory for pixel formats that don’t have an integer value for bytes per pixel. Block width/height is essentially the width/height in pixels of the smallest “byte addressable” group of pixels. This works in close conjunction with [`bitsPerBlock`](bitsperblock.md). Examples: 8-bit luminance only, blockSize.width would be 1, bitsPerBlock would be 8 16-bit 1555 RGB, blockSize.width would be 1, bitsPerBlock would be 16 32-bit 8888 ARGB, blockSize.width would be 1, bitsPerBlock would be 32 2vuy (CbYCrY), blockSize.width would be 2, bitsPerBlock would be 32 1-bit bitmap, blockSize.width would be 8, bitsPerBlock would be 8 v210, blockSize.width would be 6, bitsPerBlock would be 128
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+var blockSize: CVImageSize
+```

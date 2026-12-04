@@ -1,0 +1,30 @@
+---
+title: "NSPersistentHistoryResultType.count"
+path: /documentation/coredata/nspersistenthistoryresulttype/count
+url: https://developer.apple.com/documentation/coredata/nspersistenthistoryresulttype/count
+kind: case
+module: Core Data
+platforms: "iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.1+, macOS 10.13+, tvOS 11.0+, visionOS 1.0+, watchOS 4.0+"
+---
+
+# NSPersistentHistoryResultType.count
+
+*Case*
+
+The number of persistent history changes since the requested date, token, or transaction.
+
+**Availability:** iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.1+, macOS 10.13+, tvOS 11.0+, visionOS 1.0+, watchOS 4.0+
+
+```swift
+case count
+```
+
+## See Also
+
+### Result Types
+
+- [`NSPersistentHistoryResultType.statusOnly`](statusonly.md) — The status of the persistent history change request.
+- [`NSPersistentHistoryResultType.objectIDs`](objectids.md) — The identifiers of managed objects changed since the requested date, token, or transaction.
+- [`NSPersistentHistoryResultType.transactionsAndChanges`](transactionsandchanges.md) — The persistent history transactions and changes since the requested date, token, or transaction.
+- [`NSPersistentHistoryResultType.transactionsOnly`](transactionsonly.md) — The persistent history transactions since the requested date, token, or transaction.
+- [`NSPersistentHistoryResultType.changesOnly`](changesonly.md) — The persistent history changes since the requested date, token, or transaction.

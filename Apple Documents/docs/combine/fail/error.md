@@ -1,0 +1,20 @@
+---
+title: "error"
+path: /documentation/combine/fail/error
+url: https://developer.apple.com/documentation/combine/fail/error
+kind: property
+module: Combine
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# error
+
+*Instance Property*
+
+The failure to send when terminating the publisher.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+let error: Failure
+```

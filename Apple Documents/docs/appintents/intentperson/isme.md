@@ -1,0 +1,30 @@
+---
+title: "isMe"
+path: /documentation/appintents/intentperson/isme
+url: https://developer.apple.com/documentation/appintents/intentperson/isme
+kind: property
+module: App Intents
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# isMe
+
+*Instance Property*
+
+Whether this `IntentPerson` represents the owner of the device
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+var isMe: Bool
+```
+
+## See Also
+
+### Getting identifying information
+
+- [`handle`](handle-swift.property.md) — The primary `Handle` used to contact this `IntentPerson`
+- [`aliases`](aliases.md) — Other secondary `Handle`s used to contact this `IntentPerson`, if any
+- [`image`](image.md) — An image representing this `IntentPerson`
+- [`IntentPerson.Handle`](handle-swift.struct.md) — A type that describes a single way to contact a person.
+- [`IntentPerson.ParameterMode`](parametermode.md) — The type of interface to show when someone chooses a parameter that contains information about a person.

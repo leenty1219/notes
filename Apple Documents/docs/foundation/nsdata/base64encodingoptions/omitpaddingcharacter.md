@@ -1,0 +1,20 @@
+---
+title: "omitPaddingCharacter"
+path: /documentation/foundation/nsdata/base64encodingoptions/omitpaddingcharacter
+url: https://developer.apple.com/documentation/foundation/nsdata/base64encodingoptions/omitpaddingcharacter
+kind: property
+module: Foundation
+platforms: "iOS 26.4+, iPadOS 26.4+, Mac Catalyst 26.4+, macOS 26.4+, tvOS 26.4+, visionOS 26.4+, watchOS 26.4+"
+---
+
+# omitPaddingCharacter
+
+*Type Property*
+
+Omit the `=` padding characters in the end of the base64 encoded result
+
+**Availability:** iOS 26.4+, iPadOS 26.4+, Mac Catalyst 26.4+, macOS 26.4+, tvOS 26.4+, visionOS 26.4+, watchOS 26.4+
+
+```swift
+static let omitPaddingCharacter: NSData.Base64EncodingOptions
+```

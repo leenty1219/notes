@@ -1,0 +1,28 @@
+---
+title: "init(content:)"
+path: /documentation/swiftui/assistiveaccess/init(content:)
+url: https://developer.apple.com/documentation/swiftui/assistiveaccess/init(content:)
+kind: init
+module: SwiftUI
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# init(content:)
+
+*Initializer*
+
+Creates an Assistive Access scene.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+nonisolated init(@ContentBuilder content: () -> Content)
+```
+
+## Parameters
+
+- `content`: A closure that creates the content for the app when Assistive Access is enabled.
+
+## Discussion
+
+When Assistive Access is enabled, the given view is used as the root view of the app.

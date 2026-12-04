@@ -1,0 +1,20 @@
+---
+title: "count(in:)"
+path: /documentation/foundation/indexset/count(in:)-v622
+url: https://developer.apple.com/documentation/foundation/indexset/count(in:)-v622
+kind: method
+module: Foundation
+platforms: "iOS 8.0+, iPadOS 8.0+, Mac Catalyst 8.0+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# count(in:)
+
+*Instance Method*
+
+Returns the count of integers in `self` that intersect `range`.
+
+**Availability:** iOS 8.0+, iPadOS 8.0+, Mac Catalyst 8.0+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+func count(in range: Range<IndexSet.Element>) -> Int
+```

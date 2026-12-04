@@ -1,0 +1,20 @@
+---
+title: "dayOfYear"
+path: /documentation/foundation/nsdatecomponents/dayofyear
+url: https://developer.apple.com/documentation/foundation/nsdatecomponents/dayofyear
+kind: property
+module: Foundation
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+"
+---
+
+# dayOfYear
+
+*Instance Property*
+
+The day of the year value of the date components.
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+
+
+```swift
+var dayOfYear: Int { get set }
+```

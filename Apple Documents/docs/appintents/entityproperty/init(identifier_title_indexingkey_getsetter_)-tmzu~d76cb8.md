@@ -1,0 +1,27 @@
+---
+title: "init(identifier:title:indexingKey:getSetter:)"
+path: /documentation/appintents/entityproperty/init(identifier:title:indexingkey:getsetter:)-tmzu
+url: https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:indexingkey:getsetter:)-tmzu
+kind: init
+module: App Intents
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# init(identifier:title:indexingKey:getSetter:)
+
+*Initializer*
+
+Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+convenience init<Entity>(identifier: String, title: LocalizedStringResource, indexingKey: PartialKeyPath<CSSearchableItemAttributeSet>, getSetter: WritableKeyPath<Entity, Value>) where Entity : AppEntity
+```
+
+## Parameters
+
+- `identifier`: The identifier of the property
+- `title`: A word or short phrase summarizing this property.
+- `indexingKey`: A Spotlight attribute set key mapping for this property.
+- `getSetter`: The getter reference for the property

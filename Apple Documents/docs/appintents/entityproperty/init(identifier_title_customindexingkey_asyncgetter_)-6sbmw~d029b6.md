@@ -1,0 +1,18 @@
+---
+title: "init(identifier:title:customIndexingKey:asyncGetter:)"
+path: /documentation/appintents/entityproperty/init(identifier:title:customindexingkey:asyncgetter:)-6sbmw
+url: https://developer.apple.com/documentation/appintents/entityproperty/init(identifier:title:customindexingkey:asyncgetter:)-6sbmw
+kind: init
+module: App Intents
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# init(identifier:title:customIndexingKey:asyncGetter:)
+
+*Initializer*
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+convenience init<Entity>(identifier: String, title: LocalizedStringResource, customIndexingKey: CSCustomAttributeKey, asyncGetter: @escaping @Sendable (Entity) async throws -> Value) where Entity : AppEntity
+```

@@ -1,0 +1,43 @@
+---
+title: "AVAssetWritingPlanner.SegmentBoundaryGuidelines"
+path: /documentation/avfoundation/avassetwritingplanner/segmentboundaryguidelines
+url: https://developer.apple.com/documentation/avfoundation/avassetwritingplanner/segmentboundaryguidelines
+kind: struct
+module: AVFoundation
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+"
+---
+
+# AVAssetWritingPlanner.SegmentBoundaryGuidelines
+
+*Structure*
+
+AVPlannedVideoSegmentBoundaryGuidelines provides guidance on determining planned segment boundaries for a video track in an incremental writing session executed by the AVAssetWritingPlanner.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+
+
+```swift
+struct SegmentBoundaryGuidelines
+```
+
+## Overview
+
+The properties provide guidance on determining segment boundaries for a video track in an incremental writing session. All conditions should be supported for best results. The client should choose frame count and minimum duration that meet the minimum requirement. However, the client should also consider the balance between overhead caused by completing and saving states for small segments, and the cost of having to redo a large segment if the incremental session stopped in the middle of a segment due to errors or crashes. For example, use 1 minute segments for 4K60fps video.
+
+## Topics
+
+### Initializers
+
+- [`init()`](segmentboundaryguidelines/init().md)
+- [`init(minimumFrameCount:minimumDuration:)`](segmentboundaryguidelines/init(minimumframecount_minimumduration_)~6863ca.md)
+
+### Instance Properties
+
+- [`minimumDuration`](segmentboundaryguidelines/minimumduration.md) — The minimum duration of each incremental segment. kCMTimeZero means there is no minimum segment duration requirement. kCMTimePositiveInfinity means that incremental segmentation is not supported for this codecType.
+- [`minimumFrameCount`](segmentboundaryguidelines/minimumframecount.md) — The minimum number of frames in each incremental segment. 0 means that incremental segmentation is not supported for this codecType. 1 means there is no frame count restriction for incremental encoding for this codecType. Using 1 for seg...
+
+## Relationships
+
+### Conforms To
+
+- [`BitwiseCopyable`](../../swift/bitwisecopyable.md)
+- [`Sendable`](../../swift/sendable.md) — A thread-safe type whose values can be shared across arbitrary concurrent contexts without introducing a risk of data races.

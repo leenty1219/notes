@@ -1,0 +1,60 @@
+---
+title: "AudioBuffer"
+path: /documentation/coreaudiotypes/audiobuffer
+url: https://developer.apple.com/documentation/coreaudiotypes/audiobuffer
+kind: struct
+module: Core Audio Types
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# AudioBuffer
+
+*Structure*
+
+A structure that holds a buffer of audio data.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+struct AudioBuffer
+```
+
+## Overview
+
+An audio buffer holds a single buffer of audio data in its [`mData`](audiobuffer/mdata.md) field. The buffer can represent two types of audio:
+
+- A single, monophonic, noninterleaved channel of audio
+- Interleaved audio with the number of channels set by the [`mNumberChannels`](audiobuffer/mnumberchannels.md) field
+
+> **Note**
+>
+>  The [`mDataByteSize`](audiostreampacketdescription/mdatabytesize.md) and [`mNumberChannels`](audiobuffer/mnumberchannels.md) parameters needs to match the memory layout of [`mData`](audiobuffer/mdata.md), so update the size and number of channels when you update the data field.
+
+## Topics
+
+### Creating a Buffer
+
+- [`init()`](audiobuffer/init().md) — Creates an empty audio buffer.
+- [`init(mNumberChannels:mDataByteSize:mData:)`](audiobuffer/init(mnumberchannels_mdatabytesize_mdata_)~60820d.md) — Creates an audio buffer with audio data.
+
+### Accessing the Audio
+
+- [`mNumberChannels`](audiobuffer/mnumberchannels.md) — The number of interleaved channels in the buffer.
+- [`mDataByteSize`](audiobuffer/mdatabytesize.md) — The number of bytes in the buffer.
+- [`mData`](audiobuffer/mdata.md) — A pointer to a buffer of audio data.
+
+### Initializers
+
+- [`init(_:numberOfChannels:)`](audiobuffer/init(__numberofchannels_)~c58015.md) — Initialize an `AudioBuffer` from an `UnsafeMutableBufferPointer<Element>`.
+
+## Relationships
+
+### Conforms To
+
+- [`BitwiseCopyable`](../swift/bitwisecopyable.md)
+
+## See Also
+
+### Buffers
+
+- [`AudioBufferList`](audiobufferlist.md) — A structure that stores a variable-length array of audio buffers.

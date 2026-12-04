@@ -1,0 +1,299 @@
+---
+title: "Core Graphics Functions"
+path: /documentation/coregraphics/core-graphics-functions
+url: https://developer.apple.com/documentation/coregraphics/core-graphics-functions
+kind: collectionGroup
+module: Core Graphics
+---
+
+# Core Graphics Functions
+
+*API Collection*
+
+## Topics
+
+### Functions
+
+- [`CGAcquireDisplayFadeReservation(_:_:)`](cgacquiredisplayfadereservation(____)~ba5fe3.md) — Reserves the fade hardware for a specified time interval.
+- [`CGAssociateMouseAndMouseCursorPosition(_:)`](cgassociatemouseandmousecursorposition(__)~1e47c5.md) — Connects or disconnects the mouse and cursor while an application is in the foreground.
+- [`CGBeginDisplayConfiguration(_:)`](cgbegindisplayconfiguration(__)~9d5f41.md) — Begins a new set of display configuration changes.
+- [`CGCancelDisplayConfiguration(_:)`](cgcanceldisplayconfiguration(__)~05ea8c.md) — Cancels a set of display configuration changes.
+- [`CGCaptureAllDisplays()`](cgcapturealldisplays().md) — Obtains exclusive use of all active displays, preventing other applications and system services from using the display or changing its configuration.
+- [`CGCaptureAllDisplaysWithOptions(_:)`](cgcapturealldisplayswithoptions(__)~114098.md) — Captures all attached displays, using the specified options.
+- [`CGCompleteDisplayConfiguration(_:_:)`](cgcompletedisplayconfiguration(____)~0daea9.md) — Completes a set of display configuration changes.
+- [`CGConfigureDisplayFadeEffect(_:_:_:_:_:_:)`](cgconfiguredisplayfadeeffect(____________)~8706db.md) — Modifies the settings of the built-in fade effect that occurs during a display configuration.
+- [`CGConfigureDisplayMirrorOfDisplay(_:_:_:)`](cgconfiguredisplaymirrorofdisplay(______)~78c2aa.md) — Changes the configuration of a mirroring set.
+- [`CGConfigureDisplayMode(_:_:_:)`](cgconfiguredisplaymode(______)~192624.md) — Configures the display mode of a display. *(deprecated)*
+- [`CGConfigureDisplayOrigin(_:_:_:_:)`](cgconfiguredisplayorigin(________)~c94243.md) — Configures the origin of a display relative to the global display coordinate space.
+- [`CGConfigureDisplayStereoOperation(_:_:_:_:)`](cgconfiguredisplaystereooperation(________)~f68ebd.md) — Enables or disables stereo operation for a display, as part of a display configuration.
+- [`CGConfigureDisplayWithDisplayMode(_:_:_:_:)`](cgconfiguredisplaywithdisplaymode(________)~f81b74.md) — Configures the display mode of a display.
+- [`CGCursorIsDrawnInFramebuffer()`](cgcursorisdrawninframebuffer().md) — Returns a Boolean value indicating whether the mouse cursor is drawn in framebuffer memory. *(deprecated)*
+- [`CGCursorIsVisible()`](cgcursorisvisible().md) — Returns a Boolean value indicating whether the mouse cursor is visible. *(deprecated)*
+- [`CGDirectDisplayCopyCurrentMetalDevice(_:)`](cgdirectdisplaycopycurrentmetaldevice(__)~fda5e3.md) — Returns the GPU device instance that’s currently driving a display.
+- [`CGDisplayAvailableModes(_:)`](cgdisplayavailablemodes(__)~d2214c.md) — Returns information about the currently available display modes. *(deprecated)*
+- [`CGDisplayBestModeForParameters(_:_:_:_:_:)`](cgdisplaybestmodeforparameters(__________)~c3ab3c.md) — Returns information about the display mode closest to a specified depth and screen size. *(deprecated)*
+- [`CGDisplayBestModeForParametersAndRefreshRate(_:_:_:_:_:_:)`](cgdisplaybestmodeforparametersandrefreshrate(____________)~5c212a.md) — Returns information about the display mode closest to a specified depth, screen size, and refresh rate. *(deprecated)*
+- [`CGDisplayBounds(_:)`](cgdisplaybounds(__)~52089e.md) — Returns the bounds of a display in the global display coordinate space.
+- [`CGDisplayCapture(_:)`](cgdisplaycapture(__)~2cd233.md) — Obtains exclusive use of a display, preventing other applications and system services from using the display or changing its configuration.
+- [`CGDisplayCaptureWithOptions(_:_:)`](cgdisplaycapturewithoptions(____)~d9d4d6.md) — Obtains exclusive use of a display for an application using the options you specify.
+- [`CGDisplayCopyAllDisplayModes(_:_:)`](cgdisplaycopyalldisplaymodes(____)~67de1a.md) — Returns information about the currently available display modes.
+- [`CGDisplayCopyColorSpace(_:)`](cgdisplaycopycolorspace(__)~b3b45a.md) — Returns the color space for a display.
+- [`CGDisplayCopyDisplayMode(_:)`](cgdisplaycopydisplaymode(__)~5be258.md) — Returns information about a display’s current configuration.
+- [`CGDisplayCurrentMode(_:)`](cgdisplaycurrentmode(__)~1a4a08.md) — Returns information about the current display mode. *(deprecated)*
+- [`CGDisplayFade(_:_:_:_:_:_:_:_:)`](cgdisplayfade(________________)~c0eda8.md) — Performs a single fade operation.
+- [`CGDisplayFadeOperationInProgress()`](cgdisplayfadeoperationinprogress().md) — Returns a Boolean value indicating whether a fade operation is currently in progress. *(deprecated)*
+- [`CGDisplayGammaTableCapacity(_:)`](cgdisplaygammatablecapacity(__)~b11693.md) — Returns the capacity, or number of entries, in the gamma table for a display.
+- [`CGDisplayGetDrawingContext(_:)`](cgdisplaygetdrawingcontext(__)~315ceb.md) — Returns a graphics context suitable for drawing to a captured display.
+- [`CGDisplayHideCursor(_:)`](cgdisplayhidecursor(__)~00ddb5.md) — Hides the mouse cursor, and increments the hide cursor count.
+- [`CGDisplayIDToOpenGLDisplayMask(_:)`](cgdisplayidtoopengldisplaymask(__)~5f397f.md) — Maps a display ID to an OpenGL display mask.
+- [`CGDisplayIOServicePort(_:)`](cgdisplayioserviceport(__)~404a8f.md) — Returns the I/O Kit service port of the specified display. *(deprecated)*
+- [`CGDisplayIsActive(_:)`](cgdisplayisactive(__)~89b4ee.md) — Returns a Boolean value indicating whether a display is active.
+- [`CGDisplayIsAlwaysInMirrorSet(_:)`](cgdisplayisalwaysinmirrorset(__)~7bb813.md) — Returns a Boolean value indicating whether a display is always in a mirroring set.
+- [`CGDisplayIsAsleep(_:)`](cgdisplayisasleep(__)~926ed9.md) — Returns a Boolean value indicating whether a display is sleeping (and is therefore not drawable).
+- [`CGDisplayIsBuiltin(_:)`](cgdisplayisbuiltin(__)~baee5a.md) — Returns a Boolean value indicating whether a display is built-in, such as the internal display in portable systems.
+- [`CGDisplayIsCaptured(_:)`](cgdisplayiscaptured(__)~deabab.md) — Returns a Boolean value indicating whether a display is captured. *(deprecated)*
+- [`CGDisplayIsInHWMirrorSet(_:)`](cgdisplayisinhwmirrorset(__)~b7d944.md) — Returns a Boolean value indicating whether a display is in a hardware mirroring set.
+- [`CGDisplayIsInMirrorSet(_:)`](cgdisplayisinmirrorset(__)~9a4adc.md) — Returns a Boolean value indicating whether a display is in a mirroring set.
+- [`CGDisplayIsMain(_:)`](cgdisplayismain(__)~cd8e87.md) — Returns a Boolean value indicating whether a display is the main display.
+- [`CGDisplayIsOnline(_:)`](cgdisplayisonline(__)~4b6a9b.md) — Returns a Boolean value indicating whether a display is connected or online.
+- [`CGDisplayIsStereo(_:)`](cgdisplayisstereo(__)~c78f07.md) — Returns a Boolean value indicating whether a display is running in a stereo graphics mode.
+- [`CGDisplayMirrorsDisplay(_:)`](cgdisplaymirrorsdisplay(__)~a0cc98.md) — For a secondary display in a mirroring set, returns the primary display.
+- [`pixelEncoding`](cgdisplaymode/pixelencoding.md) — Returns the pixel encoding of the specified display mode. *(deprecated)*
+- [`height`](cgdisplaymode/height.md) — Returns the height of the specified display mode.
+- [`ioDisplayModeID`](cgdisplaymode/iodisplaymodeid.md) — Returns the I/O Kit display mode ID of the specified display mode.
+- [`ioFlags`](cgdisplaymode/ioflags.md) — Returns the I/O Kit flags of the specified display mode.
+- [`pixelWidth`](cgdisplaymode/pixelwidth.md)
+- [`refreshRate`](cgdisplaymode/refreshrate.md) — Returns the refresh rate of the specified display mode.
+- [`typeID`](cgdisplaymode/typeid.md) — Returns the type identifier of Quartz display modes.
+- [`width`](cgdisplaymode/width.md) — Returns the width of the specified display mode.
+- [`isUsableForDesktopGUI()`](cgdisplaymode/isusablefordesktopgui().md) — Returns a Boolean value indicating whether the specified display mode is usable for a desktop graphical user interface.
+- [`CGDisplayModelNumber(_:)`](cgdisplaymodelnumber(__)~f17267.md) — Returns the model number of a display monitor.
+- [`CGDisplayMoveCursorToPoint(_:_:)`](cgdisplaymovecursortopoint(____)~7ba3e7.md) — Moves the mouse cursor to a specified point relative to the upper-left corner of the display.
+- [`CGDisplayPixelsHigh(_:)`](cgdisplaypixelshigh(__)~15bbc2.md) — Returns the display height in pixel units.
+- [`CGDisplayPixelsWide(_:)`](cgdisplaypixelswide(__)~b97d9e.md) — Returns the display width in pixel units.
+- [`CGDisplayPrimaryDisplay(_:)`](cgdisplayprimarydisplay(__)~4a969f.md) — Returns the primary display in a hardware mirroring set.
+- [`CGDisplayRegisterReconfigurationCallback(_:_:)`](cgdisplayregisterreconfigurationcallback(____)~56ad61.md) — Registers a callback function to be invoked whenever a local display is reconfigured.
+- [`CGDisplayRelease(_:)`](cgdisplayrelease(__)~0a37b0.md) — Releases a captured display.
+- [`CGDisplayRemoveReconfigurationCallback(_:_:)`](cgdisplayremovereconfigurationcallback(____)~cd9204.md) — Removes the registration of a callback function that’s invoked whenever a local display is reconfigured.
+- [`CGDisplayRestoreColorSyncSettings()`](cgdisplayrestorecolorsyncsettings().md) — Restores the gamma tables to the values in the user’s ColorSync display profile.
+- [`CGDisplayRotation(_:)`](cgdisplayrotation(__)~b7b6c2.md) — Returns the rotation angle of a display in degrees.
+- [`CGDisplayScreenSize(_:)`](cgdisplayscreensize(__)~4f3151.md) — Returns the width and height of a display in millimeters.
+- [`CGDisplaySerialNumber(_:)`](cgdisplayserialnumber(__)~a95083.md) — Returns the serial number of a display monitor.
+- [`CGDisplaySetDisplayMode(_:_:_:)`](cgdisplaysetdisplaymode(______)~eb41e6.md) — Switches a display to a different mode.
+- [`CGDisplaySetStereoOperation(_:_:_:_:)`](cgdisplaysetstereooperation(________)~345760.md) — Immediately enables or disables stereo operation for a display.
+- [`CGDisplayShowCursor(_:)`](cgdisplayshowcursor(__)~b499f0.md) — Decrements the hide cursor count, and shows the mouse cursor if the count is `0`.
+- [`CGDisplaySwitchToMode(_:_:)`](cgdisplayswitchtomode(____)~44d2c0.md) — Switches a display to a different mode. *(deprecated)*
+- [`CGDisplayUnitNumber(_:)`](cgdisplayunitnumber(__)~659566.md) — Returns the logical unit number of a display.
+- [`CGDisplayUsesOpenGLAcceleration(_:)`](cgdisplayusesopenglacceleration(__)~5d88af.md) — Returns a Boolean value indicating whether Quartz is using OpenGL-based window acceleration (Quartz Extreme) to render in a display.
+- [`CGDisplayVendorNumber(_:)`](cgdisplayvendornumber(__)~a0971b.md) — Returns the vendor number of the specified display’s monitor.
+- [`CGEnableEventStateCombining(_:)`](cgenableeventstatecombining(__)~3ef383.md) — Enables or disables the merging of actual key and mouse state with the application-specified state in a synthetic event. *(deprecated)*
+- [`init(source:)`](cgevent/init(source_)~329c93.md) — Returns a new Quartz event.
+- [`copy()`](cgevent/copy().md) — Returns a copy of an existing Quartz event.
+- [`init(withDataAllocator:data:)`](cgevent/init(withdataallocator_data_)~0ce676.md) — Returns a Quartz event created from a flattened data representation of the event.
+- [`init(keyboardEventSource:virtualKey:keyDown:)`](cgevent/init(keyboardeventsource_virtualkey_keydown_)~8107dc.md) — Returns a new Quartz keyboard event.
+- [`init(mouseEventSource:mouseType:mouseCursorPosition:mouseButton:)`](cgevent/init(mouseeventsource_mousetype_mousecursorposition_mousebutton_)~70e760.md) — Returns a new Quartz mouse event.
+- [`init(event:)`](cgeventsource/init(event_)~32183c.md) — Returns a Quartz event source created from an existing Quartz event.
+- [`getDoubleValueField(_:)`](cgevent/getdoublevaluefield(__)~219b95.md) — Returns the floating-point value of a field in a Quartz event.
+- [`flags`](cgevent/flags.md) — Returns the event flags of a Quartz event.
+- [`getIntegerValueField(_:)`](cgevent/getintegervaluefield(__)~4be945.md) — Returns the integer value of a field in a Quartz event.
+- [`location`](cgevent/location.md) — Returns the location of a Quartz mouse event.
+- [`timestamp`](cgevent/timestamp.md) — Returns the timestamp of a Quartz event.
+- [`type`](cgevent/type.md) — Returns the event type of a Quartz event (left mouse down, for example).
+- [`typeID`](cgevent/typeid.md) — Returns the type identifier for the opaque type `CGEventRef`.
+- [`unflippedLocation`](cgevent/unflippedlocation.md) — Returns the location of a Quartz mouse event.
+- [`keyboardGetUnicodeString(maxStringLength:actualStringLength:unicodeString:)`](cgevent/keyboardgetunicodestring(maxstringlength_actualstringlength_unicodestring_)~7b1683.md) — Returns the Unicode string associated with a Quartz keyboard event.
+- [`keyboardSetUnicodeString(stringLength:unicodeString:)`](cgevent/keyboardsetunicodestring(stringlength_unicodestring_)~ae99db.md) — Sets the Unicode string associated with a Quartz keyboard event.
+- [`post(tap:)`](cgevent/post(tap_)~ad2677.md) — Posts a Quartz event into the event stream at a specified location.
+- [`postToPSN(processSerialNumber:)`](cgevent/posttopsn(processserialnumber_)~9e8609.md) — Posts a Quartz event into the event stream for a specific application.
+- [`postToPid(_:)`](cgevent/posttopid(__)~6d2a3c.md)
+- [`setDoubleValueField(_:value:)`](cgevent/setdoublevaluefield(__value_)~020c20.md) — Sets the floating-point value of a field in a Quartz event.
+- [`setIntegerValueField(_:value:)`](cgevent/setintegervaluefield(__value_)~ec7004.md) — Sets the integer value of a field in a Quartz event.
+- [`setSource(_:)`](cgevent/setsource(__)~0543b5.md) — Sets the event source of a Quartz event.
+- [`buttonState(_:button:)`](cgeventsource/buttonstate(__button_)~9d6145.md) — Returns a Boolean value indicating the current button state of a Quartz event source.
+- [`counterForEventType(_:eventType:)`](cgeventsource/counterforeventtype(__eventtype_)~a3acb1.md) — Returns a count of events of a given type seen since the window server started.
+- [`init(stateID:)`](cgeventsource/init(stateid_)~59fee6.md) — Returns a Quartz event source created with a specified source state.
+- [`flagsState(_:)`](cgeventsource/flagsstate(__)~38285d.md) — Returns the current flags of a Quartz event source.
+- [`keyboardType`](cgeventsource/keyboardtype.md) — Returns the keyboard type to be used with a Quartz event source.
+- [`getLocalEventsFilterDuringSuppressionState(_:)`](cgeventsource/getlocaleventsfilterduringsuppressionstate(__)~8ab5f3.md) — Returns the mask that indicates which classes of local hardware events are enabled during event suppression.
+- [`pixelsPerLine`](cgeventsource/pixelsperline.md) — Gets the scale of pixels per line in a scrolling event source.
+- [`sourceStateID`](cgeventsource/sourcestateid.md) — Returns the source state associated with a Quartz event source.
+- [`typeID`](cgeventsource/typeid.md) — Returns the type identifier for the opaque type `CGEventSourceRef`.
+- [`userData`](cgeventsource/userdata.md) — Returns the 64-bit user-specified data for a Quartz event source.
+- [`keyState(_:key:)`](cgeventsource/keystate(__key_)~78b4de.md) — Returns a Boolean value indicating the current keyboard state of a Quartz event source.
+- [`secondsSinceLastEventType(_:eventType:)`](cgeventsource/secondssincelasteventtype(__eventtype_)~54f7c1.md) — Returns the elapsed time since the last event for a Quartz event source.
+- [`setLocalEventsFilterDuringSuppressionState(_:state:)`](cgeventsource/setlocaleventsfilterduringsuppressionstate(__state_)~f0be35.md) — Sets the mask that indicates which classes of local hardware events are enabled during event suppression.
+- [`tapCreate(tap:place:options:eventsOfInterest:callback:userInfo:)`](cgevent/tapcreate(tap_place_options_eventsofinterest_callback_userinfo_)~ef97fb.md) — Creates an event tap.
+- [`tapCreateForPSN(processSerialNumber:place:options:eventsOfInterest:callback:userInfo:)`](cgevent/tapcreateforpsn(processserialnumber_place_options_eventsofinterest_callback_userinfo_)~a7506a.md) — Creates an event tap for a specified process.
+- [`tapCreateForPid(pid:place:options:eventsOfInterest:callback:userInfo:)`](cgevent/tapcreateforpid(pid_place_options_eventsofinterest_callback_userinfo_)~1eba77.md)
+- [`tapEnable(tap:enable:)`](cgevent/tapenable(tap_enable_)~0231d3.md) — Enables or disables an event tap.
+- [`tapIsEnabled(tap:)`](cgevent/tapisenabled(tap_)~7999a0.md) — Returns a Boolean value indicating whether an event tap is enabled.
+- [`tapPostEvent(_:)`](cgevent/tappostevent(__)~ae5d63.md) — Posts a Quartz event from an event tap into the event stream.
+- [`CGGetActiveDisplayList(_:_:_:)`](cggetactivedisplaylist(______)~582f15.md) — Provides a list of displays that are active for drawing.
+- [`CGGetDisplayTransferByFormula(_:_:_:_:_:_:_:_:_:_:)`](cggetdisplaytransferbyformula(____________________)~446938.md) — Gets the coefficients of the gamma transfer formula for a display.
+- [`CGGetDisplayTransferByTable(_:_:_:_:_:_:)`](cggetdisplaytransferbytable(____________)~71ae33.md) — Gets the values in the RGB gamma tables for a display.
+- [`CGGetDisplaysWithOpenGLDisplayMask(_:_:_:_:)`](cggetdisplayswithopengldisplaymask(________)~66a626.md) — Provides a list of displays that corresponds to the bits set in an OpenGL display mask.
+- [`CGGetDisplaysWithPoint(_:_:_:_:)`](cggetdisplayswithpoint(________)~c99a64.md) — Provides a list of online displays with bounds that include the specified point.
+- [`CGGetDisplaysWithRect(_:_:_:_:)`](cggetdisplayswithrect(________)~d285f9.md) — Gets a list of online displays with bounds that intersect the specified rectangle.
+- [`CGGetEventTapList(_:_:_:)`](cggeteventtaplist(______)~9ba1af.md) — Gets a list of currently installed event taps.
+- [`CGGetLastMouseDelta()`](cggetlastmousedelta().md) — Reports the change in mouse position since the last mouse movement event received by the application.
+- [`CGGetOnlineDisplayList(_:_:_:)`](cggetonlinedisplaylist(______)~2505e3.md) — Provides a list of displays that are online (active, mirrored, or sleeping).
+- [`utType`](cgimage/uttype.md) — The Universal Type Identifier for the image.
+- [`CGInhibitLocalEvents(_:)`](cginhibitlocalevents(__)~3b151e.md) — Turns off local hardware events in the current session. *(deprecated)*
+- [`CGMainDisplayID()`](cgmaindisplayid().md) — Returns the display ID of the main display.
+- [`CGOpenGLDisplayMaskToDisplayID(_:)`](cgopengldisplaymasktodisplayid(__)~b1008d.md) — Maps an OpenGL display mask to a display ID.
+- [`CGPointEqualToPoint(_:_:)`](cgpointequaltopoint(____)~3af89a.md) — Returns whether two points are equal. *(deprecated)*
+- [`CGPostKeyboardEvent(_:_:_:)`](cgpostkeyboardevent(______)~370f51.md) — Synthesizes a low-level keyboard event on the local machine. *(deprecated)*
+- [`CGRegisterScreenRefreshCallback(_:_:)`](cgregisterscreenrefreshcallback(____)~8f9f3f.md) — Registers a callback function to be invoked when local displays are refreshed or modified. *(deprecated)*
+- [`CGReleaseAllDisplays()`](cgreleasealldisplays().md) — Releases all captured displays.
+- [`CGReleaseDisplayFadeReservation(_:)`](cgreleasedisplayfadereservation(__)~de1ad2.md) — Releases a display fade reservation, and unfades the display if needed.
+- [`CGReleaseScreenRefreshRects(_:)`](cgreleasescreenrefreshrects(__)~1609f3.md) — Deallocates a list of rectangles that represent changed areas on local displays. *(deprecated)*
+- [`CGRestorePermanentDisplayConfiguration()`](cgrestorepermanentdisplayconfiguration().md) — Restores the permanent display configuration settings for the current user.
+- [`CGScreenRegisterMoveCallback(_:_:)`](cgscreenregistermovecallback(____)~ec1d85.md) — Registers a callback function to be invoked when an area of the display is moved. *(deprecated)*
+- [`CGScreenUnregisterMoveCallback(_:_:)`](cgscreenunregistermovecallback(____)~d36528.md) — Removes a previously registered callback function invoked when an area of the display is moved. *(deprecated)*
+- [`CGSessionCopyCurrentDictionary()`](cgsessioncopycurrentdictionary().md) — Returns information about the caller’s window server session.
+- [`CGSetDisplayTransferByByteTable(_:_:_:_:_:)`](cgsetdisplaytransferbybytetable(__________)~d67f78.md) — Sets the byte values in the 8-bit RGB gamma tables for a display.
+- [`CGSetDisplayTransferByFormula(_:_:_:_:_:_:_:_:_:_:)`](cgsetdisplaytransferbyformula(____________________)~601efc.md) — Sets the gamma function for a display by specifying the coefficients of the gamma transfer formula.
+- [`CGSetDisplayTransferByTable(_:_:_:_:_:)`](cgsetdisplaytransferbytable(__________)~dbf181.md) — Sets the color gamma function for a display by specifying the values in the RGB gamma tables.
+- [`CGSetLocalEventsFilterDuringSuppressionState(_:_:)`](cgsetlocaleventsfilterduringsuppressionstate(____)~5bdaeb.md) — Filters local hardware events from the keyboard and mouse during the short interval after a synthetic event is posted. *(deprecated)*
+- [`CGSetLocalEventsSuppressionInterval(_:)`](cgsetlocaleventssuppressioninterval(__)~522fbd.md) — Sets the time interval in seconds that local hardware events are suppressed after posting a synthetic event. *(deprecated)*
+- [`CGShieldingWindowID(_:)`](cgshieldingwindowid(__)~17555e.md) — Returns the window ID of the shield window for a captured display.
+- [`CGShieldingWindowLevel()`](cgshieldingwindowlevel().md) — Returns the window level of the shield window for a captured display.
+- [`CGSizeEqualToSize(_:_:)`](cgsizeequaltosize(____)~c24c70.md) — Returns whether two sizes are equal. *(deprecated)*
+- [`CGUnregisterScreenRefreshCallback(_:_:)`](cgunregisterscreenrefreshcallback(____)~d959af.md) — Removes a previously registered callback function invoked when local displays are refreshed or modified. *(deprecated)*
+- [`CGWaitForScreenRefreshRects(_:_:)`](cgwaitforscreenrefreshrects(____)~9e277d.md) — Waits for screen refresh operations. *(deprecated)*
+- [`CGWaitForScreenUpdateRects(_:_:_:_:_:)`](cgwaitforscreenupdaterects(__________)~b8c02a.md) — Waits for screen update operations. *(deprecated)*
+- [`CGWarpMouseCursorPosition(_:)`](cgwarpmousecursorposition(__)~f491bb.md) — Moves the mouse cursor without generating events.
+- [`CGWindowLevelForKey(_:)`](cgwindowlevelforkey(__)~736c6d.md) — Returns the window level that corresponds to one of the standard window types.
+- [`CGWindowListCopyWindowInfo(_:_:)`](cgwindowlistcopywindowinfo(____)~f6197a.md) — Generates and returns information about the selected windows in the current user session.
+- [`CGWindowListCreateDescriptionFromArray(_:)`](cgwindowlistcreatedescriptionfromarray(__)~8366fc.md) — Generates and returns information about windows with the specified window IDs.
+- [`CGWindowServerCFMachPort()`](cgwindowservercfmachport().md) — Returns a Core Foundation Mach port (CFMachPort) that corresponds to the macOS window server. *(deprecated)*
+- [`CGWindowServerCreateServerPort()`](cgwindowservercreateserverport().md)
+- [`acos(_:)`](acos(__)~03de76.md)
+- [`acosh(_:)`](acosh(__)~b89f0f.md)
+- [`asin(_:)`](asin(__)~653108.md)
+- [`asinh(_:)`](asinh(__)~c9cc32.md)
+- [`atan(_:)`](atan(__)~782208.md)
+- [`atan2(_:_:)`](atan2(____)~616ba5.md)
+- [`atanh(_:)`](atanh(__)~af6819.md)
+- [`cbrt(_:)`](cbrt(__)~8d83d2.md)
+- [`copysign(_:_:)`](copysign(____)~747e2b.md)
+- [`cos(_:)`](cos(__)~202da2.md)
+- [`cosh(_:)`](cosh(__)~d05f99.md)
+- [`erf(_:)`](erf(__)~35a318.md)
+- [`erfc(_:)`](erfc(__)~189ccc.md)
+- [`exp(_:)`](exp(__)~40d99a.md)
+- [`exp2(_:)`](exp2(__)~1be687.md)
+- [`expm1(_:)`](expm1(__)~fcec4a.md)
+- [`fdim(_:_:)`](fdim(____)~aca52d.md)
+- [`fmax(_:_:)`](fmax(____)~499f50.md)
+- [`fmin(_:_:)`](fmin(____)~60aeec.md)
+- [`hypot(_:_:)`](hypot(____)~2466e7.md)
+- [`ilogb(_:)`](ilogb(__)~094432.md)
+- [`CGColorSpaceCreateLinearized(_:)`](cgcolorspacecreatelinearized(__)~c3a13f.md)
+- [`init(src:dst:)`](cgcolorconversioninfo/init(src_dst_)~7c52fd.md) — Creates a conversion between two specified color spaces.
+- [`j0(_:)`](j0(__)~9ca8a7.md)
+- [`j1(_:)`](j1(__)~ccffe6.md)
+- [`jn(_:_:)`](jn(____)~66a88b.md)
+- [`ldexp(_:_:)`](ldexp(____)~7ac97b.md)
+- [`lgamma(_:)`](lgamma(__)~9724bc.md)
+- [`log(_:)`](log(__)~0b65aa.md)
+- [`log10(_:)`](log10(__)~b9bcea.md)
+- [`log1p(_:)`](log1p(__)~122fae.md)
+- [`log2(_:)`](log2(__)~510f69.md)
+- [`logb(_:)`](logb(__)~b14c0c.md)
+- [`nan(_:)`](nan(__)~9e9ae8.md)
+- [`nearbyint(_:)`](nearbyint(__)~c044c6.md)
+- [`nextafter(_:_:)`](nextafter(____)~5c04b0.md)
+- [`pow(_:_:)`](pow(____)~c43614.md)
+- [`remquo(_:_:)`](remquo(____)~7a902e.md)
+- [`rint(_:)`](rint(__)~f92924.md)
+- [`sin(_:)`](sin(__)~d31a8c.md)
+- [`sinh(_:)`](sinh(__)~2a9018.md)
+- [`tan(_:)`](tan(__)~7116f8.md)
+- [`tanh(_:)`](tanh(__)~f8a0df.md)
+- [`tgamma(_:)`](tgamma(__)~0d4b5b.md)
+- [`localEventsSuppressionInterval`](cgeventsource/localeventssuppressioninterval.md) — Returns the interval that local hardware events may be suppressed following the posting of a Quartz event.
+- [`pixelHeight`](cgdisplaymode/pixelheight.md)
+- [`typeID`](cgcolorconversioninfo/typeid.md) — Returns the Core Foundation type identifier for a color conversion info data type.
+- [`y0(_:)`](y0(__)~637426.md)
+- [`y1(_:)`](y1(__)~18c881.md)
+- [`yn(_:_:)`](yn(____)~101acb.md)
+- [`CGAffineTransformMake(_:_:_:_:_:_:)`](cgaffinetransformmake(____________)~6c2221.md) — Returns an affine transformation matrix constructed from values you provide.
+- [`CGColorSpaceCopyBaseColorSpace(_:)`](cgcolorspacecopybasecolorspace(__)~e6f0c5.md)
+- [`CGColorSpaceCreateCopyWithStandardRange(_:)`](cgcolorspacecreatecopywithstandardrange(__)~865626.md)
+- [`CGColorSpaceCreateExtended(_:)`](cgcolorspacecreateextended(__)~4a91c9.md)
+- [`CGColorSpaceCreateExtendedLinearized(_:)`](cgcolorspacecreateextendedlinearized(__)~c6cd3c.md)
+- [`CGColorSpaceCreateWithColorSyncProfile(_:_:)`](cgcolorspacecreatewithcolorsyncprofile(____)~d8e1d9.md)
+- [`CGColorSpaceIsHLGBased(_:)`](cgcolorspaceishlgbased(__)~da17f0.md)
+- [`CGColorSpaceIsPQBased(_:)`](cgcolorspaceispqbased(__)~888be2.md)
+- [`CGColorSpaceUsesITUR_2100TF(_:)`](cgcolorspaceusesitur_2100tf(__)~5a828e.md)
+- [`CGContextDrawConicGradient(_:_:_:_:)`](cgcontextdrawconicgradient(________)~18b0e7.md)
+- [`CGContextGetEDRTargetHeadroom(_:)`](cgcontextgetedrtargetheadroom(__)~507f3d.md)
+- [`CGConvertColorDataWithFormat(_:_:_:_:_:_:_:)`](cgconvertcolordatawithformat(______________)~3ac83a.md)
+- [`CGEnableEventStateCombining(_:)`](cgenableeventstatecombining(__)~3ef383.md) — Enables or disables the merging of actual key and mouse state with the application-specified state in a synthetic event. *(deprecated)*
+- [`CGErrorSetCallback(_:)`](cgerrorsetcallback(__)~41c055.md)
+- [`CGImageCreateCopyWithContentHeadroom(_:_:)`](cgimagecreatecopywithcontentheadroom(____)~f1da34.md)
+- [`CGInhibitLocalEvents(_:)`](cginhibitlocalevents(__)~3b151e.md) — Turns off local hardware events in the current session. *(deprecated)*
+- [`CGPDFArrayApplyBlock(_:_:_:)`](cgpdfarrayapplyblock(______)~264d08.md)
+- [`CGPDFContextBeginTag(_:_:_:)`](cgpdfcontextbegintag(______)~49627c.md)
+- [`CGPDFContextEndTag(_:)`](cgpdfcontextendtag(__)~530461.md)
+- [`CGPDFContextSetIDTree(_:_:)`](cgpdfcontextsetidtree(____)~73f30f.md)
+- [`CGPDFContextSetOutline(_:_:)`](cgpdfcontextsetoutline(____)~052928.md)
+- [`CGPDFContextSetPageTagStructureTree(_:_:)`](cgpdfcontextsetpagetagstructuretree(____)~49043f.md)
+- [`CGPDFContextSetParentTree(_:_:)`](cgpdfcontextsetparenttree(____)~aa83e2.md)
+- [`CGPDFDictionaryApplyBlock(_:_:_:)`](cgpdfdictionaryapplyblock(______)~344ae0.md)
+- [`CGPDFScannerStop(_:)`](cgpdfscannerstop(__)~ff1522.md)
+- [`CGPointMake(_:_:)`](cgpointmake(____)~362f9b.md) — Returns a point with the specified coordinates.
+- [`CGPointMakeWithDictionaryRepresentation(_:_:)`](cgpointmakewithdictionaryrepresentation(____)~b36d25.md) — Fills in a point using the contents of the specified dictionary.
+- [`CGPostKeyboardEvent(_:_:_:)`](cgpostkeyboardevent(______)~370f51.md) — Synthesizes a low-level keyboard event on the local machine. *(deprecated)*
+- [`CGPreflightListenEventAccess()`](cgpreflightlisteneventaccess().md)
+- [`CGPreflightPostEventAccess()`](cgpreflightposteventaccess().md)
+- [`CGPreflightScreenCaptureAccess()`](cgpreflightscreencaptureaccess().md)
+- [`CGRectMake(_:_:_:_:)`](cgrectmake(________)~403882.md) — Returns a rectangle with the specified coordinate and size values.
+- [`CGRectMakeWithDictionaryRepresentation(_:_:)`](cgrectmakewithdictionaryrepresentation(____)~8a7752.md) — Fills in a rectangle using the contents of the specified dictionary.
+- [`CGRegisterScreenRefreshCallback(_:_:)`](cgregisterscreenrefreshcallback(____)~8f9f3f.md) — Registers a callback function to be invoked when local displays are refreshed or modified. *(deprecated)*
+- [`CGReleaseScreenRefreshRects(_:)`](cgreleasescreenrefreshrects(__)~1609f3.md) — Deallocates a list of rectangles that represent changed areas on local displays. *(deprecated)*
+- [`CGRequestListenEventAccess()`](cgrequestlisteneventaccess().md)
+- [`CGRequestPostEventAccess()`](cgrequestposteventaccess().md)
+- [`CGRequestScreenCaptureAccess()`](cgrequestscreencaptureaccess().md)
+- [`CGScreenRegisterMoveCallback(_:_:)`](cgscreenregistermovecallback(____)~ec1d85.md) — Registers a callback function to be invoked when an area of the display is moved. *(deprecated)*
+- [`CGScreenUnregisterMoveCallback(_:_:)`](cgscreenunregistermovecallback(____)~d36528.md) — Removes a previously registered callback function invoked when an area of the display is moved. *(deprecated)*
+- [`CGSetLocalEventsFilterDuringSuppressionState(_:_:)`](cgsetlocaleventsfilterduringsuppressionstate(____)~5bdaeb.md) — Filters local hardware events from the keyboard and mouse during the short interval after a synthetic event is posted. *(deprecated)*
+- [`CGSetLocalEventsSuppressionInterval(_:)`](cgsetlocaleventssuppressioninterval(__)~522fbd.md) — Sets the time interval in seconds that local hardware events are suppressed after posting a synthetic event. *(deprecated)*
+- [`CGSizeMake(_:_:)`](cgsizemake(____)~50fd19.md) — Returns a size with the specified dimension values.
+- [`CGSizeMakeWithDictionaryRepresentation(_:_:)`](cgsizemakewithdictionaryrepresentation(____)~ac3460.md) — Fills in a size using the contents of the specified dictionary.
+- [`CGUnregisterScreenRefreshCallback(_:_:)`](cgunregisterscreenrefreshcallback(____)~d959af.md) — Removes a previously registered callback function invoked when local displays are refreshed or modified. *(deprecated)*
+- [`CGVectorMake(_:_:)`](cgvectormake(____)~d71a69.md) — Returns a vector with the specified dimension values.
+- [`CGWaitForScreenRefreshRects(_:_:)`](cgwaitforscreenrefreshrects(____)~9e277d.md) — Waits for screen refresh operations. *(deprecated)*
+- [`CGWaitForScreenUpdateRects(_:_:_:_:_:)`](cgwaitforscreenupdaterects(__________)~b8c02a.md) — Waits for screen update operations. *(deprecated)*
+- [`accessPermissions`](cgpdfdocument/accesspermissions.md)
+- [`applyWithBlock(_:)`](cgpath/applywithblock(__)~417273.md)
+- [`byteOrderInfo`](cgimage/byteorderinfo.md)
+- [`containsImageSpecificToneMappingMetadata`](cgimage/containsimagespecifictonemappingmetadata.md)
+- [`contentHeadroom`](cgimage/contentheadroom.md)
+- [`convert(width:height:to:format:from:format:options:)`](cgcolorconversioninfo/convert(width_height_to_format_from_format_options_)~748c17.md)
+- [`copyPropertyList()`](cgcolorspace/copypropertylist().md) — Returns a copy of the color space’s properties.
+- [`info`](cgdataprovider/info.md)
+- [`init(genericGrayGamma2_2Gray:alpha:)`](cgcolor/init(genericgraygamma2_2gray_alpha_)~9a72c9.md) — Creates a color in the Generic gray color space with a gamma ramp of 2.2.
+- [`init(headroom:width:height:bitsPerComponent:bitsPerPixel:bytesPerRow:space:bitmapInfo:provider:decode:shouldInterpolate:intent:)`](cgimage/init(headroom_width_height_bitspercomponent_bitsperpixel_bytesperrow_space_bitmapinfo_provider_decode_shouldinterpolate_~e54306.md)
+- [`init(iccData:)`](cgcolorspace/init(iccdata_)~44c971.md) — Creates an ICC-based color space using the ICC profile contained in the specified data.
+- [`init(optionsSrc:dst:options:)`](cgcolorconversioninfo/init(optionssrc_dst_options_)~7fc5cf.md)
+- [`init(propertyListPlist:)`](cgcolorspace/init(propertylistplist_)~a68da4.md) — Creates a color space from a property list.
+- [`init(scrollWheelEvent2Source:units:wheelCount:wheel1:wheel2:wheel3:)`](cgevent/init(scrollwheelevent2source_units_wheelcount_wheel1_wheel2_wheel3_)~d34056.md)
+- [`isHDR()`](cgcolorspace/ishdr().md)
+- [`name`](cgpdftagtype/name.md)
+- [`outline`](cgpdfdocument/outline.md)
+- [`pixelFormatInfo`](cgimage/pixelformatinfo.md)
+- [`resetClip()`](cgcontext/resetclip().md)
+- [`setEDRTargetHeadroom(_:)`](cgcontext/setedrtargetheadroom(__)~c05d0a.md)
+- [`shouldToneMap`](cgimage/shouldtonemap.md)
+- [`CGColorSpaceUsesExtendedRange(_:)`](cgcolorspaceusesextendedrange(__)~f744e5.md)
+
+## See Also
+
+### Reference
+
+- [Core Graphics Structures](core-graphics-structures.md)
+- [Core Graphics Enumerations](core-graphics-enumerations.md)
+- [Core Graphics Constants](core-graphics-constants.md)
+- [Core Graphics Data Types](core-graphics-data-types.md)

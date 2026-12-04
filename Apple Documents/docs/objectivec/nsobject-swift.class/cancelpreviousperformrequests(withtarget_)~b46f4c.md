@@ -1,0 +1,41 @@
+---
+title: "cancelPreviousPerformRequests(withTarget:)"
+path: /documentation/objectivec/nsobject-swift.class/cancelpreviousperformrequests(withtarget:)
+url: https://developer.apple.com/documentation/objectivec/nsobject-swift.class/cancelpreviousperformrequests(withtarget:)
+kind: method
+module: Objective-C Runtime
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS"
+---
+
+# cancelPreviousPerformRequests(withTarget:)
+
+*Type Method*
+
+Cancels perform requests previously registered with the [`perform(_:with:afterDelay:)`](perform(__with_afterdelay_)~beae89.md) instance method.
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS
+
+```swift
+class func cancelPreviousPerformRequests(withTarget aTarget: Any)
+```
+
+## Parameters
+
+- `aTarget`: The target for requests previously registered with the [`perform(_:with:afterDelay:)`](perform(__with_afterdelay_)~beae89.md) instance method.
+
+## Discussion
+
+All perform requests having the same target `aTarget` are canceled. This method removes perform requests only in the current run loop, not all run loops.
+
+## See Also
+
+### Sending Messages
+
+- [`perform(_:with:afterDelay:)`](perform(__with_afterdelay_)~beae89.md) — Invokes a method of the receiver on the current thread using the default mode after a delay.
+- [`perform(_:with:afterDelay:inModes:)`](perform(__with_afterdelay_inmodes_)~64f0ed.md) — Invokes a method of the receiver on the current thread using the specified modes after a delay.
+- [`performSelector(onMainThread:with:waitUntilDone:)`](performselector(onmainthread_with_waituntildone_)~420ea6.md) — Invokes a method of the receiver on the main thread using the default mode.
+- [`performSelector(onMainThread:with:waitUntilDone:modes:)`](performselector(onmainthread_with_waituntildone_modes_)~cdae13.md) — Invokes a method of the receiver on the main thread using the specified modes.
+- [`perform(_:on:with:waitUntilDone:)`](perform(__on_with_waituntildone_)~1b07e6.md) — Invokes a method of the receiver on the specified thread using the default mode.
+- [`perform(_:on:with:waitUntilDone:modes:)`](perform(__on_with_waituntildone_modes_)~c934af.md) — Invokes a method of the receiver on the specified thread using the specified modes.
+- [`performSelector(inBackground:with:)`](performselector(inbackground_with_)~6a193b.md) — Invokes a method of the receiver on a new background thread.
+- [`cancelPreviousPerformRequests(withTarget:selector:object:)`](cancelpreviousperformrequests(withtarget_selector_object_)~e4aa19.md) — Cancels perform requests previously registered with [`perform(_:with:afterDelay:)`](perform(__with_afterdelay_)~beae89.md).

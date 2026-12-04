@@ -1,0 +1,25 @@
+---
+title: "init(request:session:)"
+path: /documentation/foundation/urlsession/datataskpublisher/init(request:session:)
+url: https://developer.apple.com/documentation/foundation/urlsession/datataskpublisher/init(request:session:)
+kind: init
+module: Foundation
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# init(request:session:)
+
+*Initializer*
+
+Creates a data task publisher from the provided URL request and URL session.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+init(request: URLRequest, session: URLSession)
+```
+
+## Parameters
+
+- `request`: The [`URLRequest`](../../urlrequest.md) from which to create a URL session data task.
+- `session`: The [`URLSession`](../../urlsession.md) to create the data task.

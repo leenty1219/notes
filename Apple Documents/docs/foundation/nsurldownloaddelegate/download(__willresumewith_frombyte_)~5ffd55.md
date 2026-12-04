@@ -1,0 +1,38 @@
+---
+title: "download(_:willResumeWith:fromByte:)"
+path: /documentation/foundation/nsurldownloaddelegate/download(_:willresumewith:frombyte:)
+url: https://developer.apple.com/documentation/foundation/nsurldownloaddelegate/download(_:willresumewith:frombyte:)
+kind: method
+module: Foundation
+platforms: "macOS 10.2+"
+---
+
+# download(_:willResumeWith:fromByte:)
+
+*Instance Method*
+
+Sent when a download object has received a response from the server after attempting to resume a download.
+
+**Availability:** macOS 10.2+
+
+```swift
+optional func download(_ download: NSURLDownload, willResumeWith response: URLResponse, fromByte startingByte: Int64)
+```
+
+## Parameters
+
+- `download`: The URL download object sending the message.
+- `response`: The URL response received from the server in response to an attempt to resume a download.
+- `startingByte`: The location of the start of the resumed data, in bytes.
+
+## See Also
+
+### Download Data and Responses
+
+- [`download(_:decideDestinationWithSuggestedFilename:)`](download(__decidedestinationwithsuggestedfilename_)~7d23f9.md) — The delegate receives this message when `download` has determined a suggested filename for the downloaded file.
+- [`downloadDidBegin(_:)`](downloaddidbegin(__)~0962e3.md) — Sent immediately after a download object begins a download.
+- [`download(_:didCreateDestination:)`](download(__didcreatedestination_)~cc7e00.md) — Sent when the destination file is created.
+- [`download(_:didReceive:)`](download(__didreceive_)-817z3~af2c6e.md) — Sent when a download object has received sufficient load data to construct the NSURLResponse object for the download.
+- [`download(_:didReceiveDataOfLength:)`](download(__didreceivedataoflength_)~12cf72.md) — Sent as a download object receives data incrementally.
+- [`download(_:shouldDecodeSourceDataOfMIMEType:)`](download(__shoulddecodesourcedataofmimetype_)~6ae6b9.md) — Sent when a download object determines that the downloaded file is encoded to inquire whether the file should be automatically decoded.
+- [`download(_:willSend:redirectResponse:)`](download(__willsend_redirectresponse_)~bceec8.md) — Sent when the download object determines that it must change URLs in order to continue loading a request.

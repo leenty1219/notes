@@ -1,0 +1,35 @@
+---
+title: "withDay"
+path: /documentation/corefoundation/cfiso8601dateformatoptions/withday
+url: https://developer.apple.com/documentation/corefoundation/cfiso8601dateformatoptions/withday
+kind: property
+module: Core Foundation
+platforms: "iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.1+, macOS 10.12+, tvOS 10.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# withDay
+
+*Type Property*
+
+**Availability:** iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.1+, macOS 10.12+, tvOS 10.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+static var withDay: CFISO8601DateFormatOptions { get }
+```
+
+## See Also
+
+### Constants
+
+- [`withColonSeparatorInTime`](withcolonseparatorintime.md)
+- [`withColonSeparatorInTimeZone`](withcolonseparatorintimezone.md)
+- [`withDashSeparatorInDate`](withdashseparatorindate.md)
+- [`withFullDate`](withfulldate.md)
+- [`withFullTime`](withfulltime.md)
+- [`withInternetDateTime`](withinternetdatetime.md)
+- [`withMonth`](withmonth.md)
+- [`withSpaceBetweenDateAndTime`](withspacebetweendateandtime.md)
+- [`withTime`](withtime.md)
+- [`withTimeZone`](withtimezone.md)
+- [`withWeekOfYear`](withweekofyear.md)
+- [`withYear`](withyear.md)

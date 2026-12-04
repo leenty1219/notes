@@ -1,0 +1,44 @@
+---
+title: "index(afterRun:)"
+path: /documentation/foundation/attributedstringprotocol/index(afterrun:)
+url: https://developer.apple.com/documentation/foundation/attributedstringprotocol/index(afterrun:)
+kind: method
+module: Foundation
+platforms: "iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+"
+---
+
+# index(afterRun:)
+
+*Instance Method*
+
+Returns the position of the run immediately after a run indicated by an index.
+
+**Availability:** iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+
+
+```swift
+func index(afterRun i: AttributedString.Index) -> AttributedString.Index
+```
+
+## Parameters
+
+- `i`: The index of a run in the attributed string.
+
+## Return Value
+
+The position of first run immediately after the end of `i`-th run.
+
+## See Also
+
+### Accessing Indices
+
+- [`startIndex`](startindex.md) — The position of the first character in a nonempty attributed string.
+- [`endIndex`](endindex.md) — A string’s past-the-end position — the position one greater than the last valid subscript argument.
+- [`index(_:offsetByCharacters:)`](index(__offsetbycharacters_)~c4deee.md) — Returns the position of the character offset a given distance, measured in characters, from a given string index.
+- [`index(_:offsetByRuns:)`](index(__offsetbyruns_)~6f7d5c.md) — Returns the position of the run offset a given number of runs from a given string index.
+- [`index(_:offsetByUnicodeScalars:)`](index(__offsetbyunicodescalars_)~fae9e5.md) — Returns the position of the Unicode scalar offset a given distance, measured in Unicode scalars, from a given string index.
+- [`index(afterCharacter:)`](index(aftercharacter_)~b2f80e.md) — Returns the position of the character immediately after another charcter indicated by an index.
+- [`index(afterUnicodeScalar:)`](index(afterunicodescalar_)~6de1ad.md) — Returns the position of the Unicode scalar immediately after a Unicode scalar indicated by an index.
+- [`index(beforeCharacter:)`](index(beforecharacter_)~7ff2ea.md) — Returns the position of the character immediately before another charcter indicated by an index.
+- [`index(beforeRun:)`](index(beforerun_)~fcfe70.md) — Returns the position of the run immediately before a run indicated by an index.
+- [`index(beforeUnicodeScalar:)`](index(beforeunicodescalar_)~29660d.md) — Returns the position of the Unicode scalar immediately before a Unicode scalar indicated by an index.
+- [`AttributedString.Index`](../attributedstring/index.md) — A type that represents the position of a character or code unit within an attributed string.

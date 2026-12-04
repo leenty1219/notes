@@ -1,0 +1,36 @@
+---
+title: "HKBodyTemperatureSensorLocation.armpit"
+path: /documentation/healthkit/hkbodytemperaturesensorlocation/armpit
+url: https://developer.apple.com/documentation/healthkit/hkbodytemperaturesensorlocation/armpit
+kind: case
+module: HealthKit
+platforms: "iOS 8.0+, iPadOS 8.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# HKBodyTemperatureSensorLocation.armpit
+
+*Case*
+
+The temperature was taken in the armpit.
+
+**Availability:** iOS 8.0+, iPadOS 8.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+case armpit
+```
+
+## See Also
+
+### Locations
+
+- [`HKBodyTemperatureSensorLocation.other`](other.md) — The temperature was taken at a location that is not otherwise in this list.
+- [`HKBodyTemperatureSensorLocation.body`](body.md) — The temperature was taken on the body.
+- [`HKBodyTemperatureSensorLocation.ear`](ear.md) — The temperature was taken in the ear.
+- [`HKBodyTemperatureSensorLocation.finger`](finger.md) — The temperature was taken at the finger.
+- [`HKBodyTemperatureSensorLocation.gastroIntestinal`](gastrointestinal.md) — The temperature was taken inside the gastrointestinal tract.
+- [`HKBodyTemperatureSensorLocation.mouth`](mouth.md) — The temperature was taken in the mouth.
+- [`HKBodyTemperatureSensorLocation.rectum`](rectum.md) — The temperature was taken in the rectum.
+- [`HKBodyTemperatureSensorLocation.toe`](toe.md) — The temperature was taken at the toe.
+- [`HKBodyTemperatureSensorLocation.earDrum`](eardrum.md) — The temperature was taken on the eardrum.
+- [`HKBodyTemperatureSensorLocation.temporalArtery`](temporalartery.md) — The temperature was taken at the temporal artery.
+- [`HKBodyTemperatureSensorLocation.forehead`](forehead.md) — The temperature was taken on the forehead.

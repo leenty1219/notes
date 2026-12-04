@@ -1,0 +1,387 @@
+---
+title: "Network Functions"
+path: /documentation/network/network-functions
+url: https://developer.apple.com/documentation/network/network-functions
+kind: collectionGroup
+module: Network
+---
+
+# Network Functions
+
+*API Collection*
+
+Access Network framework functions used in C.
+
+## Topics
+
+### Functions
+
+- [`nw_advertise_descriptor_copy_txt_record_object(_:)`](nw_advertise_descriptor_copy_txt_record_object(__)~cceda2.md) — Accesses the TXT record to advertise with the service.
+- [`nw_advertise_descriptor_create_application_service(_:)`](nw_advertise_descriptor_create_application_service(__)~105875.md)
+- [`nw_advertise_descriptor_create_bonjour_service(_:_:_:)`](nw_advertise_descriptor_create_bonjour_service(______)~89b8c3.md) — Initializes a Bonjour service to advertise.
+- [`nw_advertise_descriptor_get_application_service_name(_:)`](nw_advertise_descriptor_get_application_service_name(__)~39f8a1.md)
+- [`nw_advertise_descriptor_get_no_auto_rename(_:)`](nw_advertise_descriptor_get_no_auto_rename(__)~5ef60d.md) — Checks whether the service prohibits automatic renaming in the event of a name conflict.
+- [`nw_advertise_descriptor_set_no_auto_rename(_:_:)`](nw_advertise_descriptor_set_no_auto_rename(____)~182792.md) — Sets a Boolean to indicate whether the service prohibits automatic renaming in the event of a name conflict.
+- [`nw_advertise_descriptor_set_txt_record(_:_:_:)`](nw_advertise_descriptor_set_txt_record(______)~baf5cd.md) — Sets the TXT record as a raw buffer to advertise with the service.
+- [`nw_advertise_descriptor_set_txt_record_object(_:_:)`](nw_advertise_descriptor_set_txt_record_object(____)~d7542c.md) — Sets the TXT record to advertise with the service.
+- [`nw_browse_descriptor_create_application_service(_:)`](nw_browse_descriptor_create_application_service(__)~465f55.md)
+- [`nw_browse_descriptor_create_bonjour_service(_:_:)`](nw_browse_descriptor_create_bonjour_service(____)~55623d.md) — Initializes a service descriptor used to discover a Bonjour service.
+- [`nw_browse_descriptor_get_application_service_name(_:)`](nw_browse_descriptor_get_application_service_name(__)~b80343.md)
+- [`nw_browse_descriptor_get_bonjour_service_domain(_:)`](nw_browse_descriptor_get_bonjour_service_domain(__)~e40822.md) — Accesses the Bonjour service domain set on a browse descriptor.
+- [`nw_browse_descriptor_get_bonjour_service_type(_:)`](nw_browse_descriptor_get_bonjour_service_type(__)~6d280b.md) — Accesses the Bonjour service type set on a browse descriptor.
+- [`nw_browse_descriptor_get_include_txt_record(_:)`](nw_browse_descriptor_get_include_txt_record(__)~8bb954.md) — Checks if the browse descriptor requires including associated TXT records with all results.
+- [`nw_browse_descriptor_set_include_txt_record(_:_:)`](nw_browse_descriptor_set_include_txt_record(____)~d51ccb.md) — Requires including associated TXT records with all results generated for this service descriptor.
+- [`nw_browse_result_copy_endpoint(_:)`](nw_browse_result_copy_endpoint(__)~0a719a.md) — The discovered service endpoint.
+- [`nw_browse_result_copy_txt_record_object(_:)`](nw_browse_result_copy_txt_record_object(__)~d15731.md) — Accesses the TXT record associated with a discovered service.
+- [`nw_browse_result_enumerate_interfaces(_:_:)`](nw_browse_result_enumerate_interfaces(____)~71661b.md) — Enumerates the list of interfaces on which the service was discovered.
+- [`nw_browse_result_get_changes(_:_:)`](nw_browse_result_get_changes(____)~561c94.md) — Compares two discovered services and calculates changes between them.
+- [`nw_browse_result_get_interfaces_count(_:)`](nw_browse_result_get_interfaces_count(__)~f9ae5a.md) — Accesses the number of interfaces associated with a discovered service.
+- [`nw_browser_cancel(_:)`](nw_browser_cancel(__)~1d7261.md) — Stops browsing for services.
+- [`nw_browser_copy_browse_descriptor(_:)`](nw_browser_copy_browse_descriptor(__)~e8a484.md) — Accesses the service descriptor with which the browser was created.
+- [`nw_browser_copy_parameters(_:)`](nw_browser_copy_parameters(__)~72d684.md) — Accesses the parameters with which the browser was created.
+- [`nw_browser_create(_:_:)`](nw_browser_create(____)~3b197d.md) — Initializes a browser with a type of service to discover.
+- [`nw_browser_set_browse_results_changed_handler(_:_:)`](nw_browser_set_browse_results_changed_handler(____)~8f0e60.md) — Sets the handler to receive updates about discovered services.
+- [`nw_browser_set_queue(_:_:)`](nw_browser_set_queue(____)~b87df9.md) — Sets the queue on which all browser events will be delivered.
+- [`nw_browser_set_state_changed_handler(_:_:)`](nw_browser_set_state_changed_handler(____)~ee85cf.md) — Sets a handler to receive browser state updates.
+- [`nw_browser_start(_:)`](nw_browser_start(__)~28048c.md) — Starts browsing for services.
+- [`nw_connection_access_establishment_report(_:_:_:)`](nw_connection_access_establishment_report(______)~5325d9.md) — Requests a copy of the connection’s establishment report once the connection is in the ready state.
+- [`nw_connection_batch(_:_:)`](nw_connection_batch(____)~f0e4f0.md) — Defines a block in which calls to send and receive are processed as a batch to improve performance.
+- [`nw_connection_cancel(_:)`](nw_connection_cancel(__)~9a965b.md) — Cancels the connection and gracefully disconnects any established network protocols.
+- [`nw_connection_cancel_current_endpoint(_:)`](nw_connection_cancel_current_endpoint(__)~a1fe69.md) — Causes the current endpoint to be rejected, allowing the connection to try another resolved address.
+- [`nw_connection_copy_current_path(_:)`](nw_connection_copy_current_path(__)~bf9d43.md) — Accesses the network path the connection is using.
+- [`nw_connection_copy_description(_:)`](nw_connection_copy_description(__)~2ca1eb.md) — Copies the description of the connection as a string.
+- [`nw_connection_copy_endpoint(_:)`](nw_connection_copy_endpoint(__)~6c92dc.md) — Accesses the endpoint with which the connection was created.
+- [`nw_connection_copy_parameters(_:)`](nw_connection_copy_parameters(__)~c7f760.md) — Accesses the parameters with which the connection was created.
+- [`nw_connection_copy_protocol_metadata(_:_:)`](nw_connection_copy_protocol_metadata(____)~b6cd53.md) — Retrieves the connection-wide metadata for a specific protocol.
+- [`nw_connection_create(_:_:)`](nw_connection_create(____)~437d68.md) — Initializes a new connection to a remote endpoint.
+- [`nw_connection_create_new_data_transfer_report(_:)`](nw_connection_create_new_data_transfer_report(__)~558b7f.md) — Begins a new data transfer report, which can later be collected.
+- [`nw_connection_force_cancel(_:)`](nw_connection_force_cancel(__)~5055a8.md) — Cancels the connection and immediately disconnects any established network protocols.
+- [`nw_connection_get_maximum_datagram_size(_:)`](nw_connection_get_maximum_datagram_size(__)~43348e.md) — Accesses the maximum size of a datagram message that can be sent on a connection.
+- [`nw_connection_group_cancel(_:)`](nw_connection_group_cancel(__)~753d24.md) — Cancels the connection group object and leaves the network group.
+- [`nw_connection_group_copy_descriptor(_:)`](nw_connection_group_copy_descriptor(__)~506064.md) — Accesses the descriptor of the group you use to initialize the connection group.
+- [`nw_connection_group_copy_local_endpoint_for_message(_:_:)`](nw_connection_group_copy_local_endpoint_for_message(____)~5f05b7.md) — Accesses the local address and port you use to receive the message.
+- [`nw_connection_group_copy_parameters(_:)`](nw_connection_group_copy_parameters(__)~c10eba.md) — Accesses the parameters with which you initialize the connection group.
+- [`nw_connection_group_copy_path_for_message(_:_:)`](nw_connection_group_copy_path_for_message(____)~ebb4e0.md) — Accesses the network path on which you receive the message.
+- [`nw_connection_group_copy_protocol_metadata(_:_:)`](nw_connection_group_copy_protocol_metadata(____)~aed216.md)
+- [`nw_connection_group_copy_protocol_metadata_for_message(_:_:_:)`](nw_connection_group_copy_protocol_metadata_for_message(______)~17a326.md)
+- [`nw_connection_group_copy_remote_endpoint_for_message(_:_:)`](nw_connection_group_copy_remote_endpoint_for_message(____)~e6638e.md) — Accesses the endpoint that originates the message you receive.
+- [`nw_connection_group_create(_:_:)`](nw_connection_group_create(____)~e6b150.md) — Initializes a new connection group with a group identifier.
+- [`nw_connection_group_extract_connection(_:_:_:)`](nw_connection_group_extract_connection(______)~a72cb9.md)
+- [`nw_connection_group_extract_connection_for_message(_:_:)`](nw_connection_group_extract_connection_for_message(____)~a119fd.md) — Converts a message you receive from an endpoint into a connection object that you use for long-term communication with that endpoint.
+- [`nw_connection_group_reinsert_extracted_connection(_:_:)`](nw_connection_group_reinsert_extracted_connection(____)~4e2826.md)
+- [`nw_connection_group_reply(_:_:_:_:)`](nw_connection_group_reply(________)~6ed893.md) — Sends a reply to the specific endpoint that originates a group message you receive.
+- [`nw_connection_group_send_message(_:_:_:_:_:)`](nw_connection_group_send_message(__________)~5e6656.md) — Sends data to the entire group, or to a specific member of the group.
+- [`nw_connection_group_set_new_connection_handler(_:_:)`](nw_connection_group_set_new_connection_handler(____)~c6e96a.md)
+- [`nw_connection_group_set_queue(_:_:)`](nw_connection_group_set_queue(____)~7ed732.md) — Sets the queue on which you handle connection group events.
+- [`nw_connection_group_set_receive_handler(_:_:_:_:)`](nw_connection_group_set_receive_handler(________)~8f924d.md) — Sets a handler that receives inbound messages from members of the group.
+- [`nw_connection_group_set_state_changed_handler(_:_:)`](nw_connection_group_set_state_changed_handler(____)~d3d785.md) — Sets a handler that receives connection group state updates.
+- [`nw_connection_group_start(_:)`](nw_connection_group_start(__)~a64895.md) — Joins the group and registers to receive messages.
+- [`nw_connection_receive(_:_:_:_:)`](nw_connection_receive(________)~25e299.md) — Schedules a single receive completion handler, with a range indicating how many bytes the handler can receive at one time.
+- [`nw_connection_receive_message(_:_:)`](nw_connection_receive_message(____)~451660.md) — Schedules a single receive completion handler for a complete message, as opposed to a range of bytes.
+- [`nw_connection_restart(_:)`](nw_connection_restart(__)~b80a7e.md) — Restarts a connection that is in the waiting state.
+- [`nw_connection_send(_:_:_:_:_:)`](nw_connection_send(__________)~9904c3.md) — Sends data on a connection.
+- [`nw_connection_set_better_path_available_handler(_:_:)`](nw_connection_set_better_path_available_handler(____)~837b9a.md) — Sets a handler that receives updates when an alternative network path is preferred over the current path.
+- [`nw_connection_set_path_changed_handler(_:_:)`](nw_connection_set_path_changed_handler(____)~6ef5d7.md) — Sets a handler that receives network path updates.
+- [`nw_connection_set_queue(_:_:)`](nw_connection_set_queue(____)~58bf38.md) — Sets the queue on which all connection events are delivered.
+- [`nw_connection_set_state_changed_handler(_:_:)`](nw_connection_set_state_changed_handler(____)~4acb55.md) — Sets a handler to receive connection state updates.
+- [`nw_connection_set_viability_changed_handler(_:_:)`](nw_connection_set_viability_changed_handler(____)~210893.md) — Sets a handler that receives updates when data can be sent and received.
+- [`nw_connection_start(_:)`](nw_connection_start(__)~54b9e8.md) — Starts establishing a connection.
+- [`nw_content_context_copy_antecedent(_:)`](nw_content_context_copy_antecedent(__)~7e5984.md) — Accesses the optional message context that must be sent before the context you are sending.
+- [`nw_content_context_copy_protocol_metadata(_:_:)`](nw_content_context_copy_protocol_metadata(____)~ba0d69.md) — Retreives the metadata associated with a specific protocol.
+- [`nw_content_context_create(_:)`](nw_content_context_create(__)~a02269.md) — Initializes a custom message context.
+- [`nw_content_context_foreach_protocol_metadata(_:_:)`](nw_content_context_foreach_protocol_metadata(____)~f53aa7.md) — Iterates through all protocol metadata associated with the message context.
+- [`nw_content_context_get_expiration_milliseconds(_:)`](nw_content_context_get_expiration_milliseconds(__)~11fadb.md) — Accesses the expiration set for this message context.
+- [`nw_content_context_get_identifier(_:)`](nw_content_context_get_identifier(__)~36867f.md) — Accesses the identifier used to create this message context.
+- [`nw_content_context_get_is_final(_:)`](nw_content_context_get_is_final(__)~9db092.md) — Checks whether this context represents the final message being received.
+- [`nw_content_context_get_relative_priority(_:)`](nw_content_context_get_relative_priority(__)~ebcf70.md) — Accesses the relative value of priority used to reorder contexts when sending.
+- [`nw_content_context_set_antecedent(_:_:)`](nw_content_context_set_antecedent(____)~9cb611.md) — Set an optional message context that must be sent before the context you are sending.
+- [`nw_content_context_set_expiration_milliseconds(_:_:)`](nw_content_context_set_expiration_milliseconds(____)~ee51a9.md) — Sets the number of milliseconds after which sending the data associated with this context must begin, otherwise the data is discarded.
+- [`nw_content_context_set_is_final(_:_:)`](nw_content_context_set_is_final(____)~f0a14c.md) — Sets a Boolean indicating if this context represents the final message being sent.
+- [`nw_content_context_set_metadata_for_protocol(_:_:)`](nw_content_context_set_metadata_for_protocol(____)~525846.md) — Sets protocol metadata to configure per-message or per-packet properties.
+- [`nw_content_context_set_relative_priority(_:_:)`](nw_content_context_set_relative_priority(____)~a51221.md) — Sets the relative value of priority used to reorder contexts when sending.
+- [`nw_data_transfer_report_collect(_:_:_:)`](nw_data_transfer_report_collect(______)~5dfd0b.md) — Stops an outstanding data transfer report and calculates the results.
+- [`nw_data_transfer_report_copy_path_interface(_:_:)`](nw_data_transfer_report_copy_path_interface(____)~4a91b2.md) — Accesses the network interface the path used.
+- [`nw_data_transfer_report_get_duration_milliseconds(_:)`](nw_data_transfer_report_get_duration_milliseconds(__)~f84fe8.md) — Checks the duration of the data transfer report, from when it was started to when it was collected.
+- [`nw_data_transfer_report_get_path_count(_:)`](nw_data_transfer_report_get_path_count(__)~fb97f7.md) — Checks the number of valid paths in the report.
+- [`nw_data_transfer_report_get_path_radio_type(_:_:)`](nw_data_transfer_report_get_path_radio_type(____)~346eab.md)
+- [`nw_data_transfer_report_get_received_application_byte_count(_:_:)`](nw_data_transfer_report_get_received_application_byte_count(____)~b820d2.md) — Accesses the number of bytes the connection delivered.
+- [`nw_data_transfer_report_get_received_ip_packet_count(_:_:)`](nw_data_transfer_report_get_received_ip_packet_count(____)~90b70d.md) — Accesses the number of IP packets the connection received.
+- [`nw_data_transfer_report_get_received_transport_byte_count(_:_:)`](nw_data_transfer_report_get_received_transport_byte_count(____)~9599a4.md) — Accesses the number of bytes the transport protocol delivered.
+- [`nw_data_transfer_report_get_received_transport_duplicate_byte_count(_:_:)`](nw_data_transfer_report_get_received_transport_duplicate_byte_count(____)~800381.md) — Accesses the number of duplicated bytes the transport protocol detected.
+- [`nw_data_transfer_report_get_received_transport_out_of_order_byte_count(_:_:)`](nw_data_transfer_report_get_received_transport_out_of_order_byte_count(____)~fbfab4.md) — Accesses the number of bytes the transport protocol received out of order.
+- [`nw_data_transfer_report_get_sent_application_byte_count(_:_:)`](nw_data_transfer_report_get_sent_application_byte_count(____)~56f5b3.md) — Accesses the number of bytes sent on the connection.
+- [`nw_data_transfer_report_get_sent_ip_packet_count(_:_:)`](nw_data_transfer_report_get_sent_ip_packet_count(____)~5b802b.md) — Accesses the number of IP packets the connection sent.
+- [`nw_data_transfer_report_get_sent_transport_byte_count(_:_:)`](nw_data_transfer_report_get_sent_transport_byte_count(____)~2ccb5a.md) — Accesses the number of bytes sent into the transport protocol.
+- [`nw_data_transfer_report_get_sent_transport_retransmitted_byte_count(_:_:)`](nw_data_transfer_report_get_sent_transport_retransmitted_byte_count(____)~4b8e46.md) — Accesses the number of bytes the transport protocol retransmitted.
+- [`nw_data_transfer_report_get_state(_:)`](nw_data_transfer_report_get_state(__)~f805f0.md) — Checks whether a data transfer report is collected.
+- [`nw_data_transfer_report_get_transport_minimum_rtt_milliseconds(_:_:)`](nw_data_transfer_report_get_transport_minimum_rtt_milliseconds(____)~855eb8.md) — Accesses the minimum round-trip time the transport protocol measured, in milliseconds.
+- [`nw_data_transfer_report_get_transport_rtt_variance(_:_:)`](nw_data_transfer_report_get_transport_rtt_variance(____)~810622.md) — Accesses the variance of the round-trip time the transport protocol measured.
+- [`nw_data_transfer_report_get_transport_smoothed_rtt_milliseconds(_:_:)`](nw_data_transfer_report_get_transport_smoothed_rtt_milliseconds(____)~6cd8d5.md) — Accesses the smoothed round-trip time the transport protocol measured, in milliseconds.
+- [`nw_endpoint_copy_address_string(_:)`](nw_endpoint_copy_address_string(__)~b6dcc1.md) — Copies the address of an endpoint as a string.
+- [`nw_endpoint_copy_port_string(_:)`](nw_endpoint_copy_port_string(__)~55bce4.md) — Copies the port of an endpoint as a string.
+- [`nw_endpoint_copy_txt_record(_:)`](nw_endpoint_copy_txt_record(__)~17f0ae.md)
+- [`nw_endpoint_create_address(_:)`](nw_endpoint_create_address(__)~fb7a9f.md) — Creates a network endpoint with an address structure.
+- [`nw_endpoint_create_bonjour_service(_:_:_:)`](nw_endpoint_create_bonjour_service(______)~691999.md) — Creates a network endpoint with a Bonjour service name, type, and domain.
+- [`nw_endpoint_create_host(_:_:)`](nw_endpoint_create_host(____)~8d32ac.md) — Creates a network endpoint with a hostname and port, where the hostname may be interpreted as an IP address.
+- [`nw_endpoint_create_url(_:)`](nw_endpoint_create_url(__)~82a095.md) — Creates a network endpoint with a URL string.
+- [`nw_endpoint_get_address(_:)`](nw_endpoint_get_address(__)~095ac3.md) — Accesses the address structure stored in an address endpoint.
+- [`nw_endpoint_get_bonjour_service_domain(_:)`](nw_endpoint_get_bonjour_service_domain(__)~4460fe.md) — Accesses the Bonjour service domain stored in an endpoint.
+- [`nw_endpoint_get_bonjour_service_name(_:)`](nw_endpoint_get_bonjour_service_name(__)~31c95f.md) — Accesses the Bonjour service name stored in an endpoint.
+- [`nw_endpoint_get_bonjour_service_type(_:)`](nw_endpoint_get_bonjour_service_type(__)~2d38ec.md) — Accesses the Bonjour service type stored in an endpoint.
+- [`nw_endpoint_get_hostname(_:)`](nw_endpoint_get_hostname(__)~3d4b30.md) — Accesses the hostname stored in an endpoint.
+- [`nw_endpoint_get_port(_:)`](nw_endpoint_get_port(__)~066cc9.md) — Accesses the port stored in an endpoint, in host-byte order.
+- [`nw_endpoint_get_signature(_:_:)`](nw_endpoint_get_signature(____)~8144fa.md)
+- [`nw_endpoint_get_type(_:)`](nw_endpoint_get_type(__)~13aedb.md) — Accesses the type of a endpoint.
+- [`nw_endpoint_get_url(_:)`](nw_endpoint_get_url(__)~520a1c.md) — Accesses the URL string stored in an endpoint.
+- [`nw_error_copy_cf_error(_:)`](nw_error_copy_cf_error(__)~7ae65c.md) — Returns a copy of a network error.
+- [`nw_error_get_error_code(_:)`](nw_error_get_error_code(__)~0891c9.md) — Accesses the specific code of the network error.
+- [`nw_error_get_error_domain(_:)`](nw_error_get_error_domain(__)~95200b.md) — Accesses the domain of the network error.
+- [`nw_establishment_report_copy_proxy_endpoint(_:)`](nw_establishment_report_copy_proxy_endpoint(__)~d78620.md) — Accesses the endpoint of the proxy the connection used.
+- [`nw_establishment_report_enumerate_protocols(_:_:)`](nw_establishment_report_enumerate_protocols(____)~5727b4.md) — Iterates a list of protocol handshakes in order from first completed to last completed.
+- [`nw_establishment_report_enumerate_resolution_reports(_:_:)`](nw_establishment_report_enumerate_resolution_reports(____)~f0a756.md)
+- [`nw_establishment_report_enumerate_resolutions(_:_:)`](nw_establishment_report_enumerate_resolutions(____)~0eb6d8.md) — Iterates a list of resolution steps performed during connection establishment, in order from first resolved to last resolved.
+- [`nw_establishment_report_get_attempt_started_after_milliseconds(_:)`](nw_establishment_report_get_attempt_started_after_milliseconds(__)~19cf68.md) — Accesses the time between the call to start and the beginning of the successful connection attempt, in milliseconds.
+- [`nw_establishment_report_get_duration_milliseconds(_:)`](nw_establishment_report_get_duration_milliseconds(__)~1dda24.md) — Checks the total duration of the successful connection establishment attempt, from the preparing state to the ready state.
+- [`nw_establishment_report_get_previous_attempt_count(_:)`](nw_establishment_report_get_previous_attempt_count(__)~e0e1b8.md) — Checks the number of attempts made before the successful attempt, when the connection moved from the preparing state back to the waiting state.
+- [`nw_establishment_report_get_proxy_configured(_:)`](nw_establishment_report_get_proxy_configured(__)~8449d6.md) — Checks whether a proxy was configured on the connection.
+- [`nw_establishment_report_get_used_proxy(_:)`](nw_establishment_report_get_used_proxy(__)~c7930f.md) — Checks whether the connection used a proxy.
+- [`nw_ethernet_channel_cancel(_:)`](nw_ethernet_channel_cancel(__)~7f90b2.md) — Unregisters the channel from the interface.
+- [`nw_ethernet_channel_create(_:_:)`](nw_ethernet_channel_create(____)~8f8212.md) — Initializes an Ethernet channel on a specific interface with a custom Ethernet type.
+- [`nw_ethernet_channel_create_with_parameters(_:_:_:)`](nw_ethernet_channel_create_with_parameters(______)~48ce81.md)
+- [`nw_ethernet_channel_get_maximum_payload_size(_:)`](nw_ethernet_channel_get_maximum_payload_size(__)~ac2811.md)
+- [`nw_ethernet_channel_send(_:_:_:_:_:)`](nw_ethernet_channel_send(__________)~ff19a0.md) — Sends a single Ethernet frame over a channel to a specific Ethernet address.
+- [`nw_ethernet_channel_set_queue(_:_:)`](nw_ethernet_channel_set_queue(____)~7c5879.md) — Sets the queue on which all channel events are delivered.
+- [`nw_ethernet_channel_set_receive_handler(_:_:)`](nw_ethernet_channel_set_receive_handler(____)~7c29eb.md) — Sets a handler to receive inbound Ethernet frames.
+- [`nw_ethernet_channel_set_state_changed_handler(_:_:)`](nw_ethernet_channel_set_state_changed_handler(____)~a3a9e9.md) — Sets a handler to receive channel state updates.
+- [`nw_ethernet_channel_start(_:)`](nw_ethernet_channel_start(__)~b11095.md) — Starts the process of registering the channel.
+- [`nw_framer_async(_:_:)`](nw_framer_async(____)~cd9f16.md) — Requests that a block be executed on the connection’s internal scheduling context.
+- [`nw_framer_copy_local_endpoint(_:)`](nw_framer_copy_local_endpoint(__)~52d35b.md) — Accesses the local endpoint of the connection in which your protocol is running.
+- [`nw_framer_copy_options(_:)`](nw_framer_copy_options(__)~44cc9a.md)
+- [`nw_framer_copy_parameters(_:)`](nw_framer_copy_parameters(__)~78f14c.md) — Accesses the parameters of the connection in which your protocol is running.
+- [`nw_framer_copy_remote_endpoint(_:)`](nw_framer_copy_remote_endpoint(__)~8bed77.md) — Accesses the remote endpoint of the connection in which your protocol is running.
+- [`nw_framer_create_definition(_:_:_:)`](nw_framer_create_definition(______)~2831db.md) — Initializes a new protocol definition based on your protocol implementation.
+- [`nw_framer_create_options(_:)`](nw_framer_create_options(__)~34e0c3.md) — Initializes a set of protocol options with a custom framer definition.
+- [`nw_framer_deliver_input(_:_:_:_:_:)`](nw_framer_deliver_input(__________)~fc7489.md) — Delivers an inbound message containing arbitrary data from your protocol to the application.
+- [`nw_framer_deliver_input_no_copy(_:_:_:_:)`](nw_framer_deliver_input_no_copy(________)~cdf26b.md) — Delivers an inbound message containing a specific number of next received bytes.
+- [`nw_framer_mark_failed_with_error(_:_:)`](nw_framer_mark_failed_with_error(____)~09df3f.md) — Indicates to a connection that your protocol has encountered an error, or has gracefully closed.
+- [`nw_framer_mark_ready(_:)`](nw_framer_mark_ready(__)~b8f80f.md) — Indicates to a connection that your protocol’s handshake is complete.
+- [`nw_framer_message_access_value(_:_:_:)`](nw_framer_message_access_value(______)~fc1653.md) — Accesses a custom value stored in a framer message.
+- [`nw_framer_message_copy_object_value(_:_:)`](nw_framer_message_copy_object_value(____)~e1cf78.md) — Accesses an NSObject value stored in a framer message.
+- [`nw_framer_message_create(_:)`](nw_framer_message_create(__)~623634.md) — Initializes an empty message from within a framer implementation.
+- [`nw_framer_message_set_object_value(_:_:_:)`](nw_framer_message_set_object_value(______)~fc3495.md) — Sets an NSObject value to be stored in a framer message.
+- [`nw_framer_message_set_value(_:_:_:_:)`](nw_framer_message_set_value(________)~42f672.md) — Sets a value to be stored in a framer message, with a completion to call to disposed the stored value when the message is released.
+- [`nw_framer_options_copy_object_value(_:_:)`](nw_framer_options_copy_object_value(____)~6caa0e.md)
+- [`nw_framer_options_set_object_value(_:_:_:)`](nw_framer_options_set_object_value(______)~b6efb3.md)
+- [`nw_framer_parse_input(_:_:_:_:_:)`](nw_framer_parse_input(__________)~3e13f3.md) — Examines the content of input data while inside your input handler block.
+- [`nw_framer_parse_output(_:_:_:_:_:)`](nw_framer_parse_output(__________)~569a98.md) — Examines the content of output data while inside your output handler.
+- [`nw_framer_pass_through_input(_:)`](nw_framer_pass_through_input(__)~27ce49.md) — Indicates that your protocol no longer needs to handle input data.
+- [`nw_framer_pass_through_output(_:)`](nw_framer_pass_through_output(__)~618439.md) — Indicates that your protocol no longer needs to handle output data.
+- [`nw_framer_prepend_application_protocol(_:_:)`](nw_framer_prepend_application_protocol(____)~14cc84.md) — Dynamically adds another protocol that will run above your protocol after your protocol calls [`nw_framer_mark_ready(_:)`](nw_framer_mark_ready(__)~b8f80f.md).
+- [`nw_framer_protocol_create_message(_:)`](nw_framer_protocol_create_message(__)~7e5269.md) — Initializes an empty message for a custom framer definition.
+- [`nw_framer_schedule_wakeup(_:_:)`](nw_framer_schedule_wakeup(____)~2e4d6e.md) — Requests that the [`nw_framer_wakeup_handler_t`](nw_framer_wakeup_handler_t.md) be called on your protocol at a specific time in the future.
+- [`nw_framer_set_cleanup_handler(_:_:)`](nw_framer_set_cleanup_handler(____)~775d8f.md) — Sets a block to handle the final cleanup of allocations made by your protocol instance.
+- [`nw_framer_set_input_handler(_:_:)`](nw_framer_set_input_handler(____)~a0fa4f.md) — Sets a block to handle new inbound data.
+- [`nw_framer_set_output_handler(_:_:)`](nw_framer_set_output_handler(____)~c078f8.md) — Sets a block to handle new outbound messages.
+- [`nw_framer_set_stop_handler(_:_:)`](nw_framer_set_stop_handler(____)~42e0b8.md) — Sets a block to handle when the connection is being closed.
+- [`nw_framer_set_wakeup_handler(_:_:)`](nw_framer_set_wakeup_handler(____)~c0b07a.md) — Sets a handler to receive scheduled wakeup events.
+- [`nw_framer_write_output(_:_:_:)`](nw_framer_write_output(______)~5966c0.md) — Sends arbitrary output data in a buffer from your protocol to the next protocol.
+- [`nw_framer_write_output_data(_:_:)`](nw_framer_write_output_data(____)~6f7f50.md) — Sends arbitrary output data from your protocol to the next protocol.
+- [`nw_framer_write_output_no_copy(_:_:)`](nw_framer_write_output_no_copy(____)~2769a8.md) — Sends a specific number of bytes from a message while inside your output handler.
+- [`nw_group_descriptor_add_endpoint(_:_:)`](nw_group_descriptor_add_endpoint(____)~b1b5ed.md) — Adds a multicast address endpoint you specify to define an extra IP multicast group to join.
+- [`nw_group_descriptor_create_multicast(_:)`](nw_group_descriptor_create_multicast(__)~496edb.md) — Creates group descriptor you use to join an IP multicast group on a local network.
+- [`nw_group_descriptor_create_multiplex(_:)`](nw_group_descriptor_create_multiplex(__)~2516fd.md)
+- [`nw_group_descriptor_enumerate_endpoints(_:_:)`](nw_group_descriptor_enumerate_endpoints(____)~a69866.md) — Sets a handler to list all endpoints added to the group descriptor.
+- [`nw_interface_get_index(_:)`](nw_interface_get_index(__)~cece89.md) — Accesses the system interface index associated with the interface.
+- [`nw_interface_get_name(_:)`](nw_interface_get_name(__)~6b3833.md) — Accesses the name of the interface.
+- [`nw_interface_get_type(_:)`](nw_interface_get_type(__)~e44f50.md) — Accesses the type of the interface, such as Wi-Fi or Loopback.
+- [`nw_ip_create_metadata()`](nw_ip_create_metadata().md) — Initializes an IP packet configuration with default settings.
+- [`nw_ip_metadata_get_ecn_flag(_:)`](nw_ip_metadata_get_ecn_flag(__)~a0bcdb.md) — Checks the Explicit Congestion Notification flag value received on an IP packet.
+- [`nw_ip_metadata_get_receive_time(_:)`](nw_ip_metadata_get_receive_time(__)~ee16a2.md) — Access the time at which a packet was received, in nanoseconds, based on `CLOCK_MONOTONIC_RAW`.
+- [`nw_ip_metadata_get_service_class(_:)`](nw_ip_metadata_get_service_class(__)~6bfe88.md) — Accesses a specific service class to mark on an IP packet.
+- [`nw_ip_metadata_set_ecn_flag(_:_:)`](nw_ip_metadata_set_ecn_flag(____)~ecd891.md) — Sets a specific Explicit Congestion Notification flag value to set on an IP packet.
+- [`nw_ip_metadata_set_service_class(_:_:)`](nw_ip_metadata_set_service_class(____)~b7e523.md) — Sets a specific service class to mark on an IP packet.
+- [`nw_ip_options_set_calculate_receive_time(_:_:)`](nw_ip_options_set_calculate_receive_time(____)~129e0a.md) — Configures a connection to deliver receive timestamps for IP packets.
+- [`nw_ip_options_set_disable_fragmentation(_:_:)`](nw_ip_options_set_disable_fragmentation(____)~426ef7.md) — Configures a connection to disable fragmentation on outbound packets.
+- [`nw_ip_options_set_disable_multicast_loopback(_:_:)`](nw_ip_options_set_disable_multicast_loopback(____)~8fc7b3.md)
+- [`nw_ip_options_set_hop_limit(_:_:)`](nw_ip_options_set_hop_limit(____)~043a5d.md) — Configures the default hop limit for packets generated by a connection.
+- [`nw_ip_options_set_local_address_preference(_:_:)`](nw_ip_options_set_local_address_preference(____)~96f323.md) — Configures a connection to prefer certain types of local addresses, such as temporary or stable.
+- [`nw_ip_options_set_use_minimum_mtu(_:_:)`](nw_ip_options_set_use_minimum_mtu(____)~a9afe9.md) — Configures a connection to use the minimum MTU value, which is 1280 bytes for IPv6.
+- [`nw_ip_options_set_version(_:_:)`](nw_ip_options_set_version(____)~4b9af6.md) — Sets a required IP version to disable all other versions for a connection.
+- [`nw_listener_cancel(_:)`](nw_listener_cancel(__)~490b5b.md) — Stops listening for inbound connections.
+- [`nw_listener_create(_:)`](nw_listener_create(__)~86eff1.md) — Initializes a network listener, which will select a random port.
+- [`nw_listener_create_with_connection(_:_:)`](nw_listener_create_with_connection(____)~78c36e.md) — Initializes a network listener to receive new streams on a multiplexed connection.
+- [`nw_listener_create_with_launchd_key(_:_:)`](nw_listener_create_with_launchd_key(____)~6ed605.md)
+- [`nw_listener_create_with_port(_:_:)`](nw_listener_create_with_port(____)~af34ca.md) — Initializes a network listener with a specified local port.
+- [`nw_listener_get_new_connection_limit(_:)`](nw_listener_get_new_connection_limit(__)~28c88c.md) — Checks the remaining number of inbound connections to deliver before rejecting connections.
+- [`nw_listener_get_port(_:)`](nw_listener_get_port(__)~b9b17e.md) — The port on which the listener can accept connections.
+- [`nw_listener_set_advertise_descriptor(_:_:)`](nw_listener_set_advertise_descriptor(____)~94b55a.md) — Sets a Bonjour service that advertises the listener on the local network.
+- [`nw_listener_set_advertised_endpoint_changed_handler(_:_:)`](nw_listener_set_advertised_endpoint_changed_handler(____)~6fa014.md) — Sets a handler that receives updates for the service endpoint being advertised.
+- [`nw_listener_set_new_connection_group_handler(_:_:)`](nw_listener_set_new_connection_group_handler(____)~423591.md)
+- [`nw_listener_set_new_connection_handler(_:_:)`](nw_listener_set_new_connection_handler(____)~1e6432.md) — Sets a handler that receives inbound connections.
+- [`nw_listener_set_new_connection_limit(_:_:)`](nw_listener_set_new_connection_limit(____)~e9f650.md) — Resets the number of inbound connections to deliver before rejecting connections.
+- [`nw_listener_set_queue(_:_:)`](nw_listener_set_queue(____)~c06334.md) — Sets the queue on which all listener events are delivered.
+- [`nw_listener_set_state_changed_handler(_:_:)`](nw_listener_set_state_changed_handler(____)~74fe7d.md) — Sets a handler to receive listener state updates.
+- [`nw_listener_start(_:)`](nw_listener_start(__)~836d05.md) — Registers for listening for inbound connections.
+- [`nw_multicast_group_descriptor_get_disable_unicast_traffic(_:)`](nw_multicast_group_descriptor_get_disable_unicast_traffic(__)~5078ab.md) — Checks a Boolean that indicates whether a connection group should reject unicast traffic.
+- [`nw_multicast_group_descriptor_set_disable_unicast_traffic(_:_:)`](nw_multicast_group_descriptor_set_disable_unicast_traffic(____)~199d09.md) — Sets a Boolean that indicates whether a connection group should reject unicast traffic.
+- [`nw_multicast_group_descriptor_set_specific_source(_:_:)`](nw_multicast_group_descriptor_set_specific_source(____)~58f6f8.md) — Sets an optional address endpoint used to filter received multicast packets.
+- [`nw_parameters_create_application_service()`](nw_parameters_create_application_service().md)
+- [`nw_parameters_create_quic(_:)`](nw_parameters_create_quic(__)~d98854.md) — Initializes parameters for QUIC connections and listeners.
+- [`nw_parameters_requires_dnssec_validation(_:)`](nw_parameters_requires_dnssec_validation(__)~34f4f9.md) — Checks whether a connection requires DNSSEC validation when resolving endpoints.
+- [`nw_parameters_set_requires_dnssec_validation(_:_:)`](nw_parameters_set_requires_dnssec_validation(____)~ec4f96.md) — Determines whether a connection requires DNSSEC validation when resolving endpoints.
+- [`nw_path_copy_effective_local_endpoint(_:)`](nw_path_copy_effective_local_endpoint(__)~67d1df.md) — Accesses the local endpoint in use by a connection’s network path.
+- [`nw_path_copy_effective_remote_endpoint(_:)`](nw_path_copy_effective_remote_endpoint(__)~a11364.md) — Accesses the remote endpoint in use by a connection’s network path.
+- [`nw_path_enumerate_gateways(_:_:)`](nw_path_enumerate_gateways(____)~90434f.md) — Enumerates the list of gateways configured on the interfaces available to a path.
+- [`nw_path_enumerate_interfaces(_:_:)`](nw_path_enumerate_interfaces(____)~757487.md) — Enumerates the list of all interfaces available to the path, in order of preference.
+- [`nw_path_get_status(_:)`](nw_path_get_status(__)~b29639.md) — Checks whether a path can be used by connections.
+- [`nw_path_get_unsatisfied_reason(_:)`](nw_path_get_unsatisfied_reason(__)~1216fc.md)
+- [`nw_path_has_dns(_:)`](nw_path_has_dns(__)~755ed3.md) — Checks whether the path has a DNS server configured.
+- [`nw_path_has_ipv4(_:)`](nw_path_has_ipv4(__)~4b196b.md) — Checks whether the path can route IPv4 traffic.
+- [`nw_path_has_ipv6(_:)`](nw_path_has_ipv6(__)~6bbe3a.md) — Checks whether the path can route IPv6 traffic.
+- [`nw_path_is_constrained(_:)`](nw_path_is_constrained(__)~857d20.md) — Checks whether the path uses an interface in Low Data Mode.
+- [`nw_path_is_equal(_:_:)`](nw_path_is_equal(____)~eb4e1b.md) — Compares if two paths are identical.
+- [`nw_path_is_expensive(_:)`](nw_path_is_expensive(__)~8a097d.md) — Checks whether the path uses an interface that is considered expensive, such as Cellular or a Personal Hotspot.
+- [`nw_path_monitor_cancel(_:)`](nw_path_monitor_cancel(__)~071ef8.md) — Stops receiving network path updates.
+- [`nw_path_monitor_create()`](nw_path_monitor_create().md) — Initializes a path monitor to observe all available interface types.
+- [`nw_path_monitor_create_for_ethernet_channel()`](nw_path_monitor_create_for_ethernet_channel().md)
+- [`nw_path_monitor_create_with_type(_:)`](nw_path_monitor_create_with_type(__)~012f95.md) — Initializes a path monitor to observe a specific interface type.
+- [`nw_path_monitor_prohibit_interface_type(_:_:)`](nw_path_monitor_prohibit_interface_type(____)~8e3548.md) — Prohibit a path monitor from using a specific interface type.
+- [`nw_path_monitor_set_cancel_handler(_:_:)`](nw_path_monitor_set_cancel_handler(____)~fe0737.md) — Sets a handler to determine when a monitor is fully cancelled and will no longer deliver events.
+- [`nw_path_monitor_set_queue(_:_:)`](nw_path_monitor_set_queue(____)~7e3975.md) — Sets a queue on which to deliver path events.
+- [`nw_path_monitor_set_update_handler(_:_:)`](nw_path_monitor_set_update_handler(____)~72e732.md) — Sets a handler to receive network path updates.
+- [`nw_path_monitor_start(_:)`](nw_path_monitor_start(__)~31fc92.md) — Starts monitoring path changes.
+- [`nw_path_uses_interface_type(_:_:)`](nw_path_uses_interface_type(____)~4c6d60.md) — Checks if connections using the path may send traffic over a specific interface type.
+- [`nw_protocol_copy_ip_definition()`](nw_protocol_copy_ip_definition().md) — Accesses the system definition of the Internet Protocol.
+- [`nw_protocol_copy_quic_definition()`](nw_protocol_copy_quic_definition().md) — Accesses the system definition of the QUIC transport protocol.
+- [`nw_protocol_copy_tcp_definition()`](nw_protocol_copy_tcp_definition().md) — Accesses the system definition of the Transport Control Protocol.
+- [`nw_protocol_copy_tls_definition()`](nw_protocol_copy_tls_definition().md) — Accesses the system definition of the Transport Layer Security protocol.
+- [`nw_protocol_copy_udp_definition()`](nw_protocol_copy_udp_definition().md) — Accesses the system definition of the User Datagram Protocol.
+- [`nw_protocol_copy_ws_definition()`](nw_protocol_copy_ws_definition().md) — Accesses the system definition of the WebSocket protocol.
+- [`nw_protocol_metadata_copy_definition(_:)`](nw_protocol_metadata_copy_definition(__)~d2e260.md) — Accesses the protocol definition associated with the metadata object.
+- [`nw_protocol_metadata_is_framer_message(_:)`](nw_protocol_metadata_is_framer_message(__)~108ada.md) — Checks if a metadata object represents a custom framer protocol message.
+- [`nw_protocol_metadata_is_ip(_:)`](nw_protocol_metadata_is_ip(__)~a9564b.md) — Checks whether a metadata object represents an IP packet.
+- [`nw_protocol_metadata_is_quic(_:)`](nw_protocol_metadata_is_quic(__)~effdd1.md) — Checks whether a metadata object contains QUIC connection state.
+- [`nw_protocol_metadata_is_tcp(_:)`](nw_protocol_metadata_is_tcp(__)~fa5647.md) — Checks whether a metadata object contains TCP connection state.
+- [`nw_protocol_metadata_is_tls(_:)`](nw_protocol_metadata_is_tls(__)~a0a39c.md) — Checks whether a metadata object contains TLS connection state.
+- [`nw_protocol_metadata_is_udp(_:)`](nw_protocol_metadata_is_udp(__)~93c4a6.md) — Checks whether a metadata object represents a UDP datagram.
+- [`nw_protocol_metadata_is_ws(_:)`](nw_protocol_metadata_is_ws(__)~c69012.md) — Checks whether a metadata object represents a WebSocket message.
+- [`nw_protocol_options_is_quic(_:)`](nw_protocol_options_is_quic(__)~bcbd45.md) — Checks whether an options object uses the QUIC protocol.
+- [`nw_proxy_config_add_excluded_domain(_:_:)`](nw_proxy_config_add_excluded_domain(____)~e23dbf.md)
+- [`nw_proxy_config_add_match_domain(_:_:)`](nw_proxy_config_add_match_domain(____)~f88217.md)
+- [`nw_proxy_config_clear_excluded_domains(_:)`](nw_proxy_config_clear_excluded_domains(__)~b6a9ac.md)
+- [`nw_proxy_config_clear_match_domains(_:)`](nw_proxy_config_clear_match_domains(__)~a9a940.md)
+- [`nw_proxy_config_enumerate_excluded_domains(_:_:)`](nw_proxy_config_enumerate_excluded_domains(____)~95102e.md)
+- [`nw_proxy_config_enumerate_match_domains(_:_:)`](nw_proxy_config_enumerate_match_domains(____)~4937ef.md)
+- [`nw_quic_add_tls_application_protocol(_:_:)`](nw_quic_add_tls_application_protocol(____)~d31c5a.md) — Adds a supported Application-Layer Protocol Negotiation value.
+- [`nw_quic_copy_sec_protocol_metadata(_:)`](nw_quic_copy_sec_protocol_metadata(__)~970781.md) — Accesses the result of the QUIC handshake.
+- [`nw_quic_copy_sec_protocol_options(_:)`](nw_quic_copy_sec_protocol_options(__)~e10b8e.md) — Accesses the handshake security options QUIC will use.
+- [`nw_quic_create_options()`](nw_quic_create_options().md) — Initializes a default set of QUIC connection options.
+- [`nw_quic_get_application_error(_:)`](nw_quic_get_application_error(__)~ac14be.md) — Accesses the QUIC application error code received from the peer.
+- [`nw_quic_get_application_error_reason(_:)`](nw_quic_get_application_error_reason(__)~3858db.md) — Accesses the QUIC application error reason received from the peer.
+- [`nw_quic_get_idle_timeout(_:)`](nw_quic_get_idle_timeout(__)~667e6c.md) — Accesses the idle timeout for the QUIC connection, in milliseconds.
+- [`nw_quic_get_initial_max_data(_:)`](nw_quic_get_initial_max_data(__)~12af92.md) — Accesses a QUIC connection’s initial maximum data transport parameter.
+- [`nw_quic_get_initial_max_stream_data_bidirectional_local(_:)`](nw_quic_get_initial_max_stream_data_bidirectional_local(__)~738ab7.md) — Accesses a QUIC connection’s initial maximum stream data limit for locally-initiated bidirectional streams.
+- [`nw_quic_get_initial_max_stream_data_bidirectional_remote(_:)`](nw_quic_get_initial_max_stream_data_bidirectional_remote(__)~fa56d3.md) — Accesses a QUIC connection’s initial maximum stream data limit for remote-initiated bidirectional streams.
+- [`nw_quic_get_initial_max_stream_data_unidirectional(_:)`](nw_quic_get_initial_max_stream_data_unidirectional(__)~54c7d3.md) — Accesses a QUIC connection’s initial maximum stream data limit for unidirectional streams.
+- [`nw_quic_get_initial_max_streams_bidirectional(_:)`](nw_quic_get_initial_max_streams_bidirectional(__)~e2dde5.md) — Accesses a QUIC connection’s initial maximum number of bidirectional streams.
+- [`nw_quic_get_initial_max_streams_unidirectional(_:)`](nw_quic_get_initial_max_streams_unidirectional(__)~047a35.md) — Accesses a QUIC connection’s initial maximum number of unidirectional streams.
+- [`nw_quic_get_keepalive_interval(_:)`](nw_quic_get_keepalive_interval(__)~18edfd.md) — Accesses the keepalive interval for the QUIC connection, in seconds.
+- [`nw_quic_get_local_max_streams_bidirectional(_:)`](nw_quic_get_local_max_streams_bidirectional(__)~bc49a0.md) — Accesses the maximum number of bidirectional streams that the peer can create on a QUIC connection.
+- [`nw_quic_get_local_max_streams_unidirectional(_:)`](nw_quic_get_local_max_streams_unidirectional(__)~76198b.md) — Accesses the maximum number of unidirectional streams that the peer can create on a QUIC connection.
+- [`nw_quic_get_max_datagram_frame_size(_:)`](nw_quic_get_max_datagram_frame_size(__)~273452.md) — Accesses a QUIC connection’s maximum DATAGRAM frame size.
+- [`nw_quic_get_max_udp_payload_size(_:)`](nw_quic_get_max_udp_payload_size(__)~975ac0.md) — Accesses the maximum length of a QUIC packet that can be received on a connection, in bytes.
+- [`nw_quic_get_remote_idle_timeout(_:)`](nw_quic_get_remote_idle_timeout(__)~61918c.md) — Accesses the idle timeout value from the peer’s transport parameters, in milliseconds.
+- [`nw_quic_get_remote_max_streams_bidirectional(_:)`](nw_quic_get_remote_max_streams_bidirectional(__)~320850.md) — Accesses the maximum number of bidirectional streams advertised by peer that the connection is allowed to create.
+- [`nw_quic_get_remote_max_streams_unidirectional(_:)`](nw_quic_get_remote_max_streams_unidirectional(__)~ff4c31.md) — Accesses the maximum number of unidirectional streams advertised by peer that the connection is allowed to create.
+- [`nw_quic_get_stream_application_error(_:)`](nw_quic_get_stream_application_error(__)~85f2d0.md) — Accesses the QUIC application error code received from the peer for the stream.
+- [`nw_quic_get_stream_id(_:)`](nw_quic_get_stream_id(__)~138e92.md) — Accesses the QUIC stream identifier.
+- [`nw_quic_get_stream_is_datagram(_:)`](nw_quic_get_stream_is_datagram(__)~0e06ed.md) — Checks if a QUIC stream is a datagram flow, instead of a byte stream.
+- [`nw_quic_get_stream_is_unidirectional(_:)`](nw_quic_get_stream_is_unidirectional(__)~d4b473.md) — Checks if a QUIC stream is unidirectional, instead of bidirectional.
+- [`nw_quic_get_stream_type(_:)`](nw_quic_get_stream_type(__)~fd1692.md) — Accesses the stream type of the QUIC stream.
+- [`nw_quic_get_stream_usable_datagram_frame_size(_:)`](nw_quic_get_stream_usable_datagram_frame_size(__)~7d9089.md) — Accesses the maximum usable size of a datagram frame on a QUIC datagram flow.
+- [`nw_quic_set_application_error(_:_:_:)`](nw_quic_set_application_error(______)~05e128.md) — Sets the QUIC application error code to send for the connection.
+- [`nw_quic_set_idle_timeout(_:_:)`](nw_quic_set_idle_timeout(____)~5e985f.md) — Sets the idle timeout for the QUIC connection, in milliseconds.
+- [`nw_quic_set_initial_max_data(_:_:)`](nw_quic_set_initial_max_data(____)~86d512.md) — Sets a QUIC connection’s initial maximum data transport parameter.
+- [`nw_quic_set_initial_max_stream_data_bidirectional_local(_:_:)`](nw_quic_set_initial_max_stream_data_bidirectional_local(____)~52b08f.md) — Sets a QUIC connection’s initial maximum stream data limit for locally-initiated bidirectional streams.
+- [`nw_quic_set_initial_max_stream_data_bidirectional_remote(_:_:)`](nw_quic_set_initial_max_stream_data_bidirectional_remote(____)~54b21c.md) — Sets a QUIC connection’s initial maximum stream data limit for remote-initiated bidirectional streams.
+- [`nw_quic_set_initial_max_stream_data_unidirectional(_:_:)`](nw_quic_set_initial_max_stream_data_unidirectional(____)~429336.md) — Sets a QUIC connection’s initial maximum stream data limit for unidirectional streams.
+- [`nw_quic_set_initial_max_streams_bidirectional(_:_:)`](nw_quic_set_initial_max_streams_bidirectional(____)~d3b47a.md) — Sets a QUIC connection’s initial maximum number of bidirectional streams.
+- [`nw_quic_set_initial_max_streams_unidirectional(_:_:)`](nw_quic_set_initial_max_streams_unidirectional(____)~b893fd.md) — Sets a QUIC connection’s initial maximum number of unidirectional streams.
+- [`nw_quic_set_keepalive_interval(_:_:)`](nw_quic_set_keepalive_interval(____)~1e2966.md) — Sets the keepalive interval for the QUIC connection, in seconds.
+- [`nw_quic_set_local_max_streams_bidirectional(_:_:)`](nw_quic_set_local_max_streams_bidirectional(____)~1c5d25.md) — Sets the maximum number of bidirectional streams that the peer can create on a QUIC connection.
+- [`nw_quic_set_local_max_streams_unidirectional(_:_:)`](nw_quic_set_local_max_streams_unidirectional(____)~09cb81.md) — Sets the maximum number of unidirectional streams that the peer can create on a QUIC connection.
+- [`nw_quic_set_max_datagram_frame_size(_:_:)`](nw_quic_set_max_datagram_frame_size(____)~fd0ee1.md) — Sets a QUIC connection’s maximum DATAGRAM frame size.
+- [`nw_quic_set_max_udp_payload_size(_:_:)`](nw_quic_set_max_udp_payload_size(____)~da3266.md) — Sets the maximum length of a QUIC packet that can be received on a connection, in bytes.
+- [`nw_quic_set_stream_application_error(_:_:)`](nw_quic_set_stream_application_error(____)~c6f2e2.md) — Sets the QUIC application error code to send for the stream.
+- [`nw_quic_set_stream_is_datagram(_:_:)`](nw_quic_set_stream_is_datagram(____)~4453a7.md) — Configures a QUIC stream as a datagram flow, instead of a byte stream.
+- [`nw_quic_set_stream_is_unidirectional(_:_:)`](nw_quic_set_stream_is_unidirectional(____)~3b4575.md) — Configures a QUIC stream as unidirectional, instead of bidirectional.
+- [`nw_resolution_report_copy_preferred_endpoint(_:)`](nw_resolution_report_copy_preferred_endpoint(__)~73f976.md) — Accesses the resolved endpoint that the connection used for its first connection attempt.
+- [`nw_resolution_report_copy_successful_endpoint(_:)`](nw_resolution_report_copy_successful_endpoint(__)~5a9f6d.md) — Accesses the resolved endpoint that led to the established connection.
+- [`nw_resolution_report_get_endpoint_count(_:)`](nw_resolution_report_get_endpoint_count(__)~ee8668.md) — Accesses the number of endpoints resolved in this step.
+- [`nw_resolution_report_get_milliseconds(_:)`](nw_resolution_report_get_milliseconds(__)~5db0c5.md) — Accesses the duration of this resolution step, from when the query was issued to when the response was complete.
+- [`nw_resolution_report_get_protocol(_:)`](nw_resolution_report_get_protocol(__)~2d89a8.md) — Accesses the transport protocol your connection used for DNS resolution.
+- [`nw_resolution_report_get_source(_:)`](nw_resolution_report_get_source(__)~fb3d94.md) — Accesses the source of the DNS response.
+- [`nw_tcp_create_options()`](nw_tcp_create_options().md) — Initializes a default set of TCP connection options.
+- [`nw_tcp_get_available_receive_buffer(_:)`](nw_tcp_get_available_receive_buffer(__)~b5270a.md) — Accesses the number of available bytes in the TCP receive buffer.
+- [`nw_tcp_get_available_send_buffer(_:)`](nw_tcp_get_available_send_buffer(__)~5fadc5.md) — Accesses the number of available bytes in the TCP send buffer.
+- [`nw_tcp_options_set_connection_timeout(_:_:)`](nw_tcp_options_set_connection_timeout(____)~72fc8d.md) — Sets the number of seconds that TCP waits before timing out its handshake.
+- [`nw_tcp_options_set_disable_ack_stretching(_:_:)`](nw_tcp_options_set_disable_ack_stretching(____)~d7c5f9.md) — Disables TCP acknowledgment stretching.
+- [`nw_tcp_options_set_disable_ecn(_:_:)`](nw_tcp_options_set_disable_ecn(____)~51aea4.md) — Disables negotiation of Explicit Congestion Notification markings.
+- [`nw_tcp_options_set_enable_fast_open(_:_:)`](nw_tcp_options_set_enable_fast_open(____)~412ede.md) — Enables TCP Fast Open on a connection.
+- [`nw_tcp_options_set_enable_keepalive(_:_:)`](nw_tcp_options_set_enable_keepalive(____)~7c5115.md) — Enables TCP keepalives.
+- [`nw_tcp_options_set_keepalive_count(_:_:)`](nw_tcp_options_set_keepalive_count(____)~f85993.md) — Sets the number of keepalive probes that TCP sends before terminating the connection.
+- [`nw_tcp_options_set_keepalive_idle_time(_:_:)`](nw_tcp_options_set_keepalive_idle_time(____)~7192bf.md) — Sets the number of seconds of idleness that TCP waits before sending keepalive probes.
+- [`nw_tcp_options_set_keepalive_interval(_:_:)`](nw_tcp_options_set_keepalive_interval(____)~ec5742.md) — Sets the number of seconds that TCP waits between sending keepalive probes.
+- [`nw_tcp_options_set_maximum_segment_size(_:_:)`](nw_tcp_options_set_maximum_segment_size(____)~3facc5.md) — Sets TCP’s maximum segment size in bytes.
+- [`nw_tcp_options_set_multipath_force_version(_:_:)`](nw_tcp_options_set_multipath_force_version(____)~8e39d2.md)
+- [`nw_tcp_options_set_no_delay(_:_:)`](nw_tcp_options_set_no_delay(____)~847df7.md) — Disables Nagle’s algorithm for TCP.
+- [`nw_tcp_options_set_no_options(_:_:)`](nw_tcp_options_set_no_options(____)~76264b.md) — Sets TCP into no-options mode.
+- [`nw_tcp_options_set_no_push(_:_:)`](nw_tcp_options_set_no_push(____)~660ac6.md) — Sets TCP into no-push mode.
+- [`nw_tcp_options_set_persist_timeout(_:_:)`](nw_tcp_options_set_persist_timeout(____)~274323.md) — Sets the TCP persist timeout in seconds, as defined by RFC 6429.
+- [`nw_tcp_options_set_retransmit_connection_drop_time(_:_:)`](nw_tcp_options_set_retransmit_connection_drop_time(____)~61c080.md) — Sets the number of seconds that TCP waits between retransmission attempts.
+- [`nw_tcp_options_set_retransmit_fin_drop(_:_:)`](nw_tcp_options_set_retransmit_fin_drop(____)~87b775.md) — Causes TCP to drop its connection after not receiving an ACK after a FIN.
+- [`nw_tls_copy_sec_protocol_metadata(_:)`](nw_tls_copy_sec_protocol_metadata(__)~498d9c.md) — Accesses the result of the TLS handshake.
+- [`nw_tls_copy_sec_protocol_options(_:)`](nw_tls_copy_sec_protocol_options(__)~5b218a.md) — Accesses the handshake security options TLS will use.
+- [`nw_tls_create_options()`](nw_tls_create_options().md) — Initializes a default set of TLS connection options.
+- [`nw_txt_record_access_bytes(_:_:)`](nw_txt_record_access_bytes(____)~243937.md) — Accesses the raw bytes contained within a TXT record.
+- [`nw_txt_record_access_key(_:_:_:)`](nw_txt_record_access_key(______)~26f90e.md) — Accesses the value for a specific key in a TXT record dictionary.
+- [`nw_txt_record_apply(_:_:)`](nw_txt_record_apply(____)~c99204.md) — Iterates through all keys in a TXT record dictionary.
+- [`nw_txt_record_copy(_:)`](nw_txt_record_copy(__)~ed20c2.md) — Performs a deep copy of a TXT record.
+- [`nw_txt_record_create_dictionary()`](nw_txt_record_create_dictionary().md) — Initializes a TXT record as a dictionary of strings.
+- [`nw_txt_record_create_with_bytes(_:_:)`](nw_txt_record_create_with_bytes(____)~e88378.md) — Initializes a TXT record with raw bytes.
+- [`nw_txt_record_find_key(_:_:)`](nw_txt_record_find_key(____)~7d5b77.md) — Checks the status of value associated with a key in a TXT record dictionary.
+- [`nw_txt_record_get_key_count(_:)`](nw_txt_record_get_key_count(__)~c513e2.md) — Accesses the number of keys stored in the TXT record dictionary.
+- [`nw_txt_record_is_dictionary(_:)`](nw_txt_record_is_dictionary(__)~e4dd99.md) — Checks whether a TXT record conforms to a dictionary format.
+- [`nw_txt_record_is_equal(_:_:)`](nw_txt_record_is_equal(____)~4ee134.md) — Checks whether two TXT records are equivalent.
+- [`nw_txt_record_remove_key(_:_:)`](nw_txt_record_remove_key(____)~e29dd0.md) — Removes a data value in a TXT record dictionary.
+- [`nw_txt_record_set_key(_:_:_:_:)`](nw_txt_record_set_key(________)~2fcd3a.md) — Sets a data value in a TXT record dictionary.
+- [`nw_udp_create_metadata()`](nw_udp_create_metadata().md) — Initializes a default UDP message.
+- [`nw_udp_create_options()`](nw_udp_create_options().md) — Initializes a default set of UDP connection options.
+- [`nw_udp_options_set_prefer_no_checksum(_:_:)`](nw_udp_options_set_prefer_no_checksum(____)~9c60b2.md) — Configures the connection to not send UDP checksums.
+- [`nw_ws_create_metadata(_:)`](nw_ws_create_metadata(__)~985786.md) — Initializes a WebSocket message with a specific type code.
+- [`nw_ws_create_options(_:)`](nw_ws_create_options(__)~0cd806.md) — Initializes a default set of WebSocket connection options.
+- [`nw_ws_metadata_copy_server_response(_:)`](nw_ws_metadata_copy_server_response(__)~2a0277.md) — Accesses the WebSocket server’s response sent during the handshake.
+- [`nw_ws_metadata_get_close_code(_:)`](nw_ws_metadata_get_close_code(__)~11633c.md) — Accesses the close code on a WebSocket message.
+- [`nw_ws_metadata_get_opcode(_:)`](nw_ws_metadata_get_opcode(__)~8e9ddf.md) — Checks the type code on a WebSocket message.
+- [`nw_ws_metadata_set_close_code(_:_:)`](nw_ws_metadata_set_close_code(____)~d3d66b.md) — Sets a close code on a WebSocket message.
+- [`nw_ws_metadata_set_pong_handler(_:_:_:)`](nw_ws_metadata_set_pong_handler(______)~767039.md) — Sets a handler on a Ping message to be invoked when the corresponding Pong message is received.
+- [`nw_ws_options_add_additional_header(_:_:_:)`](nw_ws_options_add_additional_header(______)~2af442.md) — Adds additional HTTP header fields to be sent by the client during the WebSocket handshake.
+- [`nw_ws_options_add_subprotocol(_:_:)`](nw_ws_options_add_subprotocol(____)~5f2929.md) — Adds to the list of supported application protocols that will be presented to a WebSocket server during connection establishment.
+- [`nw_ws_options_set_auto_reply_ping(_:_:)`](nw_ws_options_set_auto_reply_ping(____)~659b47.md) — Configures the connection to automatically reply to Ping messages instead of delivering them to you.
+- [`nw_ws_options_set_client_request_handler(_:_:_:)`](nw_ws_options_set_client_request_handler(______)~6c30cd.md) — Sets a handler to react to as a server to inbound WebSocket client handshakes.
+- [`nw_ws_options_set_maximum_message_size(_:_:)`](nw_ws_options_set_maximum_message_size(____)~17abd8.md) — Sets the maximum allowed message size, in bytes, to be received by the WebSocket connection.
+- [`nw_ws_options_set_skip_handshake(_:_:)`](nw_ws_options_set_skip_handshake(____)~3e50b2.md) — Specifies whether the WebSocket protocol skips its handshake and begins framing data once the underlying connection is established.
+- [`nw_ws_request_enumerate_additional_headers(_:_:)`](nw_ws_request_enumerate_additional_headers(____)~847a53.md) — Enumerates additional HTTP headers in a WebSocket message.
+- [`nw_ws_request_enumerate_subprotocols(_:_:)`](nw_ws_request_enumerate_subprotocols(____)~0b229a.md) — Enumerates the supported subprotocols in a WebSocket message.
+- [`nw_ws_response_add_additional_header(_:_:_:)`](nw_ws_response_add_additional_header(______)~c775b4.md) — Adds an additional HTTP header to a WebSocket server response.
+- [`nw_ws_response_create(_:_:)`](nw_ws_response_create(____)~cf0be2.md) — Initializes a WebSocket server response with a status and selected subprotocol.
+- [`nw_ws_response_enumerate_additional_headers(_:_:)`](nw_ws_response_enumerate_additional_headers(____)~c1f080.md) — Enumerates the additional HTTP headers in a WebSocket server response.
+- [`nw_ws_response_get_selected_subprotocol(_:)`](nw_ws_response_get_selected_subprotocol(__)~fb867c.md) — Accesses the selected subprotocol in a WebSocket server response.
+- [`nw_ws_response_get_status(_:)`](nw_ws_response_get_status(__)~4ea1b3.md) — Accesses the status of a WebSocket server response.
+
+## See Also
+
+### Reference
+
+- [Network Constants](network-constants.md) — Access Network framework constants used in C.
+- [Network Data Types](network-data-types.md)

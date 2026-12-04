@@ -1,0 +1,38 @@
+---
+title: "init(seedRepresentation:publicKey:)"
+path: /documentation/cryptokit/mldsa65/privatekey/init(seedrepresentation:publickey:)
+url: https://developer.apple.com/documentation/cryptokit/mldsa65/privatekey/init(seedrepresentation:publickey:)
+kind: init
+module: Apple CryptoKit
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# init(seedRepresentation:publicKey:)
+
+*Initializer*
+
+Initializes a private key from the seed representation.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+init<D>(seedRepresentation: D, publicKey: MLDSA65.PublicKey?) throws where D : DataProtocol
+```
+
+## Parameters
+
+- `seedRepresentation`: The seed representation of the private key. This parameter needs to be 32 bytes long.
+- `publicKey`: The public key associated with the secret key.
+
+## Discussion
+
+This initializer implements the `ML-DSA.KeyGen_internal` algorithm (Algorithm 16) of FIPS 204.
+
+If a public key is provided, a consistency check is performed between it and the derived public key.
+
+## See Also
+
+### Creating a private key
+
+- [`init()`](init().md) — Creates a random MLDSA65 private key.
+- [`init(integrityCheckedRepresentation:)`](init(integritycheckedrepresentation_)~4567bb.md) — Initializes a private key from an integrity-checked data representation.

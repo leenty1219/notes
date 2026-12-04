@@ -1,0 +1,40 @@
+---
+title: "layoutWithLayoutTag:"
+path: /documentation/avfaudio/avaudiochannellayout/layoutwithlayouttag:
+url: https://developer.apple.com/documentation/avfaudio/avaudiochannellayout/layoutwithlayouttag:
+kind: method
+module: AVFAudio
+platforms: "iOS 8.0+, iPadOS 8.0+, Mac Catalyst 13.1+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# layoutWithLayoutTag:
+
+*Type Method*
+
+Creates an audio channel layout object from an audio channel layout tag.
+
+**Availability:** iOS 8.0+, iPadOS 8.0+, Mac Catalyst 13.1+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```occ
++ (instancetype) layoutWithLayoutTag:(AudioChannelLayoutTag) layoutTag;
+```
+
+## Parameters
+
+- `layoutTag`: The audio channel layout tag.
+
+## Return Value
+
+A new `AVAudioChannelLayout` object.
+
+## Discussion
+
+If the provided audio channel layout object’s tag is [`kAudioChannelLayoutTag_UseChannelDescriptions`](../../coreaudiotypes/kaudiochannellayouttag_usechanneldescriptions.md), this initializer attempts to convert it to a more specific tag.
+
+## See Also
+
+### Creating an audio channel layout
+
+- [`init(layout:)`](init(layout_)~6bfc1d.md) — Creates an audio channel layout object from an existing one.
+- [`layoutWithLayout:`](layoutwithlayout_~8da03b.md) — Creates an audio channel layout object from an existing one.
+- [`init(layoutTag:)`](init(layouttag_)~e80986.md) — Creates an audio channel layout object from a layout tag.

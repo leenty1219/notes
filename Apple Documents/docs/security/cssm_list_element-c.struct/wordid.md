@@ -1,0 +1,18 @@
+---
+title: "WordID"
+path: /documentation/security/cssm_list_element-c.struct/wordid
+url: https://developer.apple.com/documentation/security/cssm_list_element-c.struct/wordid
+kind: property
+module: Security
+platforms: "macOS 10.0+ (deprecated 10.7)"
+---
+
+# WordID
+
+*Instance Property*
+
+**Availability:** macOS 10.0+ (deprecated 10.7)
+
+```occ
+CSSM_WORDID_TYPE WordID;
+```

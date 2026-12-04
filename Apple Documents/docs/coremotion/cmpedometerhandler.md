@@ -1,0 +1,39 @@
+---
+title: "CMPedometerHandler"
+path: /documentation/coremotion/cmpedometerhandler
+url: https://developer.apple.com/documentation/coremotion/cmpedometerhandler
+kind: typealias
+module: Core Motion
+platforms: "iOS 4.0+, iPadOS 4.0+, Mac Catalyst 13.0+, macOS 10.15+, watchOS 2.0+"
+---
+
+# CMPedometerHandler
+
+*Type Alias*
+
+A block for processing pedometer-related data.
+
+**Availability:** iOS 4.0+, iPadOS 4.0+, Mac Catalyst 13.0+, macOS 10.15+, watchOS 2.0+
+
+```swift
+typealias CMPedometerHandler = (CMPedometerData?, (any Error)?) -> Void
+```
+
+## Discussion
+
+You provide a block of this type when requesting data from the `CMPedometer` object. When the data becomes available, the pedometer object delivers that data to your block for processing. If there was an error retrieving the data, the pedometer object provides an error object instead.
+
+This block has no return value and takes the following parameters:
+
+- **`pedometerData`**: A [`CMPedometerData`](cmpedometerdata.md) object containing the available data. If there was an error retrieving the data, this parameter is `nil`.
+- **`error`**: An [`NSError`](../foundation/nserror.md) object if there was a problem or `nil` if the pedometer data was retrieved successfully.
+
+## See Also
+
+### Gathering Live Pedometer Data
+
+- [`startUpdates(from:withHandler:)`](cmpedometer/startupdates(from_withhandler_)~021099.md) — Starts the delivery of recent pedestrian-related data to your app.
+- [`stopUpdates()`](cmpedometer/stopupdates().md) — Stops the delivery of recent pedestrian data updates to your app.
+- [`startEventUpdates(handler:)`](cmpedometer/starteventupdates(handler_)~7a20f4.md) — Starts the delivery of pedometer events to your app.
+- [`stopEventUpdates()`](cmpedometer/stopeventupdates().md) — Stops the delivery of pedometer events to your app.
+- [`CMPedometerEventHandler`](cmpedometereventhandler.md) — A block for processing pedometer events.

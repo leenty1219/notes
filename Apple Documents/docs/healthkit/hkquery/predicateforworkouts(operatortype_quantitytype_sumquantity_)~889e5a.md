@@ -1,0 +1,60 @@
+---
+title: "predicateForWorkouts(operatorType:quantityType:sumQuantity:)"
+path: /documentation/healthkit/hkquery/predicateforworkouts(operatortype:quantitytype:sumquantity:)
+url: https://developer.apple.com/documentation/healthkit/hkquery/predicateforworkouts(operatortype:quantitytype:sumquantity:)
+kind: method
+module: HealthKit
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, visionOS 1.0+, watchOS 9.0+"
+---
+
+# predicateForWorkouts(operatorType:quantityType:sumQuantity:)
+
+*Type Method*
+
+Returns a predicate for matching workout activities based the sum of an associated quantity type.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, visionOS 1.0+, watchOS 9.0+
+
+```swift
+class func predicateForWorkouts(operatorType: NSComparisonPredicate.Operator, quantityType: HKQuantityType, sumQuantity: HKQuantity) -> NSPredicate
+```
+
+## Parameters
+
+- `operatorType`: The operator type to use when comparing the sum.
+- `quantityType`: The type of [`HKQuantitySample`](../hkquantitysample.md) objects used to calculate the sum.
+- `sumQuantity`: The target value for the sum.
+
+## Discussion
+
+Use this convenience method to create a predicate that matches workouts with the specified total value. For more information on how HealthKit calculates statistics for [`HKWorkoutActivity`](../hkworkoutactivity.md) objects, see [`statistics(for:)`](../hkworkoutactivity/statistics(for_)~e7f2b2.md).
+
+The following sample creates a predicate for workout activities with a total step count of 1000 or higher.
+
+```swift
+let quantityType = HKQuantityType(.stepCount)
+
+let expectedQuantity = HKQuantity(unit: .count(),
+                                  doubleValue: 1000.0)
+
+let stepCountPredicate = HKQuery.predicateForWorkouts(
+    operatorType: .greaterThanOrEqualTo,
+    quantityType: quantityType,
+    sumQuantity: expectedQuantity)
+```
+
+## See Also
+
+### Creating workout predicates
+
+- [`predicateForObjects(from:)`](predicateforobjects(from_)-5irg9~88b45a.md) — Returns a predicate that matches any objects that have been associated with the provided workout.
+- [`predicateForWorkouts(with:)`](predicateforworkouts(with_)~8be1e6.md) — Returns a predicate for matching workouts based on the type of activity.
+- [`predicateForWorkouts(activityPredicate:)`](predicateforworkouts(activitypredicate_)~579e74.md) — Returns a predicate for matching workouts based on the associated workout activities.
+- [`predicateForWorkouts(with:duration:)`](predicateforworkouts(with_duration_)~449acb.md) — Returns a predicate for matching workouts based on their duration.
+- [`predicateForWorkouts(operatorType:quantityType:averageQuantity:)`](predicateforworkouts(operatortype_quantitytype_averagequantity_)~9ed375.md) — Returns a predicate for matching workouts based the average value of an associated quantity type.
+- [`predicateForWorkouts(operatorType:quantityType:maximumQuantity:)`](predicateforworkouts(operatortype_quantitytype_maximumquantity_)~631348.md) — Returns a predicate for matching workout activities based the maximum value of an associated quantity type.
+- [`predicateForWorkouts(operatorType:quantityType:minimumQuantity:)`](predicateforworkouts(operatortype_quantitytype_minimumquantity_)~fe89a3.md) — Returns a predicate for matching workout activities based the minimum value of an associated quantity type.
+- [`predicateForWorkouts(with:totalDistance:)`](predicateforworkouts(with_totaldistance_)~abcd68.md) — Returns a predicate for matching workouts based on the total distance traveled. *(deprecated)*
+- [`predicateForWorkouts(with:totalEnergyBurned:)`](predicateforworkouts(with_totalenergyburned_)~c35a54.md) — Returns a predicate for matching workouts based on the total energy burned. *(deprecated)*
+- [`predicateForWorkouts(with:totalFlightsClimbed:)`](predicateforworkouts(with_totalflightsclimbed_)~deefcf.md) — Returns a predicate that matches workout samples based on the number of flights climbed. *(deprecated)*
+- [`predicateForWorkouts(with:totalSwimmingStrokeCount:)`](predicateforworkouts(with_totalswimmingstrokecount_)~8be7a9.md) — Returns a predicate that matches workout samples based on the number of strokes while swimming. *(deprecated)*

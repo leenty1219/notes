@@ -1,0 +1,26 @@
+---
+title: "append(contentsOf:)"
+path: /documentation/appintents/entitycollection/append(contentsof:)-8uhpu
+url: https://developer.apple.com/documentation/appintents/entitycollection/append(contentsof:)-8uhpu
+kind: method
+module: App Intents
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+"
+---
+
+# append(contentsOf:)
+
+*Instance Method*
+
+Adds multiple entity identifiers to the collection.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+
+
+```swift
+mutating func append(contentsOf newIdentifiers: [Entity.ID])
+```
+
+## Discussion
+
+- Parameter:
+
+  - newIdentifiers: An array of entity identifiers to add to the collection.

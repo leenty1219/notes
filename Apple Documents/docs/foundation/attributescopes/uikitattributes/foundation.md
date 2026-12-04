@@ -1,0 +1,20 @@
+---
+title: "foundation"
+path: /documentation/foundation/attributescopes/uikitattributes/foundation
+url: https://developer.apple.com/documentation/foundation/attributescopes/uikitattributes/foundation
+kind: property
+module: Foundation
+platforms: "iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+"
+---
+
+# foundation
+
+*Instance Property*
+
+A property for accessing attributes defined by the Foundation framework.
+
+**Availability:** iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+
+
+```swift
+let foundation: AttributeScopes.FoundationAttributes
+```

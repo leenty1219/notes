@@ -1,0 +1,35 @@
+---
+title: "init(contentsOf:error:)"
+path: /documentation/foundation/nsdictionary/init(contentsof:error:)
+url: https://developer.apple.com/documentation/foundation/nsdictionary/init(contentsof:error:)
+kind: init
+module: Foundation
+platforms: "iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.1+, macOS 10.13+, tvOS 11.0+, visionOS 1.0+, watchOS 4.0+"
+---
+
+# init(contentsOf:error:)
+
+*Initializer*
+
+Initializes a newly allocated dictionary using the keys and values found at a given URL.
+
+**Availability:** iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.1+, macOS 10.13+, tvOS 11.0+, visionOS 1.0+, watchOS 4.0+
+
+```swift
+convenience init(contentsOf url: URL, error: ()) throws
+```
+
+## Parameters
+
+- `url`: A URL that identifies a resource containing a string representation of a property list whose root object is a dictionary.
+- `error`: On failure, a reference to the error that occurred.
+
+## Return Value
+
+An initialized dictionary that contains the dictionary at `url`, or `nil` if there is an error or if the contents of the resource are an invalid representation of a dictionary.
+
+## Discussion
+
+The dictionary representation in the file identified by `url` must contain only property list objects ([`NSString`](../nsstring.md), [`NSData`](../nsdata.md), [`NSDate`](../nsdate.md), [`NSNumber`](../nsnumber.md), [`NSArray`](../nsarray.md), or [`NSDictionary`](../nsdictionary.md) objects). For more details, see [Property List Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/PropertyLists/Introduction/Introduction.html#//apple_ref/doc/uid/10000048i). The objects contained by this dictionary are immutable, even if the dictionary is mutable.
+
+In Swift, this initializer throws if there is an error loading the URL, or if the contents of the resource are an invalid representation of a dictionary.

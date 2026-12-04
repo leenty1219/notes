@@ -1,0 +1,71 @@
+---
+title: "attendee"
+path: /documentation/appintents/appschema/calendarentity/attendee
+url: https://developer.apple.com/documentation/appintents/appschema/calendarentity/attendee
+kind: property
+module: App Intents
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# attendee
+
+*Instance Property*
+
+An entity schema for an attendee.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+var attendee: some AppSchemaEntity { get }
+```
+
+## Discussion
+
+To make your app’s content available to Apple Intelligence, conform your [`AppEntity`](../../appentity.md) to a schema that describes your content to the system. If your app’s functionality aligns with the `calendar` domain and its content matches the `attendee` schema, you can generate the properties and protocol conformance the schema requires for your app entity implementation with the `@AppEntity( .calendar.attendee)` Swift macro. To make your app work with Siri, see [Apple Intelligence and Siri AI](../../apple-intelligence-and-siri-ai.md).
+
+The following example shows an app entity that conforms to the `attendee` schema:
+
+```swift
+@AppEntity(schema: .calendar.attendee)
+struct AttendeeEntity {
+    // MARK: Static
+
+    static let defaultQuery = AttendeeEntityQuery()
+
+    // MARK: Properties
+
+    let id: <#Identifiable.ID#>
+
+    var person: IntentPerson
+    var status: <#ParticipantStatus#>?
+    var isAttendanceOptional: Bool
+    var type: <#AttendeeType#>?
+
+    var displayRepresentation: DisplayRepresentation {
+        <#DisplayRepresentation#>
+    }
+
+    // MARK: Query
+
+    struct AttendeeEntityQuery: EntityQuery {
+        func entities(for identifiers: [AttendeeEntity.ID]) async throws -> [AttendeeEntity] {
+            <#code#>
+        }
+    }
+}
+```
+
+The schema supports the following system experiences:
+
+- Siri
+- Shortcuts
+
+For more information about the App Intents framework and the experiences it supports, see [Getting started with the App Intents framework](../../getting-started-with-the-app-intents-framework.md).
+
+## See Also
+
+### Content and parameter types
+
+- [`calendar`](calendar.md) — An entity schema for a calendar.
+- [`event`](event.md) — An entity schema for an event.
+- [`AppSchema.CalendarEntity`](../calendarentity.md) — Identifies entity schemas in the calendar domain.

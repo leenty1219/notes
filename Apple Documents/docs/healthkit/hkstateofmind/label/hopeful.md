@@ -1,0 +1,18 @@
+---
+title: "HKStateOfMind.Label.hopeful"
+path: /documentation/healthkit/hkstateofmind/label/hopeful
+url: https://developer.apple.com/documentation/healthkit/hkstateofmind/label/hopeful
+kind: case
+module: HealthKit
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, visionOS 2.0+, watchOS 11.0+"
+---
+
+# HKStateOfMind.Label.hopeful
+
+*Case*
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, visionOS 2.0+, watchOS 11.0+
+
+```swift
+case hopeful
+```

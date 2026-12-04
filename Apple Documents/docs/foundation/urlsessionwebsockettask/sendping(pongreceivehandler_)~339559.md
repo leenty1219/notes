@@ -1,0 +1,28 @@
+---
+title: "sendPing(pongReceiveHandler:)"
+path: /documentation/foundation/urlsessionwebsockettask/sendping(pongreceivehandler:)
+url: https://developer.apple.com/documentation/foundation/urlsessionwebsockettask/sendping(pongreceivehandler:)
+kind: method
+module: Foundation
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.1+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# sendPing(pongReceiveHandler:)
+
+*Instance Method*
+
+Sends a ping frame from the client side, with a closure to receive the pong from the server endpoint.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.1+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+func sendPing(pongReceiveHandler: @escaping @Sendable ((any Error)?) -> Void)
+```
+
+## Parameters
+
+- `pongReceiveHandler`: A closure called by the task when it receives the pong from the server. The block/closure receives an [`NSError`](../nserror.md) that indicates a lost connection or other problem, or `nil` if no error occurred.
+
+## Discussion
+
+When sending multiple pings, the task always calls `pongReceiveHandler` in the order it sent the pings.

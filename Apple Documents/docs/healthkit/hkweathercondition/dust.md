@@ -1,0 +1,40 @@
+---
+title: "HKWeatherCondition.dust"
+path: /documentation/healthkit/hkweathercondition/dust
+url: https://developer.apple.com/documentation/healthkit/hkweathercondition/dust
+kind: case
+module: HealthKit
+platforms: "iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# HKWeatherCondition.dust
+
+*Case*
+
+The weather condition is dust.
+
+**Availability:** iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+case dust
+```
+
+## See Also
+
+### Weather Conditions
+
+- [`HKWeatherCondition.none`](none.md) — The weather condition is unknown or irrelevant.
+- [`HKWeatherCondition.clear`](clear.md) — The weather condition is clear.
+- [`HKWeatherCondition.fair`](fair.md) — The weather condition is fair.
+- [`HKWeatherCondition.partlyCloudy`](partlycloudy.md) — The weather condition is partly cloudy.
+- [`HKWeatherCondition.mostlyCloudy`](mostlycloudy.md) — The weather condition is mostly cloudy.
+- [`HKWeatherCondition.cloudy`](cloudy.md) — The weather condition is cloudy.
+- [`HKWeatherCondition.foggy`](foggy.md) — The weather condition is foggy.
+- [`HKWeatherCondition.haze`](haze.md) — The weather condition is hazy.
+- [`HKWeatherCondition.windy`](windy.md) — The weather condition is windy.
+- [`HKWeatherCondition.blustery`](blustery.md) — The weather condition is blustery.
+- [`HKWeatherCondition.smoky`](smoky.md) — The weather condition is smoky.
+- [`HKWeatherCondition.snow`](snow.md) — The weather condition is snow.
+- [`HKWeatherCondition.hail`](hail.md) — The weather condition is hail.
+- [`HKWeatherCondition.sleet`](sleet.md) — The weather condition is sleet.
+- [`HKWeatherCondition.freezingDrizzle`](freezingdrizzle.md) — The weather condition is freezing drizzle.

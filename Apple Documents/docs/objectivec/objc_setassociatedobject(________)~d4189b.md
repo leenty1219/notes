@@ -1,0 +1,34 @@
+---
+title: "objc_setAssociatedObject(_:_:_:_:)"
+path: /documentation/objectivec/objc_setassociatedobject(_:_:_:_:)
+url: https://developer.apple.com/documentation/objectivec/objc_setassociatedobject(_:_:_:_:)
+kind: func
+module: Objective-C Runtime
+platforms: "iOS 3.1+, iPadOS 3.1+, Mac Catalyst 13.1+, macOS 10.6+, tvOS 9.0+, visionOS 1.0+, watchOS 1.0+"
+---
+
+# objc_setAssociatedObject(_:_:_:_:)
+
+*Function*
+
+Sets an associated value for a given object using a given key and association policy.
+
+**Availability:** iOS 3.1+, iPadOS 3.1+, Mac Catalyst 13.1+, macOS 10.6+, tvOS 9.0+, visionOS 1.0+, watchOS 1.0+
+
+```swift
+func objc_setAssociatedObject(_ object: Any, _ key: UnsafeRawPointer, _ value: Any?, _ policy: objc_AssociationPolicy)
+```
+
+## Parameters
+
+- `object`: The source object for the association.
+- `key`: The key for the association.
+- `value`: The value to associate with the key `key` for `object`. Pass `nil` to clear an existing association.
+- `policy`: The policy for the association. For possible values, see [`objc_AssociationPolicy`](objc_associationpolicy.md).
+
+## See Also
+
+### Associative References
+
+- [`objc_getAssociatedObject(_:_:)`](objc_getassociatedobject(____)~75f9e1.md) — Returns the value associated with a given object for a given key.
+- [`objc_removeAssociatedObjects(_:)`](objc_removeassociatedobjects(__)~0487e3.md) — Removes all associations for a given object.

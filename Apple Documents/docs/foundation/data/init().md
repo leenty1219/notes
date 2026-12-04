@@ -1,0 +1,28 @@
+---
+title: "init()"
+path: /documentation/foundation/data/init()
+url: https://developer.apple.com/documentation/foundation/data/init()
+kind: init
+module: Foundation
+platforms: "iOS 8.0+, iPadOS 8.0+, Mac Catalyst 8.0+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# init()
+
+*Initializer*
+
+Creates an empty data buffer.
+
+**Availability:** iOS 8.0+, iPadOS 8.0+, Mac Catalyst 8.0+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+init()
+```
+
+## See Also
+
+### Creating Empty Data
+
+- [`init(capacity:)`](init(capacity_)~5a10cc.md) — Creates an empty data buffer of a specified size.
+- [`init(count:)`](init(count_)~18323c.md) — Creates a new data buffer with the specified count of zeroed bytes.
+- [`resetBytes(in:)`](resetbytes(in_)~aa5c3a.md) — Sets a region of the data buffer to `0`.

@@ -1,0 +1,30 @@
+---
+title: "endOfLine"
+path: /documentation/regexbuilder/anchor/endofline
+url: https://developer.apple.com/documentation/regexbuilder/anchor/endofline
+kind: property
+module: RegexBuilder
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# endOfLine
+
+*Type Property*
+
+An anchor that matches at the end of a line, including at the end of the input string.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+static var endOfLine: Anchor { get }
+```
+
+## Discussion
+
+This anchor is equivalent to `$` in regex syntax when the `m` option has been enabled or `anchorsMatchLineEndings(true)` has been called.
+
+For example, the following regexes are all equivalent:
+
+- `Regex { Anchor.endOfLine }`
+- `/(?m)$/` or `/(?m:$)/`
+- `/$/.anchorsMatchLineEndings(true)`

@@ -1,0 +1,38 @@
+---
+title: "buildBlock(_:_:_:_:_:_:_:_:)"
+path: /documentation/appintents/parametersummarycasebuilder/buildblock(_:_:_:_:_:_:_:_:)
+url: https://developer.apple.com/documentation/appintents/parametersummarycasebuilder/buildblock(_:_:_:_:_:_:_:_:)
+kind: method
+module: App Intents
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# buildBlock(_:_:_:_:_:_:_:_:)
+
+*Type Method*
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+static func buildBlock<C0, C1, C2, C3, C4, C5, C6, DefaultSummary>(_ c0: C0, _ c1: C1, _ c2: C2, _ c3: C3, _ c4: C4, _ c5: C5, _ c6: C6, _ default: ParameterSummaryDefaultCaseCondition<Intent, Value, DefaultSummary>) -> ParameterSummaryTupleCaseCondition<Intent, Value, (C0, C1, C2, C3, C4, C5, C6, ParameterSummaryDefaultCaseCondition<Intent, Value, DefaultSummary>)> where Intent == C0.Intent, C0 : _ParameterSummarySwitchCase, C1 : _ParameterSummarySwitchCase, C2 : _ParameterSummarySwitchCase, C3 : _ParameterSummarySwitchCase, C4 : _ParameterSummarySwitchCase, C5 : _ParameterSummarySwitchCase, C6 : _ParameterSummarySwitchCase, DefaultSummary : ParameterSummary, C0.Intent == C1.Intent, C1.Intent == C2.Intent, C2.Intent == C3.Intent, C3.Intent == C4.Intent, C4.Intent == C5.Intent, C5.Intent == C6.Intent
+```
+
+## See Also
+
+### Building switch statement cases
+
+- [`buildBlock(_:_:)`](buildblock(____)~266e03.md)
+- [`buildBlock(_:_:_:)`](buildblock(______)~4e28c0.md)
+- [`buildBlock(_:_:_:_:)`](buildblock(________)~a00974.md)
+- [`buildBlock(_:_:_:_:_:)`](buildblock(__________)~e7c746.md)
+- [`buildBlock(_:_:_:_:_:_:)`](buildblock(____________)~499789.md)
+- [`buildBlock(_:_:_:_:_:_:_:)`](buildblock(______________)~c8ee34.md)
+- [`buildBlock(_:_:_:_:_:_:_:_:_:)`](buildblock(__________________)~6038ef.md)
+- [`buildBlock(_:_:_:_:_:_:_:_:_:_:)`](buildblock(____________________)~d8113f.md)
+- [`buildBlock(_:_:_:_:_:_:_:_:_:_:_:)`](buildblock(______________________)~881fbd.md)
+- [`buildBlock(_:_:_:_:_:_:_:_:_:_:_:_:)`](buildblock(________________________)~cd10dc.md)
+- [`buildBlock(_:_:_:_:_:_:_:_:_:_:_:_:_:)`](buildblock(__________________________)~e23116.md)
+- [`buildBlock(_:_:_:_:_:_:_:_:_:_:_:_:_:_:)`](buildblock(____________________________)~5efee7.md)
+- [`buildBlock(_:_:_:_:_:_:_:_:_:_:_:_:_:_:_:)`](buildblock(______________________________)~061ec2.md)
+- [`buildBlock(_:_:_:_:_:_:_:_:_:_:_:_:_:_:_:_:)`](buildblock(________________________________)~91721a.md)
+- [`ParameterSummaryTupleCaseCondition`](../parametersummarytuplecasecondition.md) — A type that represents a collection of case conditions for a specific switch statement.

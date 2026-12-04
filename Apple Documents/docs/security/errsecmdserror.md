@@ -1,0 +1,20 @@
+---
+title: "errSecMDSError"
+path: /documentation/security/errsecmdserror
+url: https://developer.apple.com/documentation/security/errsecmdserror
+kind: var
+module: Security
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# errSecMDSError
+
+*Global Variable*
+
+A module directory service error occurred.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+var errSecMDSError: OSStatus { get }
+```

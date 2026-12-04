@@ -1,0 +1,28 @@
+---
+title: "hashValue"
+path: /documentation/corefoundation/cgfloat-swift.struct/hashvalue
+url: https://developer.apple.com/documentation/corefoundation/cgfloat-swift.struct/hashvalue
+kind: property
+module: Core Foundation
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS, watchOS 1.0+"
+---
+
+# hashValue
+
+*Instance Property*
+
+The hash value.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS, watchOS 1.0+
+
+```swift
+var hashValue: Int { get }
+```
+
+## Discussion
+
+**Axiom:** `x == y` implies `x.hashValue == y.hashValue`.
+
+> **Note**
+>
+>  The hash value is not guaranteed to be stable across different invocations of the same program.  Do not persist the hash value across program runs.

@@ -1,0 +1,18 @@
+---
+title: "option"
+path: /documentation/corenfc/nfciso15693requestflag/option
+url: https://developer.apple.com/documentation/corenfc/nfciso15693requestflag/option
+kind: property
+module: Core NFC
+platforms: "iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.1+"
+---
+
+# option
+
+*Type Property*
+
+**Availability:** iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.1+
+
+```swift
+static var option: NFCISO15693RequestFlag { get }
+```

@@ -1,0 +1,35 @@
+---
+title: "SearchPipelineDataType.items"
+path: /documentation/corespotlight/searchpipelinedatatype/items
+url: https://developer.apple.com/documentation/corespotlight/searchpipelinedatatype/items
+kind: case
+module: CoreSpotlight
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# SearchPipelineDataType.items
+
+*Case*
+
+Searchable items from the app’s index.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+case items
+```
+
+## Discussion
+
+The data for this type is zero or more [`CSSearchableItem`](../cssearchableitem.md) objects.
+
+## See Also
+
+### Getting the pipeline data type
+
+- [`SearchPipelineDataType.scoredItems`](scoreditems.md) — Searchable items with an assigned score.
+- [`SearchPipelineDataType.groupedItems`](groupeditems.md) — A dictionary that maps searchable items to the attributes they contain.
+- [`SearchPipelineDataType.text`](text.md) — An LLM-generated text summary or analysis.
+- [`SearchPipelineDataType.count`](count.md) — A scalar count of the number of items.
+- [`SearchPipelineDataType.statistic`](statistic.md) — A scalar value that reflects a stastical calculation such as an average, minimum, or maximum.
+- [`SearchPipelineDataType.table`](table.md) — Data suitable for a table or chart.

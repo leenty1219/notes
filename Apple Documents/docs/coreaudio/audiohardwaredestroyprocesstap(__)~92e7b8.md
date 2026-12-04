@@ -1,0 +1,50 @@
+---
+title: "AudioHardwareDestroyProcessTap(_:)"
+path: /documentation/coreaudio/audiohardwaredestroyprocesstap(_:)
+url: https://developer.apple.com/documentation/coreaudio/audiohardwaredestroyprocesstap(_:)
+kind: func
+module: Core Audio
+platforms: "macOS 14.2+"
+---
+
+# AudioHardwareDestroyProcessTap(_:)
+
+*Function*
+
+**Availability:** macOS 14.2+
+
+```swift
+func AudioHardwareDestroyProcessTap(_ inTapID: AudioObjectID) -> OSStatus
+```
+
+## Parameters
+
+- `inTapID`: The AudioObjectID of the Tap to destroy.
+
+## Return Value
+
+An OSStatus indicating success or failure.
+
+## Discussion
+
+This routine destroys the given Tap.
+
+## See Also
+
+### Functions
+
+- [`AudioConvertHostTimeToNanos(_:)`](audioconverthosttimetonanos(__)~68d6df.md)
+- [`AudioConvertNanosToHostTime(_:)`](audioconvertnanostohosttime(__)~0c0408.md)
+- [`AudioDeviceCreateIOProcID(_:_:_:_:)`](audiodevicecreateioprocid(________)~0e1f63.md)
+- [`AudioDeviceCreateIOProcIDWithBlock(_:_:_:_:)`](audiodevicecreateioprocidwithblock(________)~6d8f7a.md)
+- [`AudioDeviceDestroyIOProcID(_:_:)`](audiodevicedestroyioprocid(____)~53ac3e.md)
+- [`AudioDeviceGetCurrentTime(_:_:)`](audiodevicegetcurrenttime(____)~1b2f38.md)
+- [`AudioDeviceGetNearestStartTime(_:_:_:)`](audiodevicegetneareststarttime(______)~4fde58.md)
+- [`AudioDeviceStart(_:_:)`](audiodevicestart(____)~546565.md)
+- [`AudioDeviceStartAtTime(_:_:_:_:)`](audiodevicestartattime(________)~de8ed0.md)
+- [`AudioDeviceStop(_:_:)`](audiodevicestop(____)~e320a9.md)
+- [`AudioDeviceTranslateTime(_:_:_:)`](audiodevicetranslatetime(______)~13f4e6.md)
+- [`AudioGetCurrentHostTime()`](audiogetcurrenthosttime().md)
+- [`AudioGetHostClockFrequency()`](audiogethostclockfrequency().md)
+- [`AudioGetHostClockMinimumTimeDelta()`](audiogethostclockminimumtimedelta().md)
+- [`AudioHardwareCreateAggregateDevice(_:_:)`](audiohardwarecreateaggregatedevice(____)~c5e786.md)

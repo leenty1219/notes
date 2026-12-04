@@ -1,0 +1,46 @@
+---
+title: "init(abbreviation:)"
+path: /documentation/foundation/nstimezone/init(abbreviation:)
+url: https://developer.apple.com/documentation/foundation/nstimezone/init(abbreviation:)
+kind: init
+module: Foundation
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# init(abbreviation:)
+
+*Initializer*
+
+Returns the time zone object identified by a given abbreviation.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+convenience init?(abbreviation: String)
+```
+
+## Parameters
+
+- `abbreviation`: An abbreviation for a time zone.
+
+## Return Value
+
+The time zone object identified by `abbreviation` determined by resolving the abbreviation to a name using the abbreviation dictionary and then returning the time zone for that name. Returns `nil` if there is no match for `abbreviation`.
+
+## Discussion
+
+In general, you are discouraged from using abbreviations except for unique instances such as “GMT”. Time Zone abbreviations are not standardized and so a given abbreviation may have multiple meanings—for example, “EST” refers to Eastern Time in both the United States and Australia
+
+## See Also
+
+### Related Documentation
+
+- [Date and Time Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/DatesAndTimes/DatesAndTimes.html#//apple_ref/doc/uid/10000039i)
+
+### Creating Time Zones
+
+- [`init(name:)`](init(name_)~532708.md) — Returns a time zone initialized with a given identifier.
+- [`init(name:data:)`](init(name_data_)~c90e9f.md) — Initializes a time zone with a given identifier and time zone data.
+- [`init(forSecondsFromGMT:)`](init(forsecondsfromgmt_)~735205.md) — Returns a time zone object offset from Greenwich Mean Time by a given number of seconds.
+- [`knownTimeZoneNames`](knowntimezonenames.md) — Returns an array of strings listing the IDs of all the time zones known to the system.
+- [`abbreviationDictionary`](abbreviationdictionary.md) — Returns a dictionary holding the mappings of time zone abbreviations to time zone names.

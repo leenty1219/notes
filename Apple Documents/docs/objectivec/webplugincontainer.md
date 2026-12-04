@@ -1,0 +1,35 @@
+---
+title: "WebPlugInContainer"
+path: /documentation/objectivec/webplugincontainer
+url: https://developer.apple.com/documentation/objectivec/webplugincontainer
+kind: collectionGroup
+module: Objective-C Runtime
+---
+
+# WebPlugInContainer
+
+*API Collection*
+
+`WebPlugInContainer` is an informal protocol that enables a plug-in to send messages to the application.
+
+## Topics
+
+### Performing actions on the enclosing container
+
+- [`webPlugInContainerLoad(_:inFrame:)`](nsobject-swift.class/webplugincontainerload(__inframe_)~7abfbc.md) — Loads a URL into a web frame.
+- [`webPlugInContainerShowStatus(_:)`](nsobject-swift.class/webplugincontainershowstatus(__)~e2f5d2.md) — Tells the container to show a status message.
+
+### Obtaining information about the container
+
+- [`webFrame`](nsobject-swift.class/webframe.md) — Returns the `WebFrame` that contains the plug-in.
+- [`webPlugInContainerSelectionColor`](nsobject-swift.class/webplugincontainerselectioncolor.md) — Returns the plug-in selection color.
+
+## See Also
+
+### Related Documentation
+
+- [WebKit Objective-C Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/DisplayWebContent/DisplayWebContent.html#//apple_ref/doc/uid/10000164i)
+
+### Interacting with Web Plug-ins
+
+- [WebPlugIn](webplugin.md) — The `WebPlugIn` informal protocol defines methods that enable interaction between an application using the WebKit framework and any WebKit-based plug-ins it may use.

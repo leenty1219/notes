@@ -1,0 +1,67 @@
+---
+title: "areaMinMaxRed()"
+path: /documentation/coreimage/cifilter-swift.class/areaminmaxred()
+url: https://developer.apple.com/documentation/coreimage/cifilter-swift.class/areaminmaxred()
+kind: method
+module: Core Image
+platforms: "iOS 14.0+, iPadOS 14.0+, Mac Catalyst 14.0+, macOS 11.0+, tvOS 14.0+, visionOS 1.0+"
+---
+
+# areaMinMaxRed()
+
+*Type Method*
+
+Calculates the minimum and maximum red component value.
+
+**Availability:** iOS 14.0+, iPadOS 14.0+, Mac Catalyst 14.0+, macOS 11.0+, tvOS 14.0+, visionOS 1.0+
+
+```swift
+class func areaMinMaxRed() -> any CIFilter & CIAreaMinMaxRed
+```
+
+## Return Value
+
+The generated image.
+
+## Discussion
+
+This method applies the area-minimum-maximum-red filter to an image. This effect calculates the darkest and lightest red color value in the region defined by `extent`. The red and green components of the 1 x 1 pixel output image contain the result.
+
+The area-minimum-maximum-red filter uses the following properties:
+
+- **`inputImage`**: An image with the type [`CIImage`](../ciimage.md).
+- **`extent`**: A [`CGRect`](../../corefoundation/cgrect.md) that specifies the subregion of the image that you want to process.
+
+The following code creates a filter that results in a 1 x 1 pixel image with the red and green color components populated:
+
+```swift
+func areaMinMaxRed(inputImage: CIImage) -> CIImage {
+    let filter = CIFilter.areaMinMaxRed()
+    filter.inputImage = inputImage
+    filter.extent = CGRect(
+        x: inputImage.extent.width/2-250,
+        y: inputImage.extent.height/2-250,
+        width: 500,
+        height: 500)
+     return filter.outputImage!
+}
+```
+
+![Two images arranged horizontally. The left image contains a photograph of three hydrangea flowers with leaves in the background. A 500 x 500 pixel square in the center of the image is highlighted using an outlined box. The image on the right shows the result of applying the area min-max red filter to the 500 x 500 pixel square. The result is a 1 x 1 pixel image containing a green color. This indicates that the 100 x 100 pixel square contains colors that contain a strong red component along with colors that contain a weak red component.](https://developer.apple.com/images/com.apple.coreimage/media-4331787@2x.png)
+
+## See Also
+
+### Filters
+
+- [`areaAverage()`](areaaverage().md) — Returns a 1 x 1 pixel image that contains the average color for the region of interest.
+- [`areaHistogram()`](areahistogram().md) — Returns a histogram of a specified area of the image.
+- [`areaLogarithmicHistogram()`](arealogarithmichistogram().md) — Returns a logarithmic histogram of a specified area of the image.
+- [`areaMaximum()`](areamaximum().md) — Calculates the maximum color components of a specified area of the image.
+- [`areaMaximumAlpha()`](areamaximumalpha().md) — Finds the pixel with the highest alpha value.
+- [`areaMinimum()`](areaminimum().md) — Calculates the minimum color component values for a specified area of the image.
+- [`areaMinimumAlpha()`](areaminimumalpha().md) — Calculates the pixel within a specified area that has the smallest alpha value.
+- [`areaMinMax()`](areaminmax().md) — Calculates minimum and maximum color components for a specified area of the image.
+- [`columnAverage()`](columnaverage().md) — Calculates the average color for a specified column of an image.
+- [`histogramDisplay()`](histogramdisplay().md) — Generates a histogram map from the image.
+- [`kMeans()`](kmeans().md) — Applies the k-means algorithm to find the most common colors in an image.
+- [`rowAverage()`](rowaverage().md) — Calculates the average color for the specified row of pixels in an image.

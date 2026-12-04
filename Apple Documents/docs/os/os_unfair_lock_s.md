@@ -1,0 +1,27 @@
+---
+title: "os_unfair_lock_s"
+path: /documentation/os/os_unfair_lock_s
+url: https://developer.apple.com/documentation/os/os_unfair_lock_s
+kind: struct
+module: os
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS"
+---
+
+# os_unfair_lock_s
+
+*Structure*
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS
+
+```occ
+struct os_unfair_lock_s;
+```
+
+## See Also
+
+### Structures
+
+- [`os_activity_scope_state_s`](os_activity_scope_state_s.md)
+- [`os_workgroup_attr_opaque_s`](os_workgroup_attr_opaque_s.md)
+- [`os_workgroup_interval_data_opaque_s`](os_workgroup_interval_data_opaque_s.md)
+- [`os_workgroup_join_token_opaque_s`](os_workgroup_join_token_opaque_s.md)

@@ -1,0 +1,18 @@
+---
+title: "init(CVPixelBuffer:)"
+path: /documentation/coreimage/ciimage/init(cvpixelbuffer:)-1z0mw
+url: https://developer.apple.com/documentation/coreimage/ciimage/init(cvpixelbuffer:)-1z0mw
+kind: init
+module: Core Image
+platforms: "iOS 5.0+, iPadOS 5.0+, Mac Catalyst 13.1+, macOS 10.11+, tvOS, visionOS 1.0+"
+---
+
+# init(CVPixelBuffer:)
+
+*Initializer*
+
+**Availability:** iOS 5.0+, iPadOS 5.0+, Mac Catalyst 13.1+, macOS 10.11+, tvOS, visionOS 1.0+
+
+```swift
+init(CVPixelBuffer pixelBuffer: CVPixelBuffer)
+```

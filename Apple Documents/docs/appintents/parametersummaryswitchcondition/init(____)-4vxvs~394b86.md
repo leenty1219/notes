@@ -1,0 +1,48 @@
+---
+title: "init(_:_:)"
+path: /documentation/appintents/parametersummaryswitchcondition/init(_:_:)-4vxvs
+url: https://developer.apple.com/documentation/appintents/parametersummaryswitchcondition/init(_:_:)-4vxvs
+kind: init
+module: App Intents
+platforms: "iOS 17.0+, iPadOS 17.0+, Mac Catalyst 17.0+, macOS 14.0+, visionOS, watchOS 10.0+"
+---
+
+# init(_:_:)
+
+*Initializer*
+
+Initializes a parameter summary Switch statement over widget family.
+
+**Availability:** iOS 17.0+, iPadOS 17.0+, Mac Catalyst 17.0+, macOS 14.0+, visionOS, watchOS 10.0+
+
+```swift
+init(_ widgetFamily: ParameterSummarySwitchCondition<Intent, Value, CaseCondition>.WidgetFamily, @ParameterSummaryCaseBuilder<Intent, IntentWidgetFamily> _ builder: () -> CaseCondition) where Value == IntentWidgetFamily
+```
+
+## Discussion
+
+For example:
+
+```swift
+static var parameterSummary: some ParameterSummary {
+    Switch(.widgetFamily) {
+        Case(.systemLarge) {
+            Summary("Parameter summary for large widgets")
+        }
+        Case([.systemSmall, .systemMedium]) {
+            Summary("Parameter summary for small and medium widgets")
+        }
+        DefaultCase {
+            Summary("Default parameter summary")
+        }
+    }
+}
+```
+
+## See Also
+
+### Creating a switch condition
+
+- [`init(_:_:)`](init(____)-6cdw3~5d78b1.md) — Creates a `Switch` statement that branches based on union value parameter cases.
+- [`ParameterSummaryCaseBuilder`](../parametersummarycasebuilder.md) — A result builder that allows you to declaratively describe the cases of a switch statement in a parameter summary.
+- [`ParameterSummarySwitchCondition.WidgetFamily`](widgetfamily.md) — An enum that represents a parameter summary Switch statement over widget family.

@@ -1,0 +1,42 @@
+---
+title: "kCTFontPostScriptNameKey"
+path: /documentation/coretext/kctfontpostscriptnamekey
+url: https://developer.apple.com/documentation/coretext/kctfontpostscriptnamekey
+kind: var
+module: Core Text
+platforms: "iOS 3.2+, iPadOS 3.2+, Mac Catalyst 13.1+, macOS 10.5+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# kCTFontPostScriptNameKey
+
+*Global Variable*
+
+**Availability:** iOS 3.2+, iPadOS 3.2+, Mac Catalyst 13.1+, macOS 10.5+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+let kCTFontPostScriptNameKey: CFString
+```
+
+## Discussion
+
+The name specifier for the PostScript name.
+
+## See Also
+
+### Constants
+
+- [`kCTFontCopyrightNameKey`](kctfontcopyrightnamekey.md)
+- [`kCTFontFamilyNameKey`](kctfontfamilynamekey.md)
+- [`kCTFontSubFamilyNameKey`](kctfontsubfamilynamekey.md)
+- [`kCTFontStyleNameKey`](kctfontstylenamekey.md)
+- [`kCTFontUniqueNameKey`](kctfontuniquenamekey.md)
+- [`kCTFontFullNameKey`](kctfontfullnamekey.md)
+- [`kCTFontVersionNameKey`](kctfontversionnamekey.md)
+- [`kCTFontTrademarkNameKey`](kctfonttrademarknamekey.md)
+- [`kCTFontManufacturerNameKey`](kctfontmanufacturernamekey.md)
+- [`kCTFontDesignerNameKey`](kctfontdesignernamekey.md)
+- [`kCTFontDescriptionNameKey`](kctfontdescriptionnamekey.md)
+- [`kCTFontVendorURLNameKey`](kctfontvendorurlnamekey.md)
+- [`kCTFontDesignerURLNameKey`](kctfontdesignerurlnamekey.md)
+- [`kCTFontLicenseNameKey`](kctfontlicensenamekey.md)
+- [`kCTFontLicenseURLNameKey`](kctfontlicenseurlnamekey.md)

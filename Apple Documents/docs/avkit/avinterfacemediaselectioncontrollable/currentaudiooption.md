@@ -1,0 +1,17 @@
+---
+title: "currentAudioOption"
+path: /documentation/avkit/avinterfacemediaselectioncontrollable/currentaudiooption
+url: https://developer.apple.com/documentation/avkit/avinterfacemediaselectioncontrollable/currentaudiooption
+kind: property
+module: AVKit
+---
+
+# currentAudioOption
+
+*Instance Property*
+
+Currently selected audio track for playback. Setting this property changes the active audio stream. This includes language variants, audio descriptions, director’s commentary, and other audio content. Must be key-value observable.
+
+```occ
+@property (nonatomic, strong, readwrite, nullable) AVInterfaceMediaSelectionOptionSource * currentAudioOption;
+```

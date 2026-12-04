@@ -1,0 +1,31 @@
+---
+title: "URLError.BackgroundTaskCancelledReason.insufficientSystemResources"
+path: /documentation/foundation/urlerror/backgroundtaskcancelledreason-swift.enum/insufficientsystemresources
+url: https://developer.apple.com/documentation/foundation/urlerror/backgroundtaskcancelledreason-swift.enum/insufficientsystemresources
+kind: case
+module: Foundation
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# URLError.BackgroundTaskCancelledReason.insufficientSystemResources
+
+*Case*
+
+A reason that indicates the system canceled the background task because it lacks sufficient resources to perform the task.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+case insufficientSystemResources
+```
+
+## Discussion
+
+This error results from factors including (but not limited to) battery capacity, thermal condition, network connectivity, and cellular data plan.
+
+## See Also
+
+### Cancellation reasons
+
+- [`URLError.BackgroundTaskCancelledReason.backgroundUpdatesDisabled`](backgroundupdatesdisabled.md) — A reason that indicates the system canceled the background task because background tasks are disabled.
+- [`URLError.BackgroundTaskCancelledReason.userForceQuitApplication`](userforcequitapplication.md) — A reason that indicates the system canceled the background task because the user force-quit the application.

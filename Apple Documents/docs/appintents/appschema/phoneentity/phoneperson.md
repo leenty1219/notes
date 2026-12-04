@@ -1,0 +1,66 @@
+---
+title: "phonePerson"
+path: /documentation/appintents/appschema/phoneentity/phoneperson
+url: https://developer.apple.com/documentation/appintents/appschema/phoneentity/phoneperson
+kind: property
+module: App Intents
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# phonePerson
+
+*Instance Property*
+
+An entity schema for a phone person.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+var phonePerson: some AppSchemaEntity { get }
+```
+
+## Discussion
+
+To make your app’s content available to Apple Intelligence, conform your [`AppEntity`](../../appentity.md) to a schema that describes your content to the system. If your app’s functionality aligns with the `phone` domain and its content matches the `phonePerson` schema, you can generate the properties and protocol conformance the schema requires for your app entity implementation with the `@AppEntity( .phone.phonePerson)` Swift macro. To make your app work with Siri, see [Apple Intelligence and Siri AI](../../apple-intelligence-and-siri-ai.md).
+
+The following example shows an app entity that conforms to the `phonePerson` schema:
+
+```swift
+@AppEntity(schema: .phone.phonePerson)
+struct PhonePerson {
+    // MARK: Static
+
+    static let defaultQuery = PhonePersonQuery()
+
+    // MARK: Properties
+
+    let id: <#Identifiable.ID#>
+
+    var person: IntentPerson
+
+    var displayRepresentation: DisplayRepresentation {
+        <#DisplayRepresentation#>
+    }
+
+    // MARK: Query
+
+    struct PhonePersonQuery: EntityQuery {
+        func entities(for identifiers: [PhonePerson.ID]) async throws -> [PhonePerson] {
+            <#code#>
+        }
+    }
+}
+```
+
+The schema supports the following system experiences:
+
+- Siri
+- Shortcuts
+
+For more information about the App Intents framework and the experiences it supports, see [Getting started with the App Intents framework](../../getting-started-with-the-app-intents-framework.md).
+
+## See Also
+
+### Content and parameter types
+
+- [`AppSchema.PhoneEntity`](../phoneentity.md) — Identifies entity schemas in the phone domain.

@@ -1,0 +1,18 @@
+---
+title: "restartPerform"
+path: /documentation/appintents/appintenterror/restartperform
+url: https://developer.apple.com/documentation/appintents/appintenterror/restartperform
+kind: property
+module: App Intents
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# restartPerform
+
+*Type Property*
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+static var restartPerform: AppIntentError { get }
+```

@@ -1,0 +1,30 @@
+---
+title: "CBCharacteristicWriteType.withoutResponse"
+path: /documentation/corebluetooth/cbcharacteristicwritetype/withoutresponse
+url: https://developer.apple.com/documentation/corebluetooth/cbcharacteristicwritetype/withoutresponse
+kind: case
+module: Core Bluetooth
+platforms: "iOS 5.0+, iPadOS 5.0+, Mac Catalyst 13.0+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 4.0+"
+---
+
+# CBCharacteristicWriteType.withoutResponse
+
+*Case*
+
+Write a characteristic value, without any response from the peripheral to indicate whether the write was successful.
+
+**Availability:** iOS 5.0+, iPadOS 5.0+, Mac Catalyst 13.0+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 4.0+
+
+```swift
+case withoutResponse
+```
+
+## Discussion
+
+You receive no notification if writing to a characteristic value fails with this write type.
+
+## See Also
+
+### Write Types
+
+- [`CBCharacteristicWriteType.withResponse`](withresponse.md) — Write a characteristic value, with a response from the peripheral to indicate whether the write was successful.

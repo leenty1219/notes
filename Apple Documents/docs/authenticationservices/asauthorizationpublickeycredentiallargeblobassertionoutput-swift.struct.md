@@ -1,0 +1,44 @@
+---
+title: "ASAuthorizationPublicKeyCredentialLargeBlobAssertionOutput"
+path: /documentation/authenticationservices/asauthorizationpublickeycredentiallargeblobassertionoutput-swift.struct
+url: https://developer.apple.com/documentation/authenticationservices/asauthorizationpublickeycredentiallargeblobassertionoutput-swift.struct
+kind: struct
+module: Authentication Services
+platforms: "iOS 17.0+, iPadOS 17.0+, Mac Catalyst 17.0+, macOS 14.0+, visionOS 1.0+"
+---
+
+# ASAuthorizationPublicKeyCredentialLargeBlobAssertionOutput
+
+*Structure*
+
+A type to represent the output of the requested large binary object operation, which returns in a passkey sign-in response.
+
+**Availability:** iOS 17.0+, iPadOS 17.0+, Mac Catalyst 17.0+, macOS 14.0+, visionOS 1.0+
+
+```swift
+struct ASAuthorizationPublicKeyCredentialLargeBlobAssertionOutput
+```
+
+## Overview
+
+For a read operation, this type contains the saved blob, if one is present and the read succeeds. For a write operation, this type indicates whether the write succeeds.
+
+## Topics
+
+### Inspecting the result
+
+- [`result`](asauthorizationpublickeycredentiallargeblobassertionoutput-swift.struct/result.md) — The result of the requested large binary object operation.
+- [`ASAuthorizationPublicKeyCredentialLargeBlobAssertionOutput.OperationResult`](asauthorizationpublickeycredentiallargeblobassertionoutput-swift.struct/operationresult.md) — A type that represents the result of the requested binary large object operation.
+
+### Type Methods
+
+- [`read(data:)`](asauthorizationpublickeycredentiallargeblobassertionoutput-swift.struct/read(data_)~380abd.md)
+- [`write(success:)`](asauthorizationpublickeycredentiallargeblobassertionoutput-swift.struct/write(success_)~d9232b.md)
+
+## See Also
+
+### Inspecting properties
+
+- [`largeBlob`](aspasskeyassertioncredentialextensionoutput-swift.struct/largeblob.md) — The output for a large binary object operation during passkey assertion.
+- [`prf`](aspasskeyassertioncredentialextensionoutput-swift.struct/prf.md) — The outputs of the WebAuthn PRF extension in passkey assertion requests.
+- [`ASAuthorizationPublicKeyCredentialPRFAssertionOutput`](asauthorizationpublickeycredentialprfassertionoutput-swift.struct.md) — A type to represent outputs of the web authentication PRF extension, when requesting them during an assertion.

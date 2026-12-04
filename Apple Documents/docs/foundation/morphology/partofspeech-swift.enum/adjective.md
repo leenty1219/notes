@@ -1,0 +1,38 @@
+---
+title: "Morphology.PartOfSpeech.adjective"
+path: /documentation/foundation/morphology/partofspeech-swift.enum/adjective
+url: https://developer.apple.com/documentation/foundation/morphology/partofspeech-swift.enum/adjective
+kind: case
+module: Foundation
+platforms: "iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+"
+---
+
+# Morphology.PartOfSpeech.adjective
+
+*Case*
+
+An adjective, as used as a part of speech.
+
+**Availability:** iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+
+
+```swift
+case adjective
+```
+
+## See Also
+
+### Determining Part of Speech
+
+- [`Morphology.PartOfSpeech.determiner`](determiner.md) — A determiner, as used as a part of speech.
+- [`Morphology.PartOfSpeech.pronoun`](pronoun.md) — A pronoun, as used as a part of speech.
+- [`Morphology.PartOfSpeech.letter`](letter.md) — A letter, as used as a part of speech.
+- [`Morphology.PartOfSpeech.adverb`](adverb.md) — An adverb, as used as a part of speech.
+- [`Morphology.PartOfSpeech.particle`](particle.md) — A particle, as used as a part of speech.
+- [`Morphology.PartOfSpeech.adposition`](adposition.md) — An adposition, as used as a part of speech.
+- [`Morphology.PartOfSpeech.verb`](verb.md) — A verb, as used as a part of speech.
+- [`Morphology.PartOfSpeech.noun`](noun.md) — A noun, as used as a part of speech.
+- [`Morphology.PartOfSpeech.conjunction`](conjunction.md) — A conjunction, as used as a part of speech.
+- [`Morphology.PartOfSpeech.numeral`](numeral.md) — A numeral, as used as a part of speech.
+- [`Morphology.PartOfSpeech.interjection`](interjection.md) — An interjection, as used as a part of speech.
+- [`Morphology.PartOfSpeech.preposition`](preposition.md) — A preposition, as used as a part of speech.
+- [`Morphology.PartOfSpeech.abbreviation`](abbreviation.md) — An abbreviation, as used as a part of speech.

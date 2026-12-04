@@ -1,0 +1,36 @@
+---
+title: "queryToken"
+path: /documentation/corespotlight/spotlightsearchtool/searchreply/querytoken-swift.property
+url: https://developer.apple.com/documentation/corespotlight/spotlightsearchtool/searchreply/querytoken-swift.property
+kind: property
+module: CoreSpotlight
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# queryToken
+
+*Instance Property*
+
+An opaque value you use to identify the query that generated the reply.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+let queryToken: SpotlightSearchTool.SearchReply.QueryToken
+```
+
+## Mentioned in
+
+- [Making your indexed content available to Foundation Models](../../making-your-indexed-content-available-to-foundation-models.md)
+
+## Discussion
+
+When processing a request, a model might create multiple queries to find and refine search results. Use this property to associate replies with a specific query. The token itself is an opaque value you save and compare against tokens in other search replies. You might use this value to partition the data you receive.
+
+## See Also
+
+### Getting the tokens
+
+- [`stageToken`](stagetoken-swift.property.md) — An opaque value you use to identify the pipeline stage that generated the reply.
+- [`SpotlightSearchTool.SearchReply.QueryToken`](querytoken-swift.struct.md) — An opaque type you use to identify a single call to the Spotlight search tool.
+- [`SpotlightSearchTool.SearchReply.StageToken`](stagetoken-swift.struct.md) — An opaque type you use to identify a single pipeline stage within the Spotlight search tool.

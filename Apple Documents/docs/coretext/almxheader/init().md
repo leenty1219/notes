@@ -1,0 +1,18 @@
+---
+title: "init()"
+path: /documentation/coretext/almxheader/init()
+url: https://developer.apple.com/documentation/coretext/almxheader/init()
+kind: init
+module: Core Text
+platforms: "iOS 1.0+ (deprecated 15.0), iPadOS 1.0+ (deprecated 15.0), Mac Catalyst 13.1+ (deprecated 15.0), macOS 10.0+ (deprecated 12.0), tvOS 1.0+ (deprecated 15.0), visionOS 1.0+ (deprecated 1.0), watchOS 1.0+ (deprecated 8.0)"
+---
+
+# init()
+
+*Initializer*
+
+**Availability:** iOS 1.0+ (deprecated 15.0), iPadOS 1.0+ (deprecated 15.0), Mac Catalyst 13.1+ (deprecated 15.0), macOS 10.0+ (deprecated 12.0), tvOS 1.0+ (deprecated 15.0), visionOS 1.0+ (deprecated 1.0), watchOS 1.0+ (deprecated 8.0)
+
+```swift
+init()
+```

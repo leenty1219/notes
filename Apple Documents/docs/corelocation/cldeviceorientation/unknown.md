@@ -1,0 +1,31 @@
+---
+title: "CLDeviceOrientation.unknown"
+path: /documentation/corelocation/cldeviceorientation/unknown
+url: https://developer.apple.com/documentation/corelocation/cldeviceorientation/unknown
+kind: case
+module: Core Location
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.6+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# CLDeviceOrientation.unknown
+
+*Case*
+
+The orientation is currently not known.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.6+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+case unknown
+```
+
+## See Also
+
+### Device Orientations
+
+- [`CLDeviceOrientation.portrait`](portrait.md) — The device is in portrait mode, with the device held upright and the home button at the bottom.
+- [`CLDeviceOrientation.portraitUpsideDown`](portraitupsidedown.md) — The device is in portrait mode but upside down, with the device held upright and the home button at the top.
+- [`CLDeviceOrientation.landscapeLeft`](landscapeleft.md) — The device is in landscape mode, with the device held upright and the home button on the right side.
+- [`CLDeviceOrientation.landscapeRight`](landscaperight.md) — The device is in landscape mode, with the device held upright and the home button on the left side.
+- [`CLDeviceOrientation.faceUp`](faceup.md) — The device is held parallel to the ground with the screen facing upwards.
+- [`CLDeviceOrientation.faceDown`](facedown.md) — The device is held parallel to the ground with the screen facing downwards.

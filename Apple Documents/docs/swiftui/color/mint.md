@@ -1,0 +1,40 @@
+---
+title: "mint"
+path: /documentation/swiftui/color/mint
+url: https://developer.apple.com/documentation/swiftui/color/mint
+kind: property
+module: SwiftUI
+platforms: "iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+"
+---
+
+# mint
+
+*Type Property*
+
+A context-dependent mint color suitable for use in UI elements.
+
+**Availability:** iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+
+
+```swift
+static let mint: Color
+```
+
+## See Also
+
+### Getting standard colors
+
+- [`black`](black.md) — A black color suitable for use in UI elements.
+- [`blue`](blue.md) — A context-dependent blue color suitable for use in UI elements.
+- [`brown`](brown.md) — A context-dependent brown color suitable for use in UI elements.
+- [`clear`](clear.md) — A clear color suitable for use in UI elements.
+- [`cyan`](cyan.md) — A context-dependent cyan color suitable for use in UI elements.
+- [`gray`](gray.md) — A context-dependent gray color suitable for use in UI elements.
+- [`green`](green.md) — A context-dependent green color suitable for use in UI elements.
+- [`indigo`](indigo.md) — A context-dependent indigo color suitable for use in UI elements.
+- [`orange`](orange.md) — A context-dependent orange color suitable for use in UI elements.
+- [`pink`](pink.md) — A context-dependent pink color suitable for use in UI elements.
+- [`purple`](purple.md) — A context-dependent purple color suitable for use in UI elements.
+- [`red`](red.md) — A context-dependent red color suitable for use in UI elements.
+- [`teal`](teal.md) — A context-dependent teal color suitable for use in UI elements.
+- [`white`](white.md) — A white color suitable for use in UI elements.
+- [`yellow`](yellow.md) — A context-dependent yellow color suitable for use in UI elements.

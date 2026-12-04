@@ -1,0 +1,26 @@
+---
+title: "setRateAndAnchorTime(rate:anchorTime:referenceTime:)"
+path: /documentation/coremedia/cmtimebase/setrateandanchortime(rate:anchortime:referencetime:)
+url: https://developer.apple.com/documentation/coremedia/cmtimebase/setrateandanchortime(rate:anchortime:referencetime:)
+kind: method
+module: Core Media
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# setRateAndAnchorTime(rate:anchorTime:referenceTime:)
+
+*Instance Method*
+
+Sets the time at a particular primary time, and changes the rate at exactly that time.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+func setRateAndAnchorTime(rate: Double, anchorTime: CMTime, referenceTime: CMTime) throws
+```
+
+## See Also
+
+### Getting and Setting the Timebase Rate
+
+- [`setRate(_:)`](setrate(__)~578e4b.md) — Sets the rate.

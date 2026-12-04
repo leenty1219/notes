@@ -1,0 +1,33 @@
+---
+title: "buildBlock(_:_:_:)"
+path: /documentation/coretransferable/transferrepresentationbuilder/buildblock(_:_:_:)
+url: https://developer.apple.com/documentation/coretransferable/transferrepresentationbuilder/buildblock(_:_:_:)
+kind: method
+module: Core Transferable
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS 1.0+, watchOS 9.0+"
+---
+
+# buildBlock(_:_:_:)
+
+*Type Method*
+
+Combines multiple transfer representations into a single transfer representation.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS 1.0+, watchOS 9.0+
+
+```swift
+static func buildBlock<C1, C2, C3>(_ content1: C1, _ content2: C2, _ content3: C3) -> TupleTransferRepresentation<Item, (C1, C2, C3)> where Item == C1.Item, C1 : TransferRepresentation, C2 : TransferRepresentation, C3 : TransferRepresentation, C1.Item == C2.Item, C2.Item == C3.Item
+```
+
+## See Also
+
+### Combining transfer representations
+
+- [`buildBlock(_:_:)`](buildblock(____)~266e03.md) — Combines multiple transfer representations into a single transfer representation.
+- [`buildBlock(_:_:_:_:)`](buildblock(________)~a00974.md) — Combines multiple transfer representations into a single transfer representation.
+- [`buildBlock(_:_:_:_:_:)`](buildblock(__________)~e7c746.md) — Combines multiple transfer representations into a single transfer representation.
+- [`buildBlock(_:_:_:_:_:_:)`](buildblock(____________)~499789.md) — Combines multiple transfer representations into a single transfer representation.
+- [`buildBlock(_:_:_:_:_:_:_:)`](buildblock(______________)~c8ee34.md) — Combines multiple transfer representations into a single transfer representation.
+- [`buildBlock(_:_:_:_:_:_:_:_:)`](buildblock(________________)~0f5316.md) — Combines multiple transfer representations into a single transfer representation.
+- [`buildBlock(_:_:_:_:_:_:_:_:_:)`](buildblock(__________________)~6038ef.md) — Combines multiple transfer representations into a single transfer representation.
+- [`buildBlock(_:_:_:_:_:_:_:_:_:_:)`](buildblock(____________________)~d8113f.md) — Combines multiple transfer representations into a single transfer representation.

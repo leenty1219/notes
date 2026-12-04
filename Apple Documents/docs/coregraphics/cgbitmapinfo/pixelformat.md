@@ -1,0 +1,18 @@
+---
+title: "pixelFormat"
+path: /documentation/coregraphics/cgbitmapinfo/pixelformat
+url: https://developer.apple.com/documentation/coregraphics/cgbitmapinfo/pixelformat
+kind: property
+module: Core Graphics
+platforms: "iOS 12.0+, iPadOS 12.0+, Mac Catalyst 12.0+, macOS 10.14+, tvOS 12.0+, visionOS 1.0+, watchOS 5.0+"
+---
+
+# pixelFormat
+
+*Instance Property*
+
+**Availability:** iOS 12.0+, iPadOS 12.0+, Mac Catalyst 12.0+, macOS 10.14+, tvOS 12.0+, visionOS 1.0+, watchOS 5.0+
+
+```swift
+var pixelFormat: CGImagePixelFormatInfo { get set }
+```

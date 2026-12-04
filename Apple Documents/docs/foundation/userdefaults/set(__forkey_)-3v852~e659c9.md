@@ -1,0 +1,39 @@
+---
+title: "set(_:forKey:)"
+path: /documentation/foundation/userdefaults/set(_:forkey:)-3v852
+url: https://developer.apple.com/documentation/foundation/userdefaults/set(_:forkey:)-3v852
+kind: method
+module: Foundation
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# set(_:forKey:)
+
+*Instance Method*
+
+Sets the value of the specified key to an integer.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+func set(_ value: Int, forKey defaultName: String)
+```
+
+## Parameters
+
+- `value`: The integer value to store in the defaults database.
+- `defaultName`: The key that contains the setting’s name.
+
+## Discussion
+
+This method places the integer value in an [`NSNumber`](../nsnumber.md) type before writing the key and value to the defaults database. After you call this method, the system generates a [`didChangeNotification`](didchangenotification.md) for registered observers.
+
+## See Also
+
+### Setting the value for a key
+
+- [`set(_:forKey:)`](set(__forkey_)-3nn5m~933eaa.md) — Sets the value of the specified key to a Boolean value.
+- [`set(_:forKey:)`](set(__forkey_)-1t5ec~b7328e.md) — Sets the value of the specified key to a floating-point number.
+- [`set(_:forKey:)`](set(__forkey_)-2w22f~636ed7.md) — Sets the value of the specified key to a double.
+- [`set(_:forKey:)`](set(__forkey_)-2bqjt~253726.md) — Sets the value of the specified key to a URL.
+- [`set(_:forKey:)`](set(__forkey_)-8ab6d~74b133.md) — Sets the value of the specified key to a property list object.

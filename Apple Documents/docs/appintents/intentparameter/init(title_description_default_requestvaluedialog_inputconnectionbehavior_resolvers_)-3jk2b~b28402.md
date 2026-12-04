@@ -1,0 +1,29 @@
+---
+title: "init(title:description:default:requestValueDialog:inputConnectionBehavior:resolvers:)"
+path: /documentation/appintents/intentparameter/init(title:description:default:requestvaluedialog:inputconnectionbehavior:resolvers:)-3jk2b
+url: https://developer.apple.com/documentation/appintents/intentparameter/init(title:description:default:requestvaluedialog:inputconnectionbehavior:resolvers:)-3jk2b
+kind: init
+module: App Intents
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# init(title:description:default:requestValueDialog:inputConnectionBehavior:resolvers:)
+
+*Initializer*
+
+Creates an app intent parameter that can convert the selected value.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+convenience init<Spec>(title: LocalizedStringResource, description: LocalizedStringResource? = nil, default defaultValue: Value.UnwrappedType? = nil, requestValueDialog: IntentDialog? = nil, inputConnectionBehavior: InputConnectionBehavior = .default, @ResolverSpecificationBuilder<Value.UnwrappedType> resolvers: @escaping () -> Spec) where Spec : ResolverSpecification
+```
+
+## Parameters
+
+- `title`: A word or short phrase summarizing this parameter.
+- `description`: Additional details about this parameter.
+- `defaultValue`: The default value for this parameter. People can specify a different value.
+- `requestValueDialog`: A prompt that asks a person to provide the parameter value.
+- `inputConnectionBehavior`: An enum that indicates how this parameter receives the output from a preceding app intent.
+- `resolvers`: An object that converts a value of another type to this parameter’s type.

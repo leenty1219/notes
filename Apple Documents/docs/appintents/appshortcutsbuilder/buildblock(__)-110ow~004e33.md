@@ -1,0 +1,30 @@
+---
+title: "buildBlock(_:)"
+path: /documentation/appintents/appshortcutsbuilder/buildblock(_:)-110ow
+url: https://developer.apple.com/documentation/appintents/appshortcutsbuilder/buildblock(_:)-110ow
+kind: method
+module: App Intents
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# buildBlock(_:)
+
+*Type Method*
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+static func buildBlock(_ components: AppShortcut...) -> [AppShortcut]
+```
+
+## See Also
+
+### Building App Shortcuts
+
+- [`buildBlock()`](buildblock().md)
+- [`buildBlock(_:)`](buildblock(__)-8xfbe~cba386.md)
+- [`buildExpression(_:)`](buildexpression(__)-31qci~274c3c.md)
+- [`buildExpression(_:)`](buildexpression(__)-9u47j~9d0340.md)
+- [`buildLimitedAvailability(_:)`](buildlimitedavailability(__)~d61a01.md)
+- [`buildOptional(_:)`](buildoptional(__)-3pbr9~59baca.md)
+- [`buildOptional(_:)`](buildoptional(__)-4urzx~c532b9.md)

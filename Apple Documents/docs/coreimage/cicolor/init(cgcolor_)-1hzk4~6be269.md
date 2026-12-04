@@ -1,0 +1,31 @@
+---
+title: "init(cgColor:)"
+path: /documentation/coreimage/cicolor/init(cgcolor:)-1hzk4
+url: https://developer.apple.com/documentation/coreimage/cicolor/init(cgcolor:)-1hzk4
+kind: init
+module: Core Image
+platforms: "iOS 5.0+, iPadOS 5.0+, Mac Catalyst 13.1+, macOS 10.4+, tvOS, visionOS 1.0+"
+---
+
+# init(cgColor:)
+
+*Initializer*
+
+Create a Core Image color object with a Core Graphics color object.
+
+**Availability:** iOS 5.0+, iPadOS 5.0+, Mac Catalyst 13.1+, macOS 10.4+, tvOS, visionOS 1.0+
+
+```swift
+init(cgColor color: CGColor)
+```
+
+## Return Value
+
+ An initialized [`CIColor`](../cicolor.md) instance.
+
+## See Also
+
+### Initializing Color Objects
+
+- [`init(color:)`](init(color_)~2a42aa.md)
+- [`init(red:green:blue:alpha:)`](init(red_green_blue_alpha_)~e9cfc9.md) — Initialize a Core Image color object in the sRGB color space with the specified red, green, blue, and alpha component values.

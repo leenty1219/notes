@@ -1,0 +1,27 @@
+---
+title: "Publishers.BufferingStrategy.customError(_:)"
+path: /documentation/combine/publishers/bufferingstrategy/customerror(_:)
+url: https://developer.apple.com/documentation/combine/publishers/bufferingstrategy/customerror(_:)
+kind: case
+module: Combine
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# Publishers.BufferingStrategy.customError(_:)
+
+*Case*
+
+When the buffer is full, execute the closure to provide a custom error.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+case customError(() -> Failure)
+```
+
+## See Also
+
+### Buffering strategies
+
+- [`Publishers.BufferingStrategy.dropNewest`](dropnewest.md) — When the buffer is full, discard the newly received element.
+- [`Publishers.BufferingStrategy.dropOldest`](dropoldest.md) — When the buffer is full, discard the oldest element in the buffer.

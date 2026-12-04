@@ -1,0 +1,30 @@
+---
+title: "init(description:defaultValue:unit:unitAdjustForLocale:supportsNegativeNumbers:requestValueDialog:inputConnectionBehavior:)"
+path: /documentation/appintents/intentparameter/init(description:defaultvalue:unit:unitadjustforlocale:supportsnegativenumbers:requestvaluedialog:inputconnectionbehavior:)-1wc7r
+url: https://developer.apple.com/documentation/appintents/intentparameter/init(description:defaultvalue:unit:unitadjustforlocale:supportsnegativenumbers:requestvaluedialog:inputconnectionbehavior:)-1wc7r
+kind: init
+module: App Intents
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+"
+---
+
+# init(description:defaultValue:unit:unitAdjustForLocale:supportsNegativeNumbers:requestValueDialog:inputConnectionBehavior:)
+
+*Initializer*
+
+Creates an app intent parameter that specifies the unit for the measurement.
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+
+
+```swift
+convenience init(description: LocalizedStringResource? = nil, defaultValue: Double? = nil, unit: IntentParameter<Value>.Area, unitAdjustForLocale: Bool = false, supportsNegativeNumbers: Bool = true, requestValueDialog: IntentDialog? = nil, inputConnectionBehavior: InputConnectionBehavior = .default)
+```
+
+## Parameters
+
+- `description`: Additional details about this parameter.
+- `defaultValue`: The default value for this parameter. People can specify a different value.
+- `unit`: The exact unit for this parameter. People won’t be able to change this unit.
+- `unitAdjustForLocale`: Whether or not the unit should adjust to match someone’s locale. Default value is `false`.
+- `supportsNegativeNumbers`: Whether or not this parameter supports negative number inputs. Default value is `true`.
+- `requestValueDialog`: A prompt that asks a person to provide the parameter value.
+- `inputConnectionBehavior`: An enum that indicates how this parameter receives the output from a preceding app intent.

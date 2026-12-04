@@ -1,0 +1,42 @@
+---
+title: "AttributedTextSelection.Attributes"
+path: /documentation/swiftui/attributedtextselection/attributes
+url: https://developer.apple.com/documentation/swiftui/attributedtextselection/attributes
+kind: struct
+module: SwiftUI
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# AttributedTextSelection.Attributes
+
+*Structure*
+
+A sequence of all attribute values a selection has in a certain text.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+struct Attributes<Text>
+```
+
+## Overview
+
+The values of a selection are the attribute values of each run that is fully or partially selected, or the typing attributes in the case the selection is an insertion point.
+
+By default, the sequence contains the attribute container for every run or the typing attributes. Use the [`AttributedTextSelection.Attributes`](attributes.md)’ subscript to obtain only the values for a single attribute:
+
+```swift
+selection.attributes(in: text)[\.foregroundColor].contains(.red)
+```
+
+## Topics
+
+### Subscripts
+
+- [`subscript(_:)`](attributes/subscript(__)~a99b68.md) — Returns a sequence which iterates of the values of a single attribute.
+
+## Relationships
+
+### Conforms To
+
+- [`Sequence`](../../swift/sequence.md) — A type that provides sequential, iterated access to its elements.

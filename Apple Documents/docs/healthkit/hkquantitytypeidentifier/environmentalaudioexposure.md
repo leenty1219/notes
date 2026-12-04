@@ -1,0 +1,33 @@
+---
+title: "environmentalAudioExposure"
+path: /documentation/healthkit/hkquantitytypeidentifier/environmentalaudioexposure
+url: https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/environmentalaudioexposure
+kind: property
+module: HealthKit
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# environmentalAudioExposure
+
+*Type Property*
+
+A quantity sample type that measures audio exposure to sounds in the environment.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+static let environmentalAudioExposure: HKQuantityTypeIdentifier
+```
+
+## Discussion
+
+These samples use sound pressure units (described in [`HKUnit`](../hkunit.md)). You create these units using the [`decibelAWeightedSoundPressureLevel()`](../hkunit/decibelaweightedsoundpressurelevel().md) method. They measure discrete values of the equivalent continuous sound pressure level, described in [`HKQuantityAggregationStyle.discreteEquivalentContinuousLevel`](../hkquantityaggregationstyle/discreteequivalentcontinuouslevel.md). Samples can be automatically collected by an Apple Watch.
+
+## See Also
+
+### Hearing
+
+- [`headphoneAudioExposure`](headphoneaudioexposure.md) — A quantity sample type that measures audio exposure from headphones.
+- [`environmentalAudioExposureEvent`](../hkcategorytypeidentifier/environmentalaudioexposureevent.md) — A category sample type that records exposure to potentially damaging sounds from the environment.
+- [`headphoneAudioExposureEvent`](../hkcategorytypeidentifier/headphoneaudioexposureevent.md) — A category sample type that records exposure to potentially damaging sounds from headphones.
+- [`audioExposureEvent`](../hkcategorytypeidentifier/audioexposureevent.md) — A category sample type for audio exposure events. *(deprecated)*

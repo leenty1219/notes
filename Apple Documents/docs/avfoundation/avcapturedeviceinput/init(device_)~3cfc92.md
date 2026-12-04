@@ -1,0 +1,24 @@
+---
+title: "init(device:)"
+path: /documentation/avfoundation/avcapturedeviceinput/init(device:)
+url: https://developer.apple.com/documentation/avfoundation/avcapturedeviceinput/init(device:)
+kind: init
+module: AVFoundation
+platforms: "iOS 4.0+, iPadOS 4.0+, Mac Catalyst 14.0+, macOS 10.7+, tvOS 17.0+, visionOS 1.0+"
+---
+
+# init(device:)
+
+*Initializer*
+
+Creates an input for the specified capture device.
+
+**Availability:** iOS 4.0+, iPadOS 4.0+, Mac Catalyst 14.0+, macOS 10.7+, tvOS 17.0+, visionOS 1.0+
+
+```swift
+init(device: AVCaptureDevice) throws
+```
+
+## Parameters
+
+- `device`: A device from which to capture media.

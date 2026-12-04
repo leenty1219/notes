@@ -1,0 +1,24 @@
+---
+title: "default"
+path: /documentation/foundation/nsattributedstring/texthighlightstyle/default
+url: https://developer.apple.com/documentation/foundation/nsattributedstring/texthighlightstyle/default
+kind: property
+module: Foundation
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+"
+---
+
+# default
+
+*Type Property*
+
+The default highlight style to apply to text.
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+
+
+```swift
+static let `default`: NSAttributedString.TextHighlightStyle
+```
+
+## Discussion
+
+Use this constant as the value for the [`textHighlightStyle`](../key/texthighlightstyle.md) attribute. The system applies the default highlight color to your text. To specify a different highlight color, add the [`textHighlightColorScheme`](../key/texthighlightcolorscheme.md) attribute to your text and set its value to the color you want.

@@ -1,0 +1,33 @@
+---
+title: "MPEG4ObjectID.AAC_SSR"
+path: /documentation/coreaudiotypes/mpeg4objectid/aac_ssr
+url: https://developer.apple.com/documentation/coreaudiotypes/mpeg4objectid/aac_ssr
+kind: case
+module: Core Audio Types
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.3+, tvOS 9.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# MPEG4ObjectID.AAC_SSR
+
+*Case*
+
+A constant that specifies scalable sampling rate, which provides different sampling frequencies for different targets.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.3+, tvOS 9.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+case AAC_SSR
+```
+
+## See Also
+
+### Constants
+
+- [`MPEG4ObjectID.AAC_LC`](aac_lc.md) — A constant that specifies lossless coding, which provides compression with no loss of quality.
+- [`MPEG4ObjectID.AAC_LTP`](aac_ltp.md) — A constant that specifies long-term prediction, which reduces redundancy in a coded signal.
+- [`MPEG4ObjectID.aac_Main`](aac_main.md) — A constant that specifies advanced audio coding, which is the basic MPEG-4 technology.
+- [`MPEG4ObjectID.AAC_SBR`](aac_sbr.md) — A constant that specifies spectral band replication, which reconstructs high-frequency content from lower frequencies and side information.
+- [`MPEG4ObjectID.aac_Scalable`](aac_scalable.md) — A constant that specifies scalable lossless coding.
+- [`MPEG4ObjectID.CELP`](celp.md) — A constant that specifies code-excited linear prediction, which is a narrow-band/wide-band speech codec.
+- [`MPEG4ObjectID.HVXC`](hvxc.md) — A constant that specifies harmonic vector excitation coding, which is a very-low bit-rate parametric speech codec.
+- [`MPEG4ObjectID.twinVQ`](twinvq.md) — A constant that specifies transform-domain weighted interleaved vector quantization.

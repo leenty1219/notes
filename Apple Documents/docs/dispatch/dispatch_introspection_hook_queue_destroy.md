@@ -1,0 +1,29 @@
+---
+title: "dispatch_introspection_hook_queue_destroy"
+path: /documentation/dispatch/dispatch_introspection_hook_queue_destroy
+url: https://developer.apple.com/documentation/dispatch/dispatch_introspection_hook_queue_destroy
+kind: func
+module: Dispatch
+platforms: "iOS 7.0+, iPadOS 7.0+, Mac Catalyst 13.1+, macOS 10.9+, tvOS, visionOS 1.0+, watchOS 2.0+"
+---
+
+# dispatch_introspection_hook_queue_destroy
+
+*Function*
+
+**Availability:** iOS 7.0+, iPadOS 7.0+, Mac Catalyst 13.1+, macOS 10.9+, tvOS, visionOS 1.0+, watchOS 2.0+
+
+```occ
+extern void dispatch_introspection_hook_queue_destroy(dispatch_queue_t queue);
+```
+
+## See Also
+
+### Introspecting a Dispatch Object
+
+- [`dispatch_introspection_hook_queue_create`](dispatch_introspection_hook_queue_create.md)
+- [`dispatch_introspection_hook_queue_item_enqueue`](dispatch_introspection_hook_queue_item_enqueue.md)
+- [`dispatch_introspection_hook_queue_item_dequeue`](dispatch_introspection_hook_queue_item_dequeue.md)
+- [`dispatch_introspection_hook_queue_callout_begin`](dispatch_introspection_hook_queue_callout_begin.md)
+- [`dispatch_introspection_hook_queue_callout_end`](dispatch_introspection_hook_queue_callout_end.md)
+- [`dispatch_introspection_hook_queue_item_complete`](dispatch_introspection_hook_queue_item_complete.md)

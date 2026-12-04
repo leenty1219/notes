@@ -1,0 +1,32 @@
+---
+title: "AVPlayerLooper.Status.cancelled"
+path: /documentation/avfoundation/avplayerlooper/status-swift.enum/cancelled
+url: https://developer.apple.com/documentation/avfoundation/avplayerlooper/status-swift.enum/cancelled
+kind: case
+module: AVFoundation
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS"
+---
+
+# AVPlayerLooper.Status.cancelled
+
+*Case*
+
+The app canceled looping on the player.
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS
+
+```swift
+case cancelled
+```
+
+## Discussion
+
+The system sets this status after you call the [`disableLooping()`](../disablelooping().md) method.
+
+## See Also
+
+### Status values
+
+- [`AVPlayerLooper.Status.unknown`](unknown.md) — The status isn’t known.
+- [`AVPlayerLooper.Status.ready`](ready.md) — The looper is ready to perform looping playback.
+- [`AVPlayerLooper.Status.failed`](failed.md) — The looper isn’t able to perform looping playback due to an error.

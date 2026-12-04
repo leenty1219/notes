@@ -1,0 +1,20 @@
+---
+title: "scheduleIdentifier"
+path: /documentation/avfoundation/avplayerinterstitialevent/scheduleidentifier
+url: https://developer.apple.com/documentation/avfoundation/avplayerinterstitialevent/scheduleidentifier
+kind: property
+module: AVFoundation
+platforms: "iOS 26.4+, iPadOS 26.4+, Mac Catalyst 26.4+, macOS 26.4+, tvOS 26.4+, visionOS 26.4+, watchOS 26.4+"
+---
+
+# scheduleIdentifier
+
+*Instance Property*
+
+The identifier of the daterange-schedule that produced this event. nil if the event was not a product of a daterange-schedule.
+
+**Availability:** iOS 26.4+, iPadOS 26.4+, Mac Catalyst 26.4+, macOS 26.4+, tvOS 26.4+, visionOS 26.4+, watchOS 26.4+
+
+```swift
+var scheduleIdentifier: String? { get }
+```

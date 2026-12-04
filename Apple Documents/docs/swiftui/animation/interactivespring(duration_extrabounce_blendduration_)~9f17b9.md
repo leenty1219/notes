@@ -1,0 +1,20 @@
+---
+title: "interactiveSpring(duration:extraBounce:blendDuration:)"
+path: /documentation/swiftui/animation/interactivespring(duration:extrabounce:blendduration:)
+url: https://developer.apple.com/documentation/swiftui/animation/interactivespring(duration:extrabounce:blendduration:)
+kind: method
+module: SwiftUI
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# interactiveSpring(duration:extraBounce:blendDuration:)
+
+*Type Method*
+
+A convenience for a `spring` animation with a lower `response` value, intended for driving interactive animations.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+@export(implementation) static func interactiveSpring(duration: TimeInterval = 0.15, extraBounce: Double = 0.0, blendDuration: TimeInterval = 0.25) -> Animation
+```
