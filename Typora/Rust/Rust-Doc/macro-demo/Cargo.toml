@@ -1,0 +1,9 @@
+[package]
+name = "macro-demo"
+description = "使用 macro-derive 中的过程宏；过程宏必须在另一个 crate 里使用"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+macro-derive = { path = "../macro-derive" }

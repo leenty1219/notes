@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["lab", "lab-ext", "exercises", "solutions", "macro-derive", "macro-demo"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[profile.dev]
+# 学习用：编译快一点，调试信息保留
+opt-level = 0
+debug = true

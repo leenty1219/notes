@@ -1,0 +1,6 @@
+[package]
+name = "solutions"
+description = "exercises 的参考答案（先自己做，再来对答案）"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
