@@ -1,0 +1,18 @@
+---
+title: "init(_:transform:)"
+path: /documentation/coretext/ctfont/init(_:transform:)-3sscp
+url: https://developer.apple.com/documentation/coretext/ctfont/init(_:transform:)-3sscp
+kind: init
+module: Core Text
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS"
+---
+
+# init(_:transform:)
+
+*Initializer*
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS
+
+```swift
+init(_ name: CFString, transform matrix: CGAffineTransform)
+```

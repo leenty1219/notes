@@ -1,0 +1,68 @@
+---
+title: "account"
+path: /documentation/appintents/appschema/notesentity/account
+url: https://developer.apple.com/documentation/appintents/appschema/notesentity/account
+kind: property
+module: App Intents
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# account
+
+*Instance Property*
+
+An entity schema for an account.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+var account: some AppSchemaEntity { get }
+```
+
+## Discussion
+
+To make your app’s content available to Apple Intelligence, conform your [`AppEntity`](../../appentity.md) to a schema that describes your content to the system. If your app’s functionality aligns with the `notes` domain and its content matches the `account` schema, you can generate the properties and protocol conformance the schema requires for your app entity implementation with the `@AppEntity( .notes.account)` Swift macro. To make your app work with Siri, see [Apple Intelligence and Siri AI](../../apple-intelligence-and-siri-ai.md).
+
+The following example shows an app entity that conforms to the `account` schema:
+
+```swift
+@AppEntity(schema: .notes.account)
+struct AccountEntity {
+    // MARK: Static
+
+    static let defaultQuery = AccountEntityQuery()
+
+    // MARK: Properties
+
+    let id: <#Identifiable.ID#>
+
+    var name: String
+
+    var displayRepresentation: DisplayRepresentation {
+        <#DisplayRepresentation#>
+    }
+
+    // MARK: Query
+
+    struct AccountEntityQuery: EntityQuery {
+        func entities(for identifiers: [AccountEntity.ID]) async throws -> [AccountEntity] {
+            <#code#>
+        }
+    }
+}
+```
+
+The schema supports the following system experiences:
+
+- Siri
+- Shortcuts
+
+For more information about the App Intents framework and the experiences it supports, see [Getting started with the App Intents framework](../../getting-started-with-the-app-intents-framework.md).
+
+## See Also
+
+### Content and parameter types
+
+- [`folder`](folder.md) — An entity schema for a folder.
+- [`note`](note.md) — An entity schema for a note.
+- [`AppSchema.NotesEntity`](../notesentity.md) — Identifies entity schemas in the notes domain.

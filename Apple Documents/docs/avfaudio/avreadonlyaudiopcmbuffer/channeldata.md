@@ -1,0 +1,45 @@
+---
+title: "AVReadOnlyAudioPCMBuffer.ChannelData"
+path: /documentation/avfaudio/avreadonlyaudiopcmbuffer/channeldata
+url: https://developer.apple.com/documentation/avfaudio/avreadonlyaudiopcmbuffer/channeldata
+kind: enum
+module: AVFAudio
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+"
+---
+
+# AVReadOnlyAudioPCMBuffer.ChannelData
+
+*Enumeration*
+
+Represents read-only channel data.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+
+
+```swift
+enum ChannelData
+```
+
+## Overview
+
+For **deinterleaved** formats:
+
+- The span contains only the requested channel’s samples in contiguous memory
+
+For **interleaved** formats:
+
+- The span contains the entire interleaved buffer starting at the channel’s first sample
+
+## Topics
+
+### Getting typed channel data
+
+- [`AVReadOnlyAudioPCMBuffer.ChannelData.float(_:)`](channeldata/float(__)~1372db.md)
+- [`AVReadOnlyAudioPCMBuffer.ChannelData.int16(_:)`](channeldata/int16(__)~deb2c1.md)
+- [`AVReadOnlyAudioPCMBuffer.ChannelData.int32(_:)`](channeldata/int32(__)~c855f8.md)
+
+## See Also
+
+### Accessing channel data
+
+- [`channelData(_:)`](channeldata(__)~54af23.md) — Returns read-only access to a specific channel’s data.
+- [`withUnsafeAudioBufferList(_:)`](withunsafeaudiobufferlist(__)~d0d023.md) — Provides scoped read-only access to the audio buffer list.

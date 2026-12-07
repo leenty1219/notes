@@ -1,0 +1,40 @@
+---
+title: "FileManager.SearchPathDirectory.applicationScriptsDirectory"
+path: /documentation/foundation/filemanager/searchpathdirectory/applicationscriptsdirectory
+url: https://developer.apple.com/documentation/foundation/filemanager/searchpathdirectory/applicationscriptsdirectory
+kind: case
+module: Foundation
+platforms: "macOS 10.8+"
+---
+
+# FileManager.SearchPathDirectory.applicationScriptsDirectory
+
+*Case*
+
+The user scripts folder for the calling application (`~/Library/Application Scripts/<code-signing-id>`.
+
+**Availability:** macOS 10.8+
+
+```swift
+case applicationScriptsDirectory
+```
+
+## See Also
+
+### Directory Locations
+
+- [`FileManager.SearchPathDirectory.applicationDirectory`](applicationdirectory.md) — Supported applications (`/Applications`).
+- [`FileManager.SearchPathDirectory.demoApplicationDirectory`](demoapplicationdirectory.md) — Unsupported applications and demonstration versions.
+- [`FileManager.SearchPathDirectory.developerApplicationDirectory`](developerapplicationdirectory.md) — Developer applications (`/Developer/Applications`).
+- [`FileManager.SearchPathDirectory.adminApplicationDirectory`](adminapplicationdirectory.md) — System and network administration applications.
+- [`FileManager.SearchPathDirectory.libraryDirectory`](librarydirectory.md) — Various user-visible documentation, support, and configuration files (`/Library`).
+- [`FileManager.SearchPathDirectory.developerDirectory`](developerdirectory.md) — Developer resources (`/Developer`).
+- [`FileManager.SearchPathDirectory.userDirectory`](userdirectory.md) — User home directories (`/Users`).
+- [`FileManager.SearchPathDirectory.documentationDirectory`](documentationdirectory.md) — Documentation.
+- [`FileManager.SearchPathDirectory.documentDirectory`](documentdirectory.md) — Document directory.
+- [`FileManager.SearchPathDirectory.coreServiceDirectory`](coreservicedirectory.md) — Core services (`System/Library/CoreServices`).
+- [`FileManager.SearchPathDirectory.autosavedInformationDirectory`](autosavedinformationdirectory.md) — The user’s autosaved documents (`Library/Autosave Information`).
+- [`FileManager.SearchPathDirectory.desktopDirectory`](desktopdirectory.md) — The user’s desktop directory.
+- [`FileManager.SearchPathDirectory.cachesDirectory`](cachesdirectory.md) — Discardable cache files (`Library/Caches`).
+- [`FileManager.SearchPathDirectory.applicationSupportDirectory`](applicationsupportdirectory.md) — Application support files (`Library/Application Support`).
+- [`FileManager.SearchPathDirectory.downloadsDirectory`](downloadsdirectory.md) — The user’s downloads directory.

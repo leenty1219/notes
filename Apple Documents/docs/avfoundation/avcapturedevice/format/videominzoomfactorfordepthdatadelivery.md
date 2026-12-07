@@ -1,0 +1,33 @@
+---
+title: "videoMinZoomFactorForDepthDataDelivery"
+path: /documentation/avfoundation/avcapturedevice/format/videominzoomfactorfordepthdatadelivery
+url: https://developer.apple.com/documentation/avfoundation/avcapturedevice/format/videominzoomfactorfordepthdatadelivery
+kind: property
+module: AVFoundation
+platforms: "iOS 11.0+ (deprecated 16.0), iPadOS 11.0+ (deprecated 16.0), Mac Catalyst 14.0+ (deprecated 16.0)"
+---
+
+# videoMinZoomFactorForDepthDataDelivery
+
+*Instance Property*
+
+A minimum zoom factor the device supports when configured for depth data delivery.
+
+**Availability:** iOS 11.0+ (deprecated 16.0), iPadOS 11.0+ (deprecated 16.0), Mac Catalyst 14.0+ (deprecated 16.0)
+
+```swift
+var videoMinZoomFactorForDepthDataDelivery: CGFloat { get }
+```
+
+## Discussion
+
+Depth data capture requires coordinating the zoom factors of the two cameras on a dual-camera device. Therefore, when you enable depth data delivery for a capture format using the [`AVCaptureDepthDataOutput`](../../avcapturedepthdataoutput.md) class, the range of available values for the device’s [`videoZoomFactor`](../videozoomfactor.md) property is reduced.
+
+If this format doesn’t support depth capture, this property’s value is `1.0`.
+
+## See Also
+
+### Determining zoom capabilities
+
+- [`supportedVideoZoomFactorsForDepthDataDelivery`](supportedvideozoomfactorsfordepthdatadelivery.md) — The zoom factors that a format supports for depth data delivery. *(deprecated)*
+- [`videoMaxZoomFactorForDepthDataDelivery`](videomaxzoomfactorfordepthdatadelivery.md) — A maximum zoom factor the device supports when configured for depth data delivery. *(deprecated)*

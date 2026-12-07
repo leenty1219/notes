@@ -1,0 +1,40 @@
+---
+title: "HKWorkoutActivityType.flexibility"
+path: /documentation/healthkit/hkworkoutactivitytype/flexibility
+url: https://developer.apple.com/documentation/healthkit/hkworkoutactivitytype/flexibility
+kind: case
+module: HealthKit
+platforms: "iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# HKWorkoutActivityType.flexibility
+
+*Case*
+
+The constant for a flexibility workout.
+
+**Availability:** iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+case flexibility
+```
+
+## See Also
+
+### Exercise and fitness
+
+- [`HKWorkoutActivityType.preparationAndRecovery`](preparationandrecovery.md) — The constant for warm-up and therapeutic activities like foam rolling and stretching.
+- [`HKWorkoutActivityType.cooldown`](cooldown.md) — The constant for low intensity stretching and mobility exercises following a more vigorous workout.
+- [`HKWorkoutActivityType.walking`](walking.md) — The constant for walking.
+- [`HKWorkoutActivityType.running`](running.md) — The constant for running and jogging.
+- [`HKWorkoutActivityType.wheelchairWalkPace`](wheelchairwalkpace.md) — The constant for a wheelchair workout at walking pace.
+- [`HKWorkoutActivityType.wheelchairRunPace`](wheelchairrunpace.md) — The constant for wheelchair workout at running pace.
+- [`HKWorkoutActivityType.cycling`](cycling.md) — The constant for cycling.
+- [`HKWorkoutActivityType.handCycling`](handcycling.md) — The constant for hand cycling.
+- [`HKWorkoutActivityType.coreTraining`](coretraining.md) — The constant for core training.
+- [`HKWorkoutActivityType.elliptical`](elliptical.md) — The constant for workouts on an elliptical machine.
+- [`HKWorkoutActivityType.functionalStrengthTraining`](functionalstrengthtraining.md) — The constant for strength training, primarily with free weights and body weight.
+- [`HKWorkoutActivityType.traditionalStrengthTraining`](traditionalstrengthtraining.md) — The constant for strength training exercises primarily using machines or free weights.
+- [`HKWorkoutActivityType.crossTraining`](crosstraining.md) — The constant for exercise that includes any mixture of cardio, strength, and/or flexibility training.
+- [`HKWorkoutActivityType.mixedCardio`](mixedcardio.md) — The constant for workouts that mix a variety of cardio exercise machines or modalities.
+- [`HKWorkoutActivityType.highIntensityIntervalTraining`](highintensityintervaltraining.md) — The constant for high intensity interval training.

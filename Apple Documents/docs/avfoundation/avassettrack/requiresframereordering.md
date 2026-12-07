@@ -1,0 +1,20 @@
+---
+title: "requiresFrameReordering"
+path: /documentation/avfoundation/avassettrack/requiresframereordering
+url: https://developer.apple.com/documentation/avfoundation/avassettrack/requiresframereordering
+kind: property
+module: AVFoundation
+platforms: "iOS 8.0+ (deprecated 16.0), iPadOS 8.0+ (deprecated 16.0), Mac Catalyst 13.1+ (deprecated 16.0), macOS 10.10+ (deprecated 13.0), tvOS 9.0+ (deprecated 16.0), watchOS 1.0+ (deprecated 9.0)"
+---
+
+# requiresFrameReordering
+
+*Instance Property*
+
+A Boolean value that indicates whether samples in the track may have different presentation and decode timestamps.
+
+**Availability:** iOS 8.0+ (deprecated 16.0), iPadOS 8.0+ (deprecated 16.0), Mac Catalyst 13.1+ (deprecated 16.0), macOS 10.10+ (deprecated 13.0), tvOS 9.0+ (deprecated 16.0), watchOS 1.0+ (deprecated 9.0)
+
+```swift
+var requiresFrameReordering: Bool { get }
+```

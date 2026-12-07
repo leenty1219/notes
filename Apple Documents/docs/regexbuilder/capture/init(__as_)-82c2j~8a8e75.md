@@ -1,0 +1,25 @@
+---
+title: "init(_:as:)"
+path: /documentation/regexbuilder/capture/init(_:as:)-82c2j
+url: https://developer.apple.com/documentation/regexbuilder/capture/init(_:as:)-82c2j
+kind: init
+module: RegexBuilder
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# init(_:as:)
+
+*Initializer*
+
+Creates a capture for the given component using the specified reference.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+init<W>(_ component: some RegexComponent, as reference: Reference<W>) where Output == (Substring, W)
+```
+
+## Parameters
+
+- `component`: The regex component to capture.
+- `reference`: The reference to use for anything captured by `component`.

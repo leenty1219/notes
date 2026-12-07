@@ -1,0 +1,32 @@
+---
+title: "startFetchingMetadata(for:completionHandler:)"
+path: /documentation/linkpresentation/lpmetadataprovider/startfetchingmetadata(for:completionhandler:)-9e6s8
+url: https://developer.apple.com/documentation/linkpresentation/lpmetadataprovider/startfetchingmetadata(for:completionhandler:)-9e6s8
+kind: method
+module: Link Presentation
+platforms: "iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 18.0+, visionOS 1.0+, watchOS 9.0+"
+---
+
+# startFetchingMetadata(for:completionHandler:)
+
+*Instance Method*
+
+Fetches metadata for the given `NSURLRequest`.
+
+**Availability:** iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 18.0+, visionOS 1.0+, watchOS 9.0+
+
+```swift
+func startFetchingMetadata(for request: URLRequest, completionHandler: @escaping @Sendable (LPLinkMetadata?, (any Error)?) -> Void)
+```
+*Platforms: iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS*
+
+```swift
+func startFetchingMetadata(for request: URLRequest) async throws -> LPLinkMetadata
+```
+*Platforms: iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS*
+
+## Discussion
+
+Call this method once per [`LPMetadataProvider`](../lpmetadataprovider.md) instance. If you attempt to fetch metadata multiple times on a single [`LPMetadataProvider`](../lpmetadataprovider.md) instance, it throws an error.
+
+The completion handler executes on a background queue. Dispatch any necessary UI updates back to the main queue. When the completion handler returns, it deletes any file URLs returned in the resulting [`LPLinkMetadata`](../lplinkmetadata.md).

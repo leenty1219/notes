@@ -1,0 +1,34 @@
+---
+title: "CIDetectorReturnSubFeatures"
+path: /documentation/coreimage/cidetectorreturnsubfeatures
+url: https://developer.apple.com/documentation/coreimage/cidetectorreturnsubfeatures
+kind: var
+module: Core Image
+platforms: "iOS 9.0+, iPadOS 9.0+, Mac Catalyst 13.1+, macOS 10.11+, tvOS 9.0+, visionOS 1.0+"
+---
+
+# CIDetectorReturnSubFeatures
+
+*Global Variable*
+
+An option specifying whether to return feature information for components of detected features.
+
+**Availability:** iOS 9.0+, iPadOS 9.0+, Mac Catalyst 13.1+, macOS 10.11+, tvOS 9.0+, visionOS 1.0+
+
+```swift
+let CIDetectorReturnSubFeatures: String
+```
+
+## Discussion
+
+The value of this key is an [`NSNumber`](../foundation/nsnumber.md) object with a Boolean value. Use this option with the [`CIDetectorTypeText`](cidetectortypetext.md) detector type to choose whether to detect only regions likely to contain text (`false`, the default) or to also identify sub-regions likely to contain individual characters of text (`true`).
+
+## See Also
+
+### Constants
+
+- [`CIDetectorImageOrientation`](cidetectorimageorientation.md) — An option for the display orientation of the image whose features you want to detect.
+- [`CIDetectorEyeBlink`](cidetectoreyeblink.md) — An option for whether Core Image will perform additional processing to recognize closed eyes in detected faces.
+- [`CIDetectorSmile`](cidetectorsmile.md) — An option for whether Core Image will perform additional processing to recognize smiles in detected faces.
+- [`CIDetectorFocalLength`](cidetectorfocallength.md) — An option identifying the focal length in pixels used in capturing images to be processed by the detector.
+- [`CIDetectorAspectRatio`](cidetectoraspectratio.md) — An option specifying the aspect ratio (width divided by height) of rectangles to search for.

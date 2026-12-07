@@ -1,0 +1,44 @@
+---
+title: "Calendar.Identifier.islamicUmmAlQura"
+path: /documentation/foundation/calendar/identifier-swift.enum/islamicummalqura
+url: https://developer.apple.com/documentation/foundation/calendar/identifier-swift.enum/islamicummalqura
+kind: case
+module: Foundation
+platforms: "iOS 8.0+, iPadOS 8.0+, Mac Catalyst 8.0+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# Calendar.Identifier.islamicUmmAlQura
+
+*Case*
+
+Identifier for the Islamic Umm al-Qura calendar, as used in Saudi Arabia.
+
+**Availability:** iOS 8.0+, iPadOS 8.0+, Mac Catalyst 8.0+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+case islamicUmmAlQura
+```
+
+## Discussion
+
+This calendar is based on astronomical calculation, instead of tabular behavior.
+
+## See Also
+
+### Identifiers
+
+- [`Calendar.Identifier.buddhist`](buddhist.md) — Identifier for the Buddhist calendar.
+- [`Calendar.Identifier.chinese`](chinese.md) — Identifier for the Chinese calendar.
+- [`Calendar.Identifier.coptic`](coptic.md) — Identifier for the Coptic calendar.
+- [`Calendar.Identifier.ethiopicAmeteAlem`](ethiopicametealem.md) — Identifier for the Ethiopic (Amete Alem) calendar.
+- [`Calendar.Identifier.ethiopicAmeteMihret`](ethiopicametemihret.md) — Identifier for the Ethiopic (Amete Mihret) calendar.
+- [`Calendar.Identifier.gregorian`](gregorian.md) — Identifier for the Gregorian calendar.
+- [`Calendar.Identifier.hebrew`](hebrew.md) — Identifier for the Hebrew calendar.
+- [`Calendar.Identifier.indian`](indian.md) — Identifier for the Indian calendar.
+- [`Calendar.Identifier.islamic`](islamic.md) — Identifier for the Islamic calendar.
+- [`Calendar.Identifier.islamicCivil`](islamiccivil.md) — Identifier for the Islamic civil calendar.
+- [`Calendar.Identifier.islamicTabular`](islamictabular.md) — Identifier for the tabular Islamic calendar.
+- [`Calendar.Identifier.iso8601`](iso8601.md) — Identifier for the ISO8601 calendar.
+- [`Calendar.Identifier.japanese`](japanese.md) — Identifier for the Japanese calendar.
+- [`Calendar.Identifier.persian`](persian.md) — Identifier for the Persian calendar.
+- [`Calendar.Identifier.republicOfChina`](republicofchina.md) — Identifier for the Republic of China calendar.

@@ -1,0 +1,26 @@
+---
+title: "result(value:dialog:snippetIntent:)"
+path: /documentation/appintents/intentresult/result(value:dialog:snippetintent:)
+url: https://developer.apple.com/documentation/appintents/intentresult/result(value:dialog:snippetintent:)
+kind: method
+module: App Intents
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# result(value:dialog:snippetIntent:)
+
+*Type Method*
+
+Indicates that a completed app intent displays an interactive snippet with a dialog and returns a value.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+static func result<Value>(value: Value, dialog: IntentDialog, snippetIntent: some SnippetIntent = EmptySnippetIntent()) -> Self where Self == IntentResultContainer<Value, Never, _SnippetIntentContainer, IntentDialog>, Value : _IntentValue
+```
+
+## Parameters
+
+- `value`: The value produced by the `AppIntent`
+- `dialog`: A custom success dialog
+- `snippetIntent`: The intent responsible for presenting a snippet for this result

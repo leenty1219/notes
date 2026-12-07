@@ -1,0 +1,20 @@
+---
+title: "trailingBack"
+path: /documentation/swiftui/alignment3d/trailingback
+url: https://developer.apple.com/documentation/swiftui/alignment3d/trailingback
+kind: property
+module: SwiftUI
+platforms: "visionOS 1.0+"
+---
+
+# trailingBack
+
+*Type Property*
+
+A guide representing a point at the trailing edge of the horizontal axis, center of the vertical axis, and back of the depth axis.
+
+**Availability:** visionOS 1.0+
+
+```swift
+static let trailingBack: Alignment3D
+```

@@ -1,0 +1,29 @@
+---
+title: "NSCoderInvalidValueError"
+path: /documentation/foundation/nscoderinvalidvalueerror-c.enum.case
+url: https://developer.apple.com/documentation/foundation/nscoderinvalidvalueerror-c.enum.case
+kind: case
+module: Foundation
+platforms: "iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.1+, macOS 10.13+, tvOS 11.0+, visionOS 1.0+, watchOS 4.0+"
+---
+
+# NSCoderInvalidValueError
+
+*Enumeration Case*
+
+Data wasn’t valid to encode.
+
+**Availability:** iOS 11.0+, iPadOS 11.0+, Mac Catalyst 13.1+, macOS 10.13+, tvOS 11.0+, visionOS 1.0+, watchOS 4.0+
+
+```occ
+NSCoderInvalidValueError
+```
+
+## See Also
+
+### Coder Errors
+
+- [`NSCoderErrorMinimum`](nscodererrorminimum-c.enum.case.md) — The start of the range of error codes reserved for coder errors.
+- [`NSCoderErrorMaximum`](nscodererrormaximum-c.enum.case.md) — The end of the range of error codes reserved for coder errors.
+- [`NSCoderValueNotFoundError`](nscodervaluenotfounderror-c.enum.case.md) — The requested data wasn’t found.
+- [`NSCoderReadCorruptError`](nscoderreadcorrupterror-c.enum.case.md) — Decoding failed due to corrupt data.

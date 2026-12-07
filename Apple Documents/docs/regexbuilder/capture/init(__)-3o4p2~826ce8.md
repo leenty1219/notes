@@ -1,0 +1,24 @@
+---
+title: "init(_:)"
+path: /documentation/regexbuilder/capture/init(_:)-3o4p2
+url: https://developer.apple.com/documentation/regexbuilder/capture/init(_:)-3o4p2
+kind: init
+module: RegexBuilder
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# init(_:)
+
+*Initializer*
+
+Creates a capture for the given component.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+init<W>(@RegexComponentBuilder _ componentBuilder: () -> some RegexComponent) where Output == (Substring, W)
+```
+
+## Parameters
+
+- `componentBuilder`: A builder closure that generates a regex component to capture.

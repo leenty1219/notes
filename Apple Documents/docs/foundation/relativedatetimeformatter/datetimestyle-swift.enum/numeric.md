@@ -1,0 +1,26 @@
+---
+title: "RelativeDateTimeFormatter.DateTimeStyle.numeric"
+path: /documentation/foundation/relativedatetimeformatter/datetimestyle-swift.enum/numeric
+url: https://developer.apple.com/documentation/foundation/relativedatetimeformatter/datetimestyle-swift.enum/numeric
+kind: case
+module: Foundation
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.1+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# RelativeDateTimeFormatter.DateTimeStyle.numeric
+
+*Case*
+
+A style that uses a numeric style to describe relative dates, such as “1 day ago” or “in 3 weeks”.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.1+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+case numeric
+```
+
+## See Also
+
+### Formatting Dates and Times
+
+- [`RelativeDateTimeFormatter.DateTimeStyle.named`](named.md) — A style that uses named styles to describe relative dates, such as “yesterday”, “last week”, or “next week”.

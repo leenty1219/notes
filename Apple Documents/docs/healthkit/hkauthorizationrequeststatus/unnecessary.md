@@ -1,0 +1,27 @@
+---
+title: "HKAuthorizationRequestStatus.unnecessary"
+path: /documentation/healthkit/hkauthorizationrequeststatus/unnecessary
+url: https://developer.apple.com/documentation/healthkit/hkauthorizationrequeststatus/unnecessary
+kind: case
+module: HealthKit
+platforms: "iOS 12.0+, iPadOS 12.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 5.0+"
+---
+
+# HKAuthorizationRequestStatus.unnecessary
+
+*Case*
+
+The application has already requested authorization for all the specified data types.
+
+**Availability:** iOS 12.0+, iPadOS 12.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 5.0+
+
+```swift
+case unnecessary
+```
+
+## See Also
+
+### Statuses
+
+- [`HKAuthorizationRequestStatus.unknown`](unknown.md) — The authorization request status could not be determined because an error occurred.
+- [`HKAuthorizationRequestStatus.shouldRequest`](shouldrequest.md) — The application has not yet requested authorization for all the specified data types.

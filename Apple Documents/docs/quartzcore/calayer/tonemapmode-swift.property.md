@@ -1,0 +1,18 @@
+---
+title: "toneMapMode"
+path: /documentation/quartzcore/calayer/tonemapmode-swift.property
+url: https://developer.apple.com/documentation/quartzcore/calayer/tonemapmode-swift.property
+kind: property
+module: Core Animation
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+"
+---
+
+# toneMapMode
+
+*Instance Property*
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+
+
+```swift
+var toneMapMode: CALayer.ToneMapMode { get set }
+```

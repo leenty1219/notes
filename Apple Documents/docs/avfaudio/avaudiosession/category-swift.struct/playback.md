@@ -1,0 +1,37 @@
+---
+title: "playback"
+path: /documentation/avfaudio/avaudiosession/category-swift.struct/playback
+url: https://developer.apple.com/documentation/avfaudio/avaudiosession/category-swift.struct/playback
+kind: property
+module: AVFAudio
+platforms: "iOS 3.0+, iPadOS 3.0+, Mac Catalyst 13.1+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# playback
+
+*Type Property*
+
+The category for playing recorded music or other sounds that are central to the successful use of your app.
+
+**Availability:** iOS 3.0+, iPadOS 3.0+, Mac Catalyst 13.1+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+static let playback: AVAudioSession.Category
+```
+
+## Discussion
+
+When using this category, your app audio continues with the Silent switch set to silent or when the screen locks. (The switch is called the *Ring/Silent switch* on iPhone.) To continue playing audio when your app transitions to the background (for example, when the screen locks), add the `audio` value to the [UIBackgroundModes](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/iPhoneOSKeys.html#//apple_ref/doc/plist/info/UIBackgroundModes) key in your information property list file.
+
+By default, using this category implies that your app’s audio is nonmixable—activating your session will interrupt any other audio sessions which are also nonmixable. To allow mixing for this category, use the [`mixWithOthers`](../categoryoptions-swift.struct/mixwithothers.md) option.
+
+## See Also
+
+### Getting standard categories
+
+- [`ambient`](ambient.md) — The category for an app in which sound playback is nonprimary — that is, your app also works with the sound turned off.
+- [`multiRoute`](multiroute.md) — The category for routing distinct streams of audio data to different output devices at the same time.
+- [`playAndRecord`](playandrecord.md) — The category for recording (input) and playback (output) of audio, such as for a Voice over Internet Protocol (VoIP) app.
+- [`record`](record.md) — The category for recording audio while also silencing playback audio.
+- [`soloAmbient`](soloambient.md) — The default audio session category.
+- [`audioProcessing`](audioprocessing.md) — The category for using an audio hardware codec or signal processor while not playing or recording audio. *(deprecated)*

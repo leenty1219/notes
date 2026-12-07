@@ -1,0 +1,20 @@
+---
+title: "isAvailable"
+path: /documentation/cryptokit/secureenclave/isavailable
+url: https://developer.apple.com/documentation/cryptokit/secureenclave/isavailable
+kind: property
+module: Apple CryptoKit
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# isAvailable
+
+*Type Property*
+
+A Boolean value that indicates if the device supports Secure Enclave access.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+static var isAvailable: Bool { get }
+```

@@ -1,0 +1,43 @@
+---
+title: "isFaceDrivenAutoExposureEnabled"
+path: /documentation/avfoundation/avcapturedevice/isfacedrivenautoexposureenabled
+url: https://developer.apple.com/documentation/avfoundation/avcapturedevice/isfacedrivenautoexposureenabled
+kind: property
+module: AVFoundation
+platforms: "iOS 15.4+, iPadOS 15.4+, Mac Catalyst 15.4+, tvOS 17.0+"
+---
+
+# isFaceDrivenAutoExposureEnabled
+
+*Instance Property*
+
+A Boolean value that indicates whether the device has face-driven autoexposure enabled.
+
+**Availability:** iOS 15.4+, iPadOS 15.4+, Mac Catalyst 15.4+, tvOS 17.0+
+
+```swift
+var isFaceDrivenAutoExposureEnabled: Bool { get set }
+```
+
+## Discussion
+
+Face-driven autoexposure takes a subject’s face into account when performing automatic exposure adjustments. Enabling this feature can better expose subjects with darker skin tones or those who are backlit. For apps that link against iOS 15.4 or later, the value of this property defaults to [`true`](../../swift/true.md) for devices that support autoexposure.
+
+Before setting a value for this property, perform the following:
+
+- Obtain exclusive access to the device by calling its [`lockForConfiguration()`](lockforconfiguration().md) method.
+- Set the value of the device’s [`automaticallyAdjustsFaceDrivenAutoExposureEnabled`](automaticallyadjustsfacedrivenautoexposureenabled.md) property to [`false`](../../swift/false.md).
+
+Attempting to set a value before performing these steps results in an exception.
+
+When you finish configuring the device, unlock it by calling its [`unlockForConfiguration()`](unlockforconfiguration().md) method.
+
+> **Important**
+>
+>  Updating the state of this property doesn’t initiate an exposure change. After setting a new value, set an appropriate [`exposureMode`](exposuremode-swift.property.md) to apply the change.
+
+## See Also
+
+### Configuring face-driven automatic exposure
+
+- [`automaticallyAdjustsFaceDrivenAutoExposureEnabled`](automaticallyadjustsfacedrivenautoexposureenabled.md) — A Boolean value that indicates whether the device automatically adjusts face-driven autoexposure.

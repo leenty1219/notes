@@ -1,0 +1,26 @@
+---
+title: "ColorScheme.light"
+path: /documentation/swiftui/colorscheme/light
+url: https://developer.apple.com/documentation/swiftui/colorscheme/light
+kind: case
+module: SwiftUI
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# ColorScheme.light
+
+*Case*
+
+The color scheme that corresponds to a light appearance.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+case light
+```
+
+## See Also
+
+### Getting color schemes
+
+- [`ColorScheme.dark`](dark.md) — The color scheme that corresponds to a dark appearance.

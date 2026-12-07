@@ -1,0 +1,1384 @@
+---
+title: "EntityProperty"
+path: /documentation/appintents/entityproperty
+url: https://developer.apple.com/documentation/appintents/entityproperty
+kind: class
+module: App Intents
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# EntityProperty
+
+*Class*
+
+A property wrapper that exposes the associated property to the system.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+@propertyWrapper final class EntityProperty<Value> where Value : _IntentValue, Value : Sendable
+```
+
+## Mentioned in
+
+- [Defining app entities for your custom data types](defining-app-entities-for-your-custom-data-types.md)
+
+## Topics
+
+### Initializers
+
+- [`init()`](entityproperty/init()-1rgp4.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-24wv7.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-2eq1j.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-2gbo1.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-2rc7b.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-31od.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-368si.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-3aobi.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-3e3go.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-3tdgm.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-43hzm.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-47d6o.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-5449c.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-59zl1.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-5d6mq.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-5l6yd.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-5rjfx.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-5zbw9.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-5zvby.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-6bimh.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-6cx8f.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-6h3h5.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-6n7nc.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-6vna5.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-6yx3a.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-7ebfu.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-7ix0k.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-7uz5g.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-7wcbj.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-83wqy.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-8559a.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-85ux9.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-86h4g.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-8k8p6.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-8kijp.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-923hj.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-93vj2.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-97rm5.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-9h9cx.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-9ojq1.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-ci85.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-f4cd.md)
+- [`init()`](entityproperty/init()-q8rw.md) — Creates an app intent entity property.
+- [`init()`](entityproperty/init()-zez4.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-1n2f3~4b9db3.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-1tre8~e4a5cd.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-2g2gf~09a763.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-2yy7v~7f90de.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-3bkqh~8621f5.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-3gx88~b33f67.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-3jtfe~8aa28c.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-3u0y3~215000.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-3vwb5~85af51.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-49w23~1436c5.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-4edf8~49e5cb.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-4hzv0~064046.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-4v4go~20d4e0.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-4vbp8~ba3bbb.md)
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-502qd~4e760f.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-5ccof~58d4e8.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-5snly~277794.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-5sos9~a19cd4.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-5ua4c~7362ba.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-5x8sy~7e64ec.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-5zyp8~3aea80.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-654jt~0b746a.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-677j5~221437.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-6kbjo~531730.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-6srk9~83469c.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-7gl1i~cc8083.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-7lok5~039108.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-7potr~283568.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-7wbi~a5a7d0.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-7z0du~4c1d5e.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-8ju0q~dd97b4.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-914o3~72f55e.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-940cv~dbbc19.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-97gbv~98cd31.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-9ftku~f9d27d.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-9xbzc~f16d66.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-fw6i~d67cee.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-g4g4~f4b061.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-ko6r~f4796a.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-pgtj~805151.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-s36s~262a19.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-s54t~e29ec1.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-vg7q~432162.md) — Creates an app intent entity property.
+- [`init(customIndexingKey:)`](entityproperty/init(customindexingkey_)-zy6u~1696d4.md) — Creates an app intent entity property.
+- [`init(identifier:)`](entityproperty/init(identifier_)-145bu~270289.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-18sy7~87cc73.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-1a528~6df0a7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-1a8ak~524751.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-1hhi9~dbf547.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-2de4j~c24d7c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-2jt43~9f31a0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-2ys0i~5ebfdf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-35vfa~895e57.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-372ob~d5cdfa.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-3bzjn~b8e59f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-3ntmn~cb4a1e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-3ri7p~0b3d39.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-3wkd0~7f822f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-41ihl~efaa9d.md)
+- [`init(identifier:)`](entityproperty/init(identifier_)-4fuf2~1f6c0e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-4x4va~74d564.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-4xmpx~c1a528.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-58ntp~7f8d90.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-5g7nv~49196a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-5tkms~6ae641.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-62b1k~cd33af.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-6r7ne~6404bf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-6z647~f4cd6f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-70my4~323d75.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-71coi~954532.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-73wr9~e61c05.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-7aauq~ad5336.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-7dc9c~8c7cc4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-7pjrs~882cbb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-7s2an~677608.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-80ad4~b2eedb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-81k0c~b4fb13.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-82pvf~adaa57.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-8rbz8~a6d091.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-8weqi~c27549.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-90x0x~d7f2f5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-9ja6j~cf9e5e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-9sqv6~cc3d72.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-dccd~45fdf5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-jysj~9a5752.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-otqs~5c77e0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-pk2s~ccc935.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:)`](entityproperty/init(identifier_)-yejc~dba931.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-11ojg~5eaa64.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-142p3~fd8a8d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-14u70~d1de9c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-20ix9~07c83e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-2sf95~01a541.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-2v9yk~14af8c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-32j81~96f1a8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-3e0tb~414cce.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-3uk2~8072c9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-3yqt4~e0d2b7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-3yr4d~57a164.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-44nj4~e8cfd1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-4bzxa~f125f7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-4cnpk~ed246f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-4qmf2~853b38.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-4szmj~1c81f1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-4ug9l~c3ef0b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-4w5mh~7b42eb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-4zsk5~ec6856.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-5eiyw~85ab53.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-5fs2j~19ec73.md)
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-5uh4~3d41c7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-5xzle~c22576.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-6dcc7~c90aed.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-72pwy~d165d1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-733qo~a0bce0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-7o3vr~d4b529.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-7ot5~ea3a4a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-7wd24~54e186.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-7xf6~b6e46f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-7z385~039266.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-89hin~1ca35a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-8fnw3~3c2922.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-8oegi~904e51.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-8y7ig~31cce7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-92os3~dc1cb1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-9byuj~f486c1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-9i943~ec5afb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-9icyi~47c8a7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-9t9w2~8c9f4f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-dk9y~5f660e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-jro2~1c5ab5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-qhmt~a8a85b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:asyncGetter:)`](entityproperty/init(identifier_asyncgetter_)-twzl~b31ff0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-19ts7~fa4832.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-1d77j~eb41a7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-1ga6w~eac631.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-1kf44~7d2081.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-1te6v~09db36.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-2du0v~7c3e7f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-2jruh~46c0b3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-2txuv~7e6aff.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-32nld~e72a20.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-336th~9cb2f3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-36xvw~4e136d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-3bd2t~2d4d22.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-3j04j~d8e422.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-42jxe~87b1ee.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-45sbt~70b357.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-4axu1~f612f4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-4kau5~3b4742.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-4wqds~ab59f0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-5aiat~be49e9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-5nh3n~407ea4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-5rzfm~37373d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-5vb8j~b93a9f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-5w5f4~a4b1cd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-61idq~1ae2e5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-6c58~d3eb9d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-6jcht~0c27e6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-6qym5~65c201.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-6uofu~c6ca6d.md)
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-7057t~2cccdd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-70tkw~dc7b60.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-74d4m~f95dd1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-7j6bw~24b629.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-7rl2n~2e40b3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-921l8~35cbec.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-9626k~b95fea.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-96lm9~0d263c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-9q91x~090684.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-9tq4f~68630f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-9z3yp~8aa7a5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-dr8c~799ea2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-dz25~9aab50.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-khpz~77d299.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-p78n~79e46d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:)`](entityproperty/init(identifier_customindexingkey_)-y5yt~19a015.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-10dhr~3fb1f1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-1pxun~6ffd1f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-1ypy0~ece3cd.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-2hbx8~5b0e8c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-2jjte~f8e0d4.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-2q99h~d97eea.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-2yrfj~825256.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-2zag2~de5dbb.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-3cksp~d25268.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-3j6rz~f88ada.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-3wwam~2ba145.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-4m45o~ea6ea7.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-4taxi~603b79.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-4yz3e~998ae2.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-5fr47~dd32b0.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-5g7a2~cceb89.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-5jo0r~bbafe5.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-5lgp5~0ca244.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-5oks3~21b463.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-5v6o5~705f8f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-5wwp6~647c73.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-67rp0~49b9a0.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-69nnr~aef249.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-6g6ok~17454c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-6kgke~4c5f04.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-6l706~fe6333.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-6np1z~a64ece.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-6pr9n~00a909.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-6uosv~60b9b0.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-6xpqy~944557.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-70bzy~99cc84.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-7fwr7~513d88.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-7r8ri~68fdea.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-7sify~6ccaa1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-7xxut~091088.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-8c8q3~2c8173.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-8lr1g~433eea.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-8mxd5~8c412f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-9okes~4e8d8e.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-iyug~b23789.md)
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-jk1j~4f22d0.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-ti50~bc043f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-x4uf~1f992f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_customindexingkey_asyncgetter_)-zfbo~4f43fc.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-1n0oq~bed5f0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-2317s~2cd820.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-23k7u~8a100c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-27k7b~a8e77f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-2ykkq~a6b874.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-30yhq~81e094.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-38xi~d23e65.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-3pu07~3b1a7a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-3rulq~a9c96c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-3xrlr~f02e3c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-4318r~d86920.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-49qlm~cc9401.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-4mri2~2dcfe4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-4nj4l~c125cd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-4t2vl~495280.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-5f8ak~e33bb8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-5sle0~184360.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-5xvlp~2a71d5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-6cvfv~310b78.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-6gjra~c0698c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-6h3bp~279825.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-6hvuo~4490e5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-6u9yf~770049.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-6wsdg~ab5b95.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-6x3kk~852eb3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-73vgv~f337c0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-77xq8~fb5579.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-7gq4a~22e772.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-7hl94~d2a675.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-7kcu5~aab40c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-7n85o~359707.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-7pvov~05dc22.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-7vfp0~dc3985.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-7x0e7~20cce7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-84f3m~f28d24.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-8lsws~b2165e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-8tt6x~d79c9f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-97aj9~37a1e9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-9fdoc~277805.md)
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-9pu9i~2cb948.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-ned6~5787be.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-opaz~0b955d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-pt9d~1709ff.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getSetter:)`](entityproperty/init(identifier_customindexingkey_getsetter_)-rx4y~b6cb96.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-1ivkd~5c745b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-1rw79~e5edd1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-22bk5~d160a9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-26ofq~2ef2b7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-28x8v~a862da.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-2cu5r~5b0453.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-2ehoe~5b106d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-2h1at~b13349.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-2mudq~cd895a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-2v38i~45ecef.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-2xdb9~979685.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-2xqs6~44befd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-31xxq~170775.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-32h54~ad9754.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-32mgg~8633f8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-38c7x~4acaff.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-3dvry~fd853a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-3erdy~c237c3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-3ptx0~f4642a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-41g7k~c05799.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-48kwr~b36e73.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-4gyqk~d986fb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-4qreq~90b534.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-570s4~4d31c0.md)
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-5qhvl~57e102.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-61uur~73542e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-66ofu~941ab1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-6aopq~1c0362.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-6lxh6~5160fb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-6uasv~0adf4f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-71o75~01b8bd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-7c84a~d7b799.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-7nasr~c541c3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-7utjm~461b5e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-7yufv~758a44.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-83v5n~a5a673.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-8fpuh~4d608a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-8s3pk~68ccce.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-8smyb~41e91d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-93qu4~18c991.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-9lb9p~db986b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-9zett~5c93a2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-whqs~1f868d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:customIndexingKey:getter:)`](entityproperty/init(identifier_customindexingkey_getter_)-yu6b~10594b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-16a1n~0432a6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-1gtdt~440b72.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-1jk73~393262.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-2b0xh~6669ee.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-2fhr8~f7b028.md)
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-2qe1n~9693ee.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-3h7qr~6ea83b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-3hxqq~7d4415.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-3k39r~3ec6f7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-46kzs~2846c7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-4sxe9~39d1e7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-4xbgo~df1f29.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-52abc~c6d3af.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-5evqj~f34d7d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-5gloc~6330ea.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-5jkkc~2ecb7b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-5jta5~155c95.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-5rdkq~04713f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-6aix5~582a8a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-6iakp~35ad10.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-6ksua~42eb49.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-6q12y~62accd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-7398m~d8c7d7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-779v3~a42b4d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-795az~355d2c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-7a7li~810793.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-7es1q~8f86f0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-7gjvq~baf00d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-7gl7g~99ec3c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-7s3ov~1b5649.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-8bu81~3a58ca.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-8iank~8e84e6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-8mxm2~e3e597.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-8vhf9~db9868.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-90fzj~35e766.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-9dcdj~fb60ae.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-9f3eu~1d4379.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-9j5vw~a6401e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-9suqv~1f16fb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-9w9av~bf45ee.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-cbr9~488c3a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-epfk~c6b6b7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-riag~e73127.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getSetter:)`](entityproperty/init(identifier_getsetter_)-ty5a~e43275.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-10ynr~586fe7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-139qa~46508c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-1yuxg~f62b1b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-25lyv~7502a3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-29zo4~79f760.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-2so4z~a03217.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-303m7~027fee.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-33eup~a9aabb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-3arpe~b3511b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-3vrbj~3ac980.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-48e8p~19c4cd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-4dd82~e7f5d2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-4dx0j~91246f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-4sry9~a8608c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-4vigz~316d15.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-5v2e2~e806b8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-6j0zg~3ac505.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-756yu~5ab087.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-7az66~ed8f33.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-7ibgv~1ba252.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-7vhil~5c8b44.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-7xein~6d914b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-7yd6h~4ea1d7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-829qh~bc3b80.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-8a1d3~445aa6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-8ebf0~386df6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-8fpb3~41e1e2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-8gy65~4eac38.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-8or16~d525ff.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-8ztp9~16f680.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-996ei~e51f8a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-9b7ss~bc0bb8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-9jv23~3cdce2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-9l41i~4e44d1.md)
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-9nw7u~ea1508.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-9ufj~66fc2f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-9v73j~238188.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-9ydos~605c97.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-bhjd~662a56.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-ccpx~3eb622.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-i9x~ea166e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-ngvd~3cf84a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-qzcb~9a3809.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:getter:)`](entityproperty/init(identifier_getter_)-tjgu~2a5c1d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-108rt~f8ad25.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-11apu~919d9c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-1gkg3~e4bac8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-1il4f~b6f7dd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-1nfql~5a9987.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-2ddlr~e168eb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-2lc2s~008219.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-2u9sg~e1e7fd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-3kwk8~996aec.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-3mqqx~77bc6f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-3oziq~c81629.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-42bxu~487f62.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-4aeh2~4fc026.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-53b7s~8b9144.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-54nfj~7c623a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-55ots~3042d6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-5cblq~444532.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-5f29o~5c5269.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-5kut4~90cd11.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-5n8ae~64f185.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-5qczm~ffcfd7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-5rxof~609681.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-5wr9o~ac0b25.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-65jpb~cf2a5e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-6ushp~4291f4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-71upj~ce0186.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-79ep6~443561.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-7fy5y~14b56d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-7i0i9~2a2769.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-7qdhm~9ec5b8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-7u2ie~74e90a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-89dlx~ec9319.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-8bkuw~ae1d61.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-8pndc~270762.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-8vhty~03abfa.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-90s7c~36199b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-91n72~fe0f00.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-9ah6u~461b09.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-9i6fd~bb4c69.md)
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-9mxx2~01f5fd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-9pfu4~bb2d33.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-s9mb~618d5b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-tf9i~ec0028.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:)`](entityproperty/init(identifier_indexingkey_)-yfhp~47b8d6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-15xu3~853d0c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-189da~0b088d.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-1kjm6~928c76.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-1kzd9~49ea1c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-1xeaq~6a1458.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-232m6~dd3c35.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-2d7ml~e9f740.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-2must~04acad.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-2ppo3~173a26.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-2sdck~6d985d.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-359z7~fd040c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-366jr~cfbca8.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-3euy7~aacb24.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-3gan8~0004f3.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-3wq4t~75eaf6.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-41532~13316f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-44nxe~6901ac.md)
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-49f2f~1b526e.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-4ir0a~83c8b8.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-4t8po~c6a6c0.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-4wn7q~3f6c20.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-5f8rx~62171b.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-5jt9t~df4f6b.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-5k1sx~551a83.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-5yj31~761ba3.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-61ver~84fbd9.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-63290~3d3148.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-6gap0~ab3d85.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-6kakg~2bbd3c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-6kmt5~dceda6.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-6z5rn~3ad4a8.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-720b8~7dbf98.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-7bhda~698ed3.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-7s9bd~5dd092.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-80q9~863265.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-83j8b~3d11fb.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-87i5n~755479.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-8c2z8~ca19f1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-9npjb~4885c4.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-9qktf~e04f6d.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-b2o~060e99.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-guyj~37e8e1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-hkq5~0996b8.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:asyncGetter:)`](entityproperty/init(identifier_indexingkey_asyncgetter_)-l6at~6bf750.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-1b00k~b6cb78.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-1bdxp~b49754.md)
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-1mbwl~b17f3e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-1rsr3~917aac.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-1vtdh~dda42a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-1x9ef~b5bc89.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-285rk~4402e9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-29jby~08d263.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-2kea8~7501d2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-2pt7d~2108a3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-3brlp~25f5e9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-3hxwp~249e6b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-3jd1p~1a15f0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-3sshm~8340dc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-3ul3~ef9d79.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-49dre~ee4061.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-4aslb~77c7b4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-4h3w5~f568b1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-4qxfy~cddf93.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-4t8ni~9ddf44.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-4tip7~bf57d4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-4w1uh~af3378.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-5dfbz~ff939c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-5dg1t~6550cf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-5fowl~9359e7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-5mtpi~641301.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-5nzpa~611eea.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-5qr3z~1966b8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-5r2ir~699bd1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-5spbu~c9c32e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-69ehg~945f06.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-76a5a~fe6301.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-7xppg~31c93c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-7zhfg~cc874b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-84ckj~0574af.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-889of~6478f2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-8hybh~371974.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-8xx5f~2609b4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-960o7~82f9df.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-9clc3~9881dc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-9h77~b82378.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-gbh3~ff7117.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-k5hw~fe9fea.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getSetter:)`](entityproperty/init(identifier_indexingkey_getsetter_)-kevb~fd70dc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-12392~831ae5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-16q99~d87780.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-1d1rt~9d5bd4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-1fle2~ec88de.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-1uamg~9ca4ec.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-2235c~c21b19.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-2385f~9469bd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-2745q~544adb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-27q8s~fc8b6c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-2nq08~7e9724.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-2x7h9~4c2b34.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-363er~c39899.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-3dfoi~8abc7e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-3ulk0~e70d77.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-4m36j~3a8d21.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-5b6fs~1824a6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-5bqr6~773654.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-5coag~dd1d08.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-5qeof~e5ee55.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-5vj60~56cab0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-61j07~bdc78e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-69b1h~c0f77b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-6gns~5702d5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-6hadt~cad034.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-6kcqu~a80da2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-6r76i~4c285e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-6s7tw~ef904b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-76ppv~1ffa9e.md)
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-7jw10~41404a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-7k8rb~de569c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-7nwho~35303e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-85ash~fad671.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-85x3i~19abd7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-87yvj~b654c5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-89r8e~58c1f1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-8jcaw~93462c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-8lr5t~2c8fc7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-8lw11~a593a2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-8sst~b30854.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-8x5s1~ab5563.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-9b3lk~6e8909.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-9x2qd~e38fcb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-dboi~8b0fbe.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:indexingKey:getter:)`](entityproperty/init(identifier_indexingkey_getter_)-v7ux~2c4e8d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-117h4~37ac71.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-14z0w~301f84.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-189d8~3c94b5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-1azo2~4340a0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-1crrl~a123cb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-1h1h2~1cb969.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-1ivma~a92064.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-1nysv~a6929f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-1qzrr~aad14b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-23wo7~8bbf70.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-2a05k~1a2c0c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-2smdh~67b853.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-2uf8c~18a5e0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-378nv~3a9df9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-3tnqy~502810.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-3ycg~0f70b9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-46269~a81c6f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-4jnoj~cea46d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-4m254~543878.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-4oh~322996.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-4p9q1~e17708.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-51yri~7cfc62.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-583yi~80335f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-5fsj5~3a2b3c.md)
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-5s1hj~12352e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-5zao5~bbcd02.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-6llym~bb068f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-6z56x~48453e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-7r73j~87c590.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-7shxg~f172cf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-8c998~5e4fe0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-8kudn~acc22d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-8wluq~3d38fc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-903lh~c256df.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-9g93q~174447.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-9u1uo~755e7a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-azfr~5531a1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-f3s1~c4fc57.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-fcbf~dbaf1b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-lehi~8c9db1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-wdj7~17a966.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-y7eq~5b2d11.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-ycdv~2a792f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:)`](entityproperty/init(identifier_title_)-zx9d~fdef44.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-13xnz~1fac73.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-1bnq3~025432.md)
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-1c5ws~8b1525.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-1l8sl~483851.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-1yowe~25849a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-257r8~d6a6b3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-2bj5r~37ccb5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-2rj9v~fddad6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-2w3e8~382b81.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-2w70y~a326cd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-39qz2~c688c7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-3mw8u~e9bb54.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-3tff~a3bc18.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-48ueo~c83bc2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-4dni8~2b583e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-4loqc~4e1451.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-4n2ip~38f8d8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-4pbwv~3e6ec7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-4uijs~346da8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-57f1s~5a9475.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-5lgys~f3122b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-5sni8~0687f8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-5ulha~b95ce4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-666jz~4f8c2d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-6acp~e4ad48.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-6dqqg~47da21.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-6drke~09db3f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-6lz1t~591bad.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-6xtf5~179448.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-6zs71~9acca6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-76pb2~fc33b7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-79zya~acffbf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-7wd5t~3a40e2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-83se5~dbe880.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-8c6rk~aa8633.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-8j12u~587b4e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-8rgn4~664ff6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-8rhb1~e6d60e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-8zjbm~2e6b81.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-9bfki~2b2bb3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-9j32a~f408f1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-i6t3~2f3e94.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-ljxw~fc08b5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:asyncGetter:)`](entityproperty/init(identifier_title_asyncgetter_)-q0zr~4ebac3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-18iqn~37273c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1aujk~57aa81.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1bz54~1d8239.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1cqi9~d33400.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1i9vi~21f1a2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1io91~35d676.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1l849~596e17.md)
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1mutr~25e325.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1rxvx~77a995.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1s1of~3fdd3e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1vw32~e3691f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-1z8bx~708347.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-27zxe~93666c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-2ebtz~05b14d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-2hkfs~28ba4c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-2ivai~3c051c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-2o5qo~1d4bed.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-2s97i~8e559e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-2zad4~fc9148.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-2zctu~9abd0b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-390xu~9f625d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-3ft8h~3db014.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-3gop3~08ac2c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-3x2sx~def60c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-44mvn~25abcb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-46ynr~b71cde.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-4fibl~32fef3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-4imv0~db14fa.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-4muq4~58c593.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-4p2vn~4f91ec.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-5acor~a1dec1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-5ae9~0e1906.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-5qxv6~f4c457.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-5uvg5~a3a812.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-5zne0~de2d3c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-64kpo~438682.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-79kut~f4617f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-89tlg~415a46.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-8pfo8~c945c1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-98md~85feae.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-9aj8g~690577.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-9o3g5~cb8c70.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-anop~0c2d47.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:)`](entityproperty/init(identifier_title_customindexingkey_)-yryr~475ae4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-15jom~9402ce.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-17pv1~748338.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-1bemi~8716dc.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-1degd~af53c5.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-1g1uu~8befd6.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-1t0se~a00e00.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-23cu~9fce51.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-2g90j~6fed3e.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-2nemk~8f6f3e.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-2sc73~6fddbc.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-3cqdb~fe8b1d.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-3fq25~edd9a5.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-3swkh~3c297a.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-4lew~aaf157.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-4q6nr~5b0967.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-4tlcf~7cdf26.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-5cnph~61c4af.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-5dbm3~520411.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-5jk65~ec8930.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-5zbmo~d1e92e.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-6bnzj~3e0560.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-6fzdg~8bd57f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-6key7~bb747b.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-6nhz5~75a258.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-6sbmw~d029b6.md)
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-75c~cc0c52.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-7jt3a~9be253.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-88jun~a0cde1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-8a3vv~c13504.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-8f8en~af4eb4.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-8kyt9~126da1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-8pn52~a5c30b.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-8xa8o~30695f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-8y886~c0f3af.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-90w4d~1dcfca.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-9bs0d~c4e14c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-9damg~cab9af.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-9f8kx~a55af1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-9k5or~21f7c7.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-9lbay~74d491.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-9ojmy~948878.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-jxlb~f43bd7.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-ml3u~7270b2.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:asyncGetter:)`](entityproperty/init(identifier_title_customindexingkey_asyncgetter_)-ygls~1540a3.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-1lk96~77a5c1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-25pox~e3715f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-2i6se~113318.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-2w04l~13270f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-33e4b~707137.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-3tv4a~4c56c5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-3wbqq~15dd35.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-4bw4h~5cacd7.md)
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-4ewbn~050379.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-4hao9~bd730a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-4ohyi~9b94c3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-4wabd~8e38c7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-4wekz~2f1bc3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-55ec3~9d1516.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-58xo2~5fd96f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-5mo7k~b77edf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-5o1ml~745a48.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-60qr2~fa7867.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-62iyd~9bdcbc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-6dk4h~e696a9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-6pk7~9a846f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-6z3sm~6efbe2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-70r52~0a230a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-79rax~040f24.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-7kvdx~debcad.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-7o4mm~2014b4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-80ten~984666.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-83cy4~882735.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-83rih~784ee8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-8b6zc~af1043.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-8bowp~638bcb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-8jx7j~778cf6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-8k5o7~39b6cf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-8mnme~066bc9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-8ns5q~b467b0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-8uv4q~ce83c8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-8zcxx~20ae66.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-99w0o~2c5c3f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-9eils~2ba9b6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-9gmb6~2d3eb9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-9mouf~a4b2ff.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-9p6tz~94a46b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-h5gl~fbefe8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getSetter:)`](entityproperty/init(identifier_title_customindexingkey_getsetter_)-soy5~6c7375.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-16zlz~1c3967.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-1e9p0~18fccc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-1ee1p~2f0706.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-1gsrw~9c3bdc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-1mkk4~a7cc8b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-1u0pg~6d53ce.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-25een~a30422.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-295ww~854da6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-2zrbu~67dd49.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-3uxvx~2fb54e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-414a3~37e661.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-4cps5~453b9d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-4er40~5840ee.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-4u40z~1d4dd0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-5211a~522ecc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-5aac4~57de17.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-5dmv4~95314a.md)
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-5j217~2f5fd6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-5nki5~796057.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-5swwl~fc9f41.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-6eti7~1feffc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-6m6mv~17050e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-7jnk5~78b726.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-7ns8d~dc6aee.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-7pbfj~ac5220.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-81l94~82735d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-87vyt~2c2eec.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-8culv~95d748.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-8ilsx~a5addf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-8ny42~a88c4b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-8vt4c~e664c7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-9ati~4a7d0c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-9au2d~a03da5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-9mt17~c27e29.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-9pk6n~36d04b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-9txqu~0a04f7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-9wx7~4bb487.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-9yntd~74a569.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-9ysll~885c1a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-ajvc~7cd0c5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-ij0w~48da35.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-mdrk~0f3ebf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-ot1u~61862c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:customIndexingKey:getter:)`](entityproperty/init(identifier_title_customindexingkey_getter_)-sykg~2698a3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-13vpt~313f11.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-1bjxb~319102.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-1m3gq~a43b30.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-202nc~38e86d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-22ywl~bed4b1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-2ki7h~e99d49.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-2qnfi~537490.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-2wlel~b1023d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-30j9o~109785.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-314t~c9f852.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-316ef~9cc7f9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-34xjy~65cfdf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-34z2l~ccaafb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-3f0hh~6747fe.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-3fdqs~e420de.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-3n23x~a7add2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-3nt3a~bf3378.md)
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-3podv~af0c69.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-40xsb~f683fb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-4oqqg~6ce1be.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-4xx1~d5bf22.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-543m~48ca14.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-5cbob~9fbb95.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-5j2w0~823e3a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-62bbz~f7a7aa.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-675df~0832d0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-6gjse~317c28.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-6iqrp~23fc62.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-6qxo7~80b221.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-7858~7930ad.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-78e90~bbc212.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-7bcmj~bf6d63.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-7ih2c~8ff4c3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-7xyp7~b13cb9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-7y4ga~6afd64.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-7yw8f~9f2bc2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-87x13~997e53.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-8tll6~20eae5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-9p3og~b08cf8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-9pvof~5b2e33.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-9sctk~f6b8ab.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-h98w~e91474.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-lt86~565ae3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getSetter:)`](entityproperty/init(identifier_title_getsetter_)-xm9h~70e191.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-148sz~26bdc5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-1kvdt~5ad8d2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-1p05z~0157c9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-20a0p~3ee509.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-2jzos~ac3857.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-2lyqk~5a9b02.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-2siy3~787164.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-3dhy5~3dd55a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-3hwyu~76ee0e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-3ncc7~7aeedc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-3slre~b2449c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-402fk~eff30a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-41eea~450a95.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-46hxc~7980f4.md)
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-48n4e~11c0d3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-4u6n9~d61cfc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-50b0e~2eda63.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-5avq~32befe.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-5hgyu~3ee688.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-5n6ev~8539fa.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-5rda2~5d025a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-5vb5n~b790a6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-606d7~985d2e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-62h7m~d1c715.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-638yo~1f9311.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-69dif~156330.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-6aexd~12f464.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-6cudy~5f097a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-6doj5~003127.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-6ed5h~c7fa9a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-6prgd~e413ef.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-7dpwl~5faa80.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-7r5sy~4eff1b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-7v9k0~a62a9f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-7y6pr~97664b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-7yl7s~65601a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-7yz3u~b97bd1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-8lcse~5fda9e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-95t49~d74888.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-97xts~641c5d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-9hvo5~39841d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-9mfy6~878e2f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-rgp~9600dd.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:getter:)`](entityproperty/init(identifier_title_getter_)-xk38~627f1f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-126me~86028a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-13yp~d48d2d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-140qh~76b4b6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-17sbg~42942d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-1d7eh~c499cc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-1id3m~a52c29.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-1oc13~befb20.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-1p0ni~0b1526.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-24ubk~e34b22.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-2g7so~be2e9b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-2igvi~900887.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-2lc65~cb3379.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-2rsrn~9b00b1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-2u5gr~b430e8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-3e46e~66b79f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-3iz22~7dec05.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-3lvfn~89e346.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-3w174~80ecba.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-48ckw~99724b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-4de5a~660a49.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-4f1tv~99409a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-4qn5e~da1945.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-4sj5q~aaad31.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-4t4eo~5653f9.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-5evk3~05925c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-5gnjk~eee7bf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-5lf3m~d40143.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-5ots1~6f19a7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-5y81o~daa8e7.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-63pff~c40923.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-6njuf~427d4d.md)
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-6z0g1~3a2b26.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-719ie~0ce7fc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-76y8o~fed30c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-771uy~ab5e87.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-8fqu6~2ba7b5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-8nym6~d626c0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-944mi~7ae91b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-9h6l7~101ff0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-9j1ut~8d792c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-9qtrh~441460.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-9vp33~0fcc9a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-cajb~e80030.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:)`](entityproperty/init(identifier_title_indexingkey_)-dkkw~a61db5.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-1ewz9~409466.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-1f85u~4c63c3.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-1pxpy~59236b.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-1tgg0~b94f88.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-1wja4~9be82f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-206tv~d1928d.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-2bdqz~1da59a.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-2hi3p~6ea4e2.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-2ieun~19e330.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-2ogte~d6ab96.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-3j0az~15586f.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-3pp6d~617e87.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-3y4e7~f6fbaa.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-47j6b~aeeae1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-48cy3~37e1b1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-4gkwe~0ac0d3.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-4hmy7~582e4e.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-4imgx~c93c1a.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-4m37m~11ee93.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-5oxik~9863a9.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-5x9lq~365d8c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-654kf~f95af5.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-6dzc3~890563.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-6jp2s~493e68.md)
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-6qoau~974597.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-6zl0n~b6aff6.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-7964x~94f762.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-7978r~a72bcd.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-7dhtc~4f7bfd.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-7fdk7~1fb7da.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-7ufpz~b1ef44.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-7win5~29e3d1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-7yrgp~999e87.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-83fyi~a60009.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-87y0x~b2190d.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-8i7ay~756663.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-8vc5j~5e3bc1.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-9h942~81977a.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-9jfe5~43ea89.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-9uer1~a10e1c.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-cf1m~e544cf.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-g4dy~9cc643.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-jg4p~df83b3.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:asyncGetter:)`](entityproperty/init(identifier_title_indexingkey_asyncgetter_)-ud7z~1e3edf.md) — Creates an app intent entity property.  Do not call this directly, use @Property
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-105y3~828552.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-1hphk~066e19.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-1hvaq~0c0a23.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-1l5wl~b3f394.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-1q3zy~639a01.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-1ww98~890001.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-2g83r~ddcb66.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-2hh8u~0b0777.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-2iwfu~613af1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-2v29o~036d2b.md)
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-2w265~766bf6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-3728b~1c3326.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-3csno~3cfd24.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-3e7gq~7b26cf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-3pjwg~fa6c26.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-3whod~09e593.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-41gci~48b859.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-41khy~499f0b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-42mzr~0b1bbe.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-46iih~12d81f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-4fq4c~d08d7b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-4xy6b~90df09.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-4zpwo~6c58f2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-599lq~cce8c1.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-5imtx~3b559f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-5ntbj~1988ae.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-5tvf0~971b91.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-5vvd7~0d4f27.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-6ixm~43f8de.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-72yrv~fe96eb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-7ngbf~da7881.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-7ukkh~5430bc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-8p6zg~bfab66.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-8zs4n~bdae75.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-9f972~511559.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-9m8x3~968531.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-9myyf~f28c0a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-9peuj~ee8f15.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-bkz9~ebc9b3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-eep9~1fe15b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-j4b3~e28df0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-kjwe~bf771d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-ljc8~bb0b20.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getSetter:)`](entityproperty/init(identifier_title_indexingkey_getsetter_)-tmzu~d76cb8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-1ah3y~0ac8d3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-1b8aq~9816f2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-1hav2~b41aaf.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-1ppna~2adbe8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-28ia3~6e7699.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-2afe~afafa2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-2ayhf~200735.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-2fxl8~d521d0.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-2jt5o~4634da.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-2u6ja~72a656.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-2vq8b~00020e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-3pnfo~d65539.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-4holm~f4b5e2.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-4lfwn~79758e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-4m3tr~80a114.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-55ksi~b76c4f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-58az0~469de3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-5hncv~a208c4.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-5l3d9~e192b3.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-5ly72~a7e6ae.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-5u97v~bda50b.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-5zemv~86d4bb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-61mk9~39e5c8.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-6f0g9~3fd3e6.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-6furm~ce9934.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-6rif2~894aef.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-6syih~34112e.md)
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-6vvka~76d158.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-6wzai~64499e.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-7ky3z~ede9fa.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-7o17a~32933a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-7qicg~d0c08a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-86bq5~84a8ea.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-89tzd~388efc.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-8gtle~986f49.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-8ve8n~8790ad.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-94hnb~12450d.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-993zw~daf983.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-9hszh~1e792a.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-9msjb~2b8a6f.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-9txwb~6eb127.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-q29p~10ccfa.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-rwuu~df862c.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(identifier:title:indexingKey:getter:)`](entityproperty/init(identifier_title_indexingkey_getter_)-zvtb~cf31eb.md) — Creates an app intent entity property.  Do not call this directly, use @ComputedProperty or @DeferredProperty
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-16blv~bcedcc.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-1c485~42dd90.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-1jm7i~ad99e8.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-1tf6w~0be290.md)
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-24gfj~3aa0a6.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-2s0xw~12c6bd.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-2tvny~fbcdfd.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-36eo3~eae45f.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-3hcko~b9d8c3.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-3i9um~6af486.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-4erjr~d1eea6.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-4q74p~3327b5.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-4swp4~c4a74b.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-4uaab~d4d6d4.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-4un4q~a5b70d.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-4vo0w~ad8fa8.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-50dym~6b3745.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-54q22~bde435.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-5oigm~b16a7f.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-5r3ta~7b31f0.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-5uukx~5f4875.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-62p8a~a68dc6.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-64hzn~867a4e.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-67920~14d1fd.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-6ajfc~a75bac.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-6s7ww~af0310.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-6ve4u~43e2c4.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-7ay2p~dca2f3.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-7fpdv~c86b9f.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-7pxdu~079fe8.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-86ory~5e9c10.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8bniy~1c6fff.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8cjiy~d1e324.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8igu7~6d6cd3.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8khyg~83b2c3.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8kiad~13ae93.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8ow58~bacc82.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8oyce~05e73e.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8s4qd~98f53b.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8s4w0~767b45.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-8y2li~af03a6.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-9lt9d~195e26.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-9nke3~d11504.md) — Creates an app intent entity property.
+- [`init(indexingKey:)`](entityproperty/init(indexingkey_)-9thiy~76bc67.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-1d25v~ba44d6.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-1tc1v~c25c90.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-28g4s~bb2534.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-2dp76~23c157.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-2gm7f~07e2bb.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-2kb1u~bffc0a.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-2np59~582780.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-2yle4~499345.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-3887n~ad8b40.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-3d77p~e37141.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-3g21e~75bd1f.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-3h662~f0dd14.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-3nzru~6a29df.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-3revp~263d78.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-3rjdp~36f9a2.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-4kz7s~356152.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-4url0~71145e.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-4v3x3~85820b.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-4ziq1~57cf85.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-58kn8~1c9b14.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-5pb1r~45c746.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-5sctd~44e8ab.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-5wa3x~e1f0b4.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-6av70~f5fc3d.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-6l4hm~fe37e0.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-6n85w~502e82.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-6tv32~c2f379.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-6zgt6~4cc234.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-71itc~ed50b7.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-7a469~373a7b.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-7dt1k~895a74.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-7e0g5~bb52e5.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-7txcv~5ef784.md)
+- [`init(title:)`](entityproperty/init(title_)-7z2pv~c3ab66.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-88r0j~58b059.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-8ayaj~893520.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-8ykha~153443.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-98ebz~b3cade.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-9tfqf~c5f621.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-9xd4p~558e3c.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-djmw~12db53.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-f3c7~2c23bc.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-l1c6~19f5ca.md) — Creates an app intent entity property.
+- [`init(title:)`](entityproperty/init(title_)-r1fa~9ef5ce.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-19tpd~e0fff1.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-1cly1~203364.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-1kll9~f8157a.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-1lk5r~331de4.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-1pon2~83284b.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-27f1h~b7b29c.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-29351~e51617.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-299oe~2f7152.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-2eglc~a3f05c.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-2kgu7~be036b.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-2me54~8e186b.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-2wpks~b010a8.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-34nxo~730059.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-36akc~d561ac.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-36gcg~a95ec4.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-3k7y6~71a7e0.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-3y42t~7d412a.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-40biq~a85530.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-43tsx~895631.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-4b9on~3c4549.md)
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-4ivjp~179cd2.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-4jvux~4ae3f3.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-4ppfn~e2eaf4.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-4vub3~8692a7.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-51xvr~7e9cfd.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-5ot57~b35939.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-5p4up~58ae75.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-5r7ga~efac9d.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-5sp6u~618307.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-5txeg~dcd6b6.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-5u4ei~9a519e.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-63fux~c934cb.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-644dr~c28152.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-646pr~8385c9.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-72srp~207618.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-73f5l~e6c126.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-7wvtv~cab7d8.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-8jbsy~ffd89f.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-8rlb5~35b063.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-987gm~29ca64.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-98gxd~225d55.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-9jhf1~3f51be.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-9k3g8~337a0d.md) — Creates an app intent entity property.
+- [`init(title:customIndexingKey:)`](entityproperty/init(title_customindexingkey_)-l7mf~00a209.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-15les~a22406.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-1ehae~8dfa60.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-1otqt~26f1fb.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-1v6ta~712328.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-1vtfr~2cab0b.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-28z6k~3eca03.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-2d05x~de4972.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-2t5xq~4aa63e.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-2zpkf~cdd290.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-341lk~704da9.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-3bmky~b46315.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-3f9sk~13aa16.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-3hivp~3b0f1a.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-3jtzk~e27b64.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-3kx80~62552a.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-3o7nw~e21378.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-3p35f~4d2e8f.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-467g1~f1a772.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-4ago~2a95e5.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-4dr01~1343c0.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-4ke5t~77c546.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-4v678~123efb.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-5e492~82b8d8.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-5fi7j~2a01a0.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-5xk73~d9f053.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-6dbum~179c56.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-6f87j~31a6ee.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-6fcb5~253eb3.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-6qpbc~621f8d.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-6woh7~52c4c5.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-7fomp~f50057.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-7j59q~70c3b1.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-7jpkk~d5383c.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-7oyrf~595b18.md)
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-7silh~510280.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-7vrqm~a12ce0.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-8nkkg~6e4c9c.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-99msx~bb8660.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-9bcw4~7b62e6.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-9dwm4~0a4509.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-9j7hv~8927cc.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-9txtw~c98adc.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-9yblh~b6c2da.md) — Creates an app intent entity property.
+- [`init(title:indexingKey:)`](entityproperty/init(title_indexingkey_)-vhxo~c999c8.md) — Creates an app intent entity property.
+
+### Instance Properties
+
+- [`projectedValue`](entityproperty/projectedvalue.md)
+- [`wrappedValue`](entityproperty/wrappedvalue.md)
+
+## Relationships
+
+### Conforms To
+
+- [`AnyIntentValue`](anyintentvalue.md) — A type the system uses to access a parameter or property value.
+- [`Copyable`](../swift/copyable.md) — A type whose values can be implicitly or explicitly copied.
+- [`CustomStringConvertible`](../swift/customstringconvertible.md) — A type with a customized textual representation.
+- [`Decodable`](../swift/decodable.md) — A type that can decode itself from an external representation.
+- [`Encodable`](../swift/encodable.md) — A type that can encode itself to an external representation.
+- [`Escapable`](../swift/escapable.md) — A type whose values can persist beyond their immediate local scope.
+- [`Sendable`](../swift/sendable.md) — A thread-safe type whose values can be shared across arbitrary concurrent contexts without introducing a risk of data races.
+- [`SendableMetatype`](../swift/sendablemetatype.md) — A type whose metatype can be shared across arbitrary isolation domains without introducing a risk of data races.
+
+## See Also
+
+### Property declarations
+
+- [`ComputedProperty()`](computedproperty().md) — A macro that adds a computed app entity property with a get accessor and an optional set accessor.
+- [`ComputedProperty(title:)`](computedproperty(title_)~52aeee.md) — A macro that adds a computed app entity property with a get accessor and an optional set accessor.
+- [`ComputedProperty(indexingKey:)`](computedproperty(indexingkey_)~1d7e31.md) — A macro that adds a computed app entity property with get and set accessors.
+- [`ComputedProperty(customIndexingKey:)`](computedproperty(customindexingkey_)~d71a71.md) — A macro that adds a computed app entity property with a get accessor and an optional set accessor.
+- [`ComputedProperty(title:customIndexingKey:)`](computedproperty(title_customindexingkey_)~2e9ce2.md) — A macro that adds a computed app entity property with a get accessor and an optional set accessor.
+- [`ComputedProperty(title:indexingKey:)`](computedproperty(title_indexingkey_)~85a1b3.md) — A macro that adds a computed app entity property with a get accessor and an optional set accessor.
+- [`DeferredProperty()`](deferredproperty().md) — A macro that adds an asynchronous app entity property with an asynchronous get accessor.
+- [`DeferredProperty(title:)`](deferredproperty(title_)~4f5628.md) — A macro that adds an asynchronous app entity property with an asynchronous get accessor.
+- [`DeferredProperty(indexingKey:)`](deferredproperty(indexingkey_)~bb03d3.md) — A macro that adds an asynchronous app entity property with an asynchronous get accessor.
+- [`DeferredProperty(title:indexingKey:)`](deferredproperty(title_indexingkey_)~8d1e37.md) — A macro that adds an asynchronous app entity property with an asynchronous get accessor.
+- [`EntityPropertyModifiers`](entitypropertymodifiers.md)
+- [Property comparators](property-comparators.md) — Specify the type of comparison to perform during a property-matched query.

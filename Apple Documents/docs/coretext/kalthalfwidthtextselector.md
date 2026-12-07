@@ -1,0 +1,38 @@
+---
+title: "kAltHalfWidthTextSelector"
+path: /documentation/coretext/kalthalfwidthtextselector
+url: https://developer.apple.com/documentation/coretext/kalthalfwidthtextselector
+kind: var
+module: Core Text
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS"
+---
+
+# kAltHalfWidthTextSelector
+
+*Global Variable*
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS
+
+```swift
+var kAltHalfWidthTextSelector: Int { get }
+```
+
+## See Also
+
+### Constants
+
+- [`cmapFontTableTag`](cmapfonttabletag.md)
+- [`descriptorFontTableTag`](descriptorfonttabletag.md)
+- [`featureFontTableTag`](featurefonttabletag.md)
+- [`kANKRCurrentVersion`](kankrcurrentversion.md)
+- [`kAbbrevSquaredLigaturesOffSelector`](kabbrevsquaredligaturesoffselector.md)
+- [`kAbbrevSquaredLigaturesOnSelector`](kabbrevsquaredligaturesonselector.md)
+- [`kAllCapsSelector`](kallcapsselector.md)
+- [`kAllLowerCaseSelector`](kalllowercaseselector.md)
+- [`kAllTypeFeaturesOffSelector`](kalltypefeaturesoffselector.md)
+- [`kAllTypeFeaturesOnSelector`](kalltypefeaturesonselector.md)
+- [`kAllTypographicFeaturesType`](kalltypographicfeaturestype.md)
+- [`kAltProportionalTextSelector`](kaltproportionaltextselector.md)
+- [`kAlternateHorizKanaOffSelector`](kalternatehorizkanaoffselector.md)
+- [`kAlternateHorizKanaOnSelector`](kalternatehorizkanaonselector.md)
+- [`kAlternateKanaType`](kalternatekanatype.md)

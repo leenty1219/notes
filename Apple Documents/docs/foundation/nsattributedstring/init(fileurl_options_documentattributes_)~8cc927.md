@@ -1,0 +1,47 @@
+---
+title: "init(fileURL:options:documentAttributes:)"
+path: /documentation/foundation/nsattributedstring/init(fileurl:options:documentattributes:)
+url: https://developer.apple.com/documentation/foundation/nsattributedstring/init(fileurl:options:documentattributes:)
+kind: init
+module: Foundation
+platforms: "iOS 7.0+ (deprecated 9.0), iPadOS 7.0+ (deprecated 9.0), Mac Catalyst 13.1+ (deprecated 13.1), watchOS 2.0+ (deprecated 2.0)"
+---
+
+# init(fileURL:options:documentAttributes:)
+
+*Initializer*
+
+Initializes a new attributed string object from the data at the specified URL.
+
+**Availability:** iOS 7.0+ (deprecated 9.0), iPadOS 7.0+ (deprecated 9.0), Mac Catalyst 13.1+ (deprecated 13.1), watchOS 2.0+ (deprecated 2.0)
+
+```swift
+init(fileURL url: URL, options: [AnyHashable : Any] = [:], documentAttributes dict: AutoreleasingUnsafeMutablePointer<NSDictionary?>?) throws
+```
+
+## Parameters
+
+- `url`: An `NSURL` object specifying the document to load.
+- `options`: Document attributes for interpreting the document contents. [`documentType`](documentattributekey/documenttype.md), [`characterEncoding`](documentattributekey/characterencoding.md), and [`defaultAttributes`](documentattributekey/defaultattributes.md) are supported option keys. If not specified, the method examines the data to attempt to determine the appropriate attributes.
+- `dict`: If non-`NULL`, returns a dictionary with various document-wide attributes accessible via document attribute keys.
+
+## Return Value
+
+Returns an initialized attributed string object, or `nil` if the data can’t be decoded.
+
+## Discussion
+
+The HTML importer should not be called from a background thread (that is, the `options` dictionary includes [`documentType`](documentattributekey/documenttype.md) with a value of [`html`](documenttype/html.md)). It will try to synchronize with the main thread, fail, and time out. Calling it from the main thread works (but can still time out if the HTML contains references to external resources, which should be avoided at all costs). The HTML import mechanism is meant for implementing something like markdown (that is, text styles, colors, and so on), not for general HTML import.
+
+> **Handling Errors in Swift**
+>
+>  In Swift, this API is imported as an initializer and is marked with the `throws` keyword to indicate that it throws an error in cases of failure.
+>
+> You call this method in a `try` expression and handle any errors in the `catch` clauses of a `do` statement, as described in [Error Handling](https://docs.swift.org/swift-book/LanguageGuide/ErrorHandling.html) in [The Swift Programming Language](https://docs.swift.org/swift-book/) and `About Imported Cocoa Error Parameters`.
+
+## See Also
+
+### Deprecated Initializers
+
+- [`init(path:documentAttributes:)`](init(path_documentattributes_)~69cc1c.md) — Initializes a new attribute string object from RTF or RTFD data in the file at the specified path. *(deprecated)*
+- [`init(URL:documentAttributes:)`](init(url_documentattributes_)~6fcaf4.md) — Initializes a new attributed string object from the data at the specified URL. *(deprecated)*

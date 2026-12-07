@@ -1,0 +1,31 @@
+---
+title: "CLDeviceOrientation.landscapeLeft"
+path: /documentation/corelocation/cldeviceorientation/landscapeleft
+url: https://developer.apple.com/documentation/corelocation/cldeviceorientation/landscapeleft
+kind: case
+module: Core Location
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.6+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# CLDeviceOrientation.landscapeLeft
+
+*Case*
+
+The device is in landscape mode, with the device held upright and the home button on the right side.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.6+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+case landscapeLeft
+```
+
+## See Also
+
+### Device Orientations
+
+- [`CLDeviceOrientation.unknown`](unknown.md) — The orientation is currently not known.
+- [`CLDeviceOrientation.portrait`](portrait.md) — The device is in portrait mode, with the device held upright and the home button at the bottom.
+- [`CLDeviceOrientation.portraitUpsideDown`](portraitupsidedown.md) — The device is in portrait mode but upside down, with the device held upright and the home button at the top.
+- [`CLDeviceOrientation.landscapeRight`](landscaperight.md) — The device is in landscape mode, with the device held upright and the home button on the left side.
+- [`CLDeviceOrientation.faceUp`](faceup.md) — The device is held parallel to the ground with the screen facing upwards.
+- [`CLDeviceOrientation.faceDown`](facedown.md) — The device is held parallel to the ground with the screen facing downwards.

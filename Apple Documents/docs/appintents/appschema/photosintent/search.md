@@ -1,0 +1,46 @@
+---
+title: "search"
+path: /documentation/appintents/appschema/photosintent/search
+url: https://developer.apple.com/documentation/appintents/appschema/photosintent/search
+kind: property
+module: App Intents
+platforms: "iOS 18.0+ (deprecated 27.0), iPadOS 18.0+ (deprecated 27.0), Mac Catalyst 18.0+ (deprecated 27.0), macOS 15.0+ (deprecated 27.0), visionOS 2.0+ (deprecated 27.0)"
+---
+
+# search
+
+*Instance Property*
+
+An intent schema that navigates to search results.
+
+**Availability:** iOS 18.0+ (deprecated 27.0), iPadOS 18.0+ (deprecated 27.0), Mac Catalyst 18.0+ (deprecated 27.0), macOS 15.0+ (deprecated 27.0), visionOS 2.0+ (deprecated 27.0)
+
+```swift
+var search: some AppSchemaIntent { get }
+```
+
+## Discussion
+
+To make your app’s actions available to Apple Intelligence, conform your [`AppIntent`](../../appintent.md) to a schema that describes your action to the system. If your app’s functionality aligns with the `photos` domain and one of your app’s actions matches the `search` schema, you can generate the properties and protocol conformance the schema requires for your intent implementation with the `@AppIntent( .photos.search)` Swift macro. To make your app work with Siri, see [Apple Intelligence and Siri AI](../../apple-intelligence-and-siri-ai.md).
+
+The following example shows an intent that conforms to the `search` schema:
+
+```swift
+@AppIntent(schema: .photos.search)
+struct SearchMediaIntent: ShowInAppSearchResultsIntent {
+    static var searchScopes: [StringSearchScope] = [.general]
+
+    var criteria: StringSearchCriteria
+
+    func perform() async throws -> some IntentResult {
+        <#code#>
+    }
+}
+```
+
+The schema supports the following system experiences:
+
+- Siri
+- Shortcuts
+
+For more information about the App Intents framework and the experiences it supports, see [Getting started with the App Intents framework](../../getting-started-with-the-app-intents-framework.md).

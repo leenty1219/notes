@@ -1,0 +1,24 @@
+---
+title: "init()"
+path: /documentation/swiftui/attributedtextselection/init()
+url: https://developer.apple.com/documentation/swiftui/attributedtextselection/init()
+kind: init
+module: SwiftUI
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# init()
+
+*Initializer*
+
+Initialize the default selection for a new text editor.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+init()
+```
+
+## Discussion
+
+The default selection is an insertion point at the end of the text.

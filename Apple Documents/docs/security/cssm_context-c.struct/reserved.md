@@ -1,0 +1,18 @@
+---
+title: "Reserved"
+path: /documentation/security/cssm_context-c.struct/reserved
+url: https://developer.apple.com/documentation/security/cssm_context-c.struct/reserved
+kind: property
+module: Security
+platforms: "macOS 10.0+ (deprecated 10.7)"
+---
+
+# Reserved
+
+*Instance Property*
+
+**Availability:** macOS 10.0+ (deprecated 10.7)
+
+```occ
+uint32 Reserved;
+```

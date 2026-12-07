@@ -1,0 +1,18 @@
+---
+title: "mask"
+path: /documentation/security/cssm_appledl_open_parameters-swift.struct/mask
+url: https://developer.apple.com/documentation/security/cssm_appledl_open_parameters-swift.struct/mask
+kind: property
+module: Security
+platforms: "macOS 10.0+"
+---
+
+# mask
+
+*Instance Property*
+
+**Availability:** macOS 10.0+
+
+```swift
+var mask: uint32
+```

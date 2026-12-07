@@ -1,0 +1,22 @@
+---
+title: "loginRequestHPKEPreSharedKey"
+path: /documentation/authenticationservices/asauthorizationproviderextensionloginconfiguration/loginrequesthpkepresharedkey
+url: https://developer.apple.com/documentation/authenticationservices/asauthorizationproviderextensionloginconfiguration/loginrequesthpkepresharedkey
+kind: property
+module: Authentication Services
+platforms: "macOS 15.0+"
+---
+
+# loginRequestHPKEPreSharedKey
+
+*Instance Property*
+
+**Availability:** macOS 15.0+
+
+```swift
+var loginRequestHPKEPreSharedKey: Data? { get set }
+```
+
+## Discussion
+
+The PreSharedKey to be used for HKPE for embedded login assertions. Setting this value will change the mode to PSK if the loginRequestHPKEPreSharedKeyID is also set. Must be at least 32 bytes.

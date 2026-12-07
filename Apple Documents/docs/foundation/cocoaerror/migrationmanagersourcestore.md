@@ -1,0 +1,18 @@
+---
+title: "migrationManagerSourceStore"
+path: /documentation/foundation/cocoaerror/migrationmanagersourcestore
+url: https://developer.apple.com/documentation/foundation/cocoaerror/migrationmanagersourcestore
+kind: property
+module: Foundation
+platforms: "iOS 3.0+, iPadOS 3.0+, Mac Catalyst 3.0+, macOS 10.4+, tvOS 3.0+, visionOS 1.0+, watchOS 1.0+"
+---
+
+# migrationManagerSourceStore
+
+*Type Property*
+
+**Availability:** iOS 3.0+, iPadOS 3.0+, Mac Catalyst 3.0+, macOS 10.4+, tvOS 3.0+, visionOS 1.0+, watchOS 1.0+
+
+```swift
+static var migrationManagerSourceStore: CocoaError.Code { get }
+```

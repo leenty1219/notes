@@ -1,0 +1,33 @@
+---
+title: "fetchRecordZoneChangesResultBlock"
+path: /documentation/cloudkit/ckfetchrecordzonechangesoperation/fetchrecordzonechangesresultblock
+url: https://developer.apple.com/documentation/cloudkit/ckfetchrecordzonechangesoperation/fetchrecordzonechangesresultblock
+kind: property
+module: CloudKit
+platforms: "iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS, watchOS 8.0+"
+---
+
+# fetchRecordZoneChangesResultBlock
+
+*Instance Property*
+
+The closure to execute when the operation finishes.
+
+**Availability:** iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS, watchOS 8.0+
+
+```swift
+var fetchRecordZoneChangesResultBlock: ((Result<Void, any Error>) -> Void)? { get set }
+```
+
+## Discussion
+
+The closure has no return value and takes the following parameter:
+
+- A [`Result`](../../swift/result.md) that contains either:
+
+  - A successful `Result`, or
+  - An error that contains information about a problem encountered retrieving the record zone changes.
+
+This closure executes only once, and represents your final opportunity to process the results. The closure executes serially with respect to the other closures of the operation.
+
+Set this property before you execute the operation or submit it to a queue.

@@ -1,0 +1,26 @@
+---
+title: "init(_:_:_:)"
+path: /documentation/regexbuilder/repeat/init(_:_:_:)-7adwb
+url: https://developer.apple.com/documentation/regexbuilder/repeat/init(_:_:_:)-7adwb
+kind: init
+module: RegexBuilder
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# init(_:_:_:)
+
+*Initializer*
+
+Creates a regex component that matches the given component repeated a number of times specified by the given range expression.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+init<W, C1, C2>(_ expression: some RangeExpression<Int>, _ behavior: RegexRepetitionBehavior? = nil, @RegexComponentBuilder _ componentBuilder: () -> some RegexComponent) where Output == (Substring, C1?, C2?)
+```
+
+## Parameters
+
+- `expression`: A range expression specifying the number of times that `component` can repeat.
+- `behavior`: The repetition behavior to use when repeating `component` in the match. If `behavior` is `nil`, the default repetition behavior is used, which can be changed from `eager` by calling `repetitionBehavior(_:)` on the resulting `Regex`.
+- `componentBuilder`: A builder closure that creates the regex component to repeat.

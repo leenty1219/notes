@@ -1,0 +1,29 @@
+---
+title: "MKMapFeatureAnnotation.FeatureType.physicalFeature"
+path: /documentation/mapkit/mkmapfeatureannotation/featuretype-swift.enum/physicalfeature
+url: https://developer.apple.com/documentation/mapkit/mkmapfeatureannotation/featuretype-swift.enum/physicalfeature
+kind: case
+module: MapKit
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, visionOS 1.0+"
+---
+
+# MKMapFeatureAnnotation.FeatureType.physicalFeature
+
+*Case*
+
+A physical feature on the Earth such as a mountain range, river, or ocean basin.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, visionOS 1.0+
+
+```swift
+case physicalFeature
+```
+
+## See Also
+
+### Kinds of annotations
+
+- [`MKMapFeatureAnnotation.FeatureType.pointOfInterest`](pointofinterest.md) — A point of interest, such as a museum, cafe, park, or school.
+- [`MKMapFeatureAnnotation.FeatureType.territory`](territory.md) — A territorial or regional boundary, such as a national border, a state boundary, or a neighborhood.
+- [`MKMapFeatureAnnotation.FeatureType.pointOfInterest`](pointofinterest.md) — A point of interest, such as a museum, cafe, park, or school.
+- [`MKMapFeatureAnnotation.FeatureType.territory`](territory.md) — A territorial or regional boundary, such as a national border, a state boundary, or a neighborhood.

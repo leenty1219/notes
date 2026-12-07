@@ -1,0 +1,28 @@
+---
+title: "CKSubscriptionID"
+path: /documentation/cloudkit/cksubscriptionid
+url: https://developer.apple.com/documentation/cloudkit/cksubscriptionid
+kind: typealias
+module: CloudKit
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS"
+---
+
+# CKSubscriptionID
+
+*Type Alias*
+
+A type that represents a subscription’s identifier.
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS
+
+```occ
+typedef NSString * CKSubscriptionID;
+```
+
+## See Also
+
+### Accessing the Subscription Metadata
+
+- [`subscriptionID`](cksubscription/subscriptionid-12vxy.md) — The subscription’s unique identifier.
+- [`subscriptionType`](cksubscription/subscriptiontype-swift.property.md) — The behavior that a subscription provides.
+- [`CKSubscription.SubscriptionType`](cksubscription/subscriptiontype-swift.enum.md) — Constants that identify a subscription’s behavior.

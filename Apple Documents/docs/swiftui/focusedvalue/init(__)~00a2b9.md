@@ -1,0 +1,28 @@
+---
+title: "init(_:)"
+path: /documentation/swiftui/focusedvalue/init(_:)
+url: https://developer.apple.com/documentation/swiftui/focusedvalue/init(_:)
+kind: init
+module: SwiftUI
+platforms: "iOS 14.0+, iPadOS 14.0+, Mac Catalyst 14.0+, macOS 11.0+, tvOS 14.0+, visionOS 1.0+, watchOS 7.0+"
+---
+
+# init(_:)
+
+*Initializer*
+
+A new property wrapper for the given key path.
+
+**Availability:** iOS 14.0+, iPadOS 14.0+, Mac Catalyst 14.0+, macOS 11.0+, tvOS 14.0+, visionOS 1.0+, watchOS 7.0+
+
+```swift
+init(_ keyPath: KeyPath<FocusedValues, Value?>)
+```
+
+## Parameters
+
+- `keyPath`: The key path for the focus value to read.
+
+## Discussion
+
+The value of the property wrapper is updated dynamically as focus changes and different published values go in and out of scope.

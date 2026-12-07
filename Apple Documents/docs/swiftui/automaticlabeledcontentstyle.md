@@ -1,0 +1,36 @@
+---
+title: "AutomaticLabeledContentStyle"
+path: /documentation/swiftui/automaticlabeledcontentstyle
+url: https://developer.apple.com/documentation/swiftui/automaticlabeledcontentstyle
+kind: struct
+module: SwiftUI
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS 1.0+, watchOS 9.0+"
+---
+
+# AutomaticLabeledContentStyle
+
+*Structure*
+
+The default labeled content style.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS 1.0+, watchOS 9.0+
+
+```swift
+nonisolated struct AutomaticLabeledContentStyle
+```
+
+## Overview
+
+Use [`automatic`](labeledcontentstyle/automatic.md) to construct this style.
+
+## Topics
+
+### Creating the labeled content style
+
+- [`init()`](automaticlabeledcontentstyle/init().md) — Creates an automatic labeled content style.
+
+## Relationships
+
+### Conforms To
+
+- [`LabeledContentStyle`](labeledcontentstyle.md) — The appearance and behavior of a labeled content instance..

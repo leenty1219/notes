@@ -1,0 +1,32 @@
+---
+title: "DistributedNotificationCenter.SuspensionBehavior.drop"
+path: /documentation/foundation/distributednotificationcenter/suspensionbehavior/drop
+url: https://developer.apple.com/documentation/foundation/distributednotificationcenter/suspensionbehavior/drop
+kind: case
+module: Foundation
+platforms: "Mac Catalyst 13.0+, macOS 10.0+"
+---
+
+# DistributedNotificationCenter.SuspensionBehavior.drop
+
+*Case*
+
+The server doesn’t queue any notifications with this name and object until the notification center resumes notification delivery.
+
+**Availability:** Mac Catalyst 13.0+, macOS 10.0+
+
+```swift
+case drop
+```
+
+## Discussion
+
+To resume notification delivery, set the [`suspended`](../suspended.md) to [`false`](../../../swift/false.md).
+
+## See Also
+
+### Constants
+
+- [`DistributedNotificationCenter.SuspensionBehavior.coalesce`](coalesce.md) — The server only queues the last notification of the specified name and object; earlier notifications are dropped. In cover methods for which suspension behavior is not an explicit argument, `NSNotificationSuspensionBehaviorCoalesce` is t...
+- [`DistributedNotificationCenter.SuspensionBehavior.hold`](hold.md) — The server holds all matching notifications until the queue has been filled (queue size determined by the server), at which point the server may flush queued notifications.
+- [`DistributedNotificationCenter.SuspensionBehavior.deliverImmediately`](deliverimmediately.md)

@@ -1,0 +1,18 @@
+---
+title: "withLockUnchecked(flags:_:)"
+path: /documentation/os/osallocatedunfairlock/withlockunchecked(flags:_:)-8cv64
+url: https://developer.apple.com/documentation/os/osallocatedunfairlock/withlockunchecked(flags:_:)-8cv64
+kind: method
+module: os
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+"
+---
+
+# withLockUnchecked(flags:_:)
+
+*Instance Method*
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+
+
+```swift
+func withLockUnchecked<R>(flags: OSAllocatedUnfairLockFlags, _ body: (inout State) throws -> R) rethrows -> R
+```

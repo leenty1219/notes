@@ -1,0 +1,34 @@
+---
+title: "getDecodeTimeStamp"
+path: /documentation/coremedia/cmbufferhandlers/getdecodetimestamp
+url: https://developer.apple.com/documentation/coremedia/cmbufferhandlers/getdecodetimestamp
+kind: property
+module: Core Media
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS"
+---
+
+# getDecodeTimeStamp
+
+*Instance Property*
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS
+
+```occ
+CMBufferGetTimeHandler getDecodeTimeStamp;
+```
+
+## See Also
+
+### Buffer Handlers
+
+- [`compare`](compare.md) — A handler callback the queue uses to perform an insertion sort of the queue.
+- [`CMBufferCompareHandler`](../cmbuffercomparehandler.md)
+- [`getDuration`](getduration.md)
+- [`getPresentationTimeStamp`](getpresentationtimestamp.md)
+- [`CMBufferGetTimeHandler`](../cmbuffergettimehandler.md)
+- [`getSize`](getsize.md)
+- [`CMBufferGetSizeHandler`](../cmbuffergetsizehandler.md)
+- [`isDataReady`](isdataready.md)
+- [`CMBufferGetBooleanHandler`](../cmbuffergetbooleanhandler.md)
+- [`dataBecameReadyNotification`](databecamereadynotification.md)
+- [`version`](version.md) — The version number.

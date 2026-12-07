@@ -1,0 +1,18 @@
+---
+title: "CSSMERR_TP_INVALID_INDEX"
+path: /documentation/security/cssmerr_tp_invalid_index
+url: https://developer.apple.com/documentation/security/cssmerr_tp_invalid_index
+kind: var
+module: Security
+platforms: "Mac Catalyst 13.0+, macOS 10.0+"
+---
+
+# CSSMERR_TP_INVALID_INDEX
+
+*Global Variable*
+
+**Availability:** Mac Catalyst 13.0+, macOS 10.0+
+
+```swift
+var CSSMERR_TP_INVALID_INDEX: Int { get }
+```

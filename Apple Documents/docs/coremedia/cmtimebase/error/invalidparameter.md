@@ -1,0 +1,29 @@
+---
+title: "invalidParameter"
+path: /documentation/coremedia/cmtimebase/error/invalidparameter
+url: https://developer.apple.com/documentation/coremedia/cmtimebase/error/invalidparameter
+kind: property
+module: Core Media
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# invalidParameter
+
+*Type Property*
+
+A timebase error that indicates a parameter isn’t valid.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 10.15+, tvOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+static let invalidParameter: NSError
+```
+
+## See Also
+
+### Constants
+
+- [`allocationFailed`](allocationfailed.md) — A timebase error that indicates the memory allocation fails.
+- [`missingRequiredParameter`](missingrequiredparameter.md) — A timebase error that indicates a missing parameter.
+- [`readOnly`](readonly.md) — A timebase error that indicates the system attempts to modify a read-only timebase.
+- [`timerIntervalTooShort`](timerintervaltooshort.md) — A timebase error that indicates the time interval is too short.

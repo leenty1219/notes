@@ -1,0 +1,20 @@
+---
+title: "logTransferFunction"
+path: /documentation/corevideo/cvimagebufferattachmentkeydefinitions/logtransferfunction
+url: https://developer.apple.com/documentation/corevideo/cvimagebufferattachmentkeydefinitions/logtransferfunction
+kind: property
+module: Core Video
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+"
+---
+
+# logTransferFunction
+
+*Type Property*
+
+Indicates that the transfer function or gamma of the content is a log format and identifies the specific log curve.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+
+
+```swift
+static var logTransferFunction: CVAttachmentKeyDefinition<Self.ShouldPropagate, CVImageLogTransferFunction> { get }
+```

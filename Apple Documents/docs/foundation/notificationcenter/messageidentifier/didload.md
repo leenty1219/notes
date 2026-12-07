@@ -1,0 +1,24 @@
+---
+title: "didLoad"
+path: /documentation/foundation/notificationcenter/messageidentifier/didload
+url: https://developer.apple.com/documentation/foundation/notificationcenter/messageidentifier/didload
+kind: property
+module: Foundation
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# didLoad
+
+*Type Property*
+
+An identifier for a message about a bundle dynamically loading a class.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+static var didLoad: NotificationCenter.BaseMessageIdentifier<Bundle.DidLoadMessage> { get }
+```
+
+## Discussion
+
+Use this identifier with [`NotificationCenter`](../../notificationcenter.md)’s `addObserver(of:for:using:)` or `messages(of:for:bufferSize:)` methods to observe messages of type [`Bundle.DidLoadMessage`](../../bundle/didloadmessage.md).

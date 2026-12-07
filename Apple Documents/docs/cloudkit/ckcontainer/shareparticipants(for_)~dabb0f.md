@@ -1,0 +1,32 @@
+---
+title: "shareParticipants(for:)"
+path: /documentation/cloudkit/ckcontainer/shareparticipants(for:)
+url: https://developer.apple.com/documentation/cloudkit/ckcontainer/shareparticipants(for:)
+kind: method
+module: CloudKit
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 15.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# shareParticipants(for:)
+
+*Instance Method*
+
+Fetches share participants with the specified lookup infos and returns them to an awaiting caller.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 15.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+func shareParticipants(for lookupInfos: [CKUserIdentity.LookupInfo]) async throws -> [CKUserIdentity.LookupInfo : Result<CKShare.Participant, any Error>]
+```
+
+## Parameters
+
+- `lookupInfos`: The share participants’ lookup infos.
+
+## Return Value
+
+A dictionary of fetched share participants. The dictionary uses the lookup infos you specify in `lookupInfos` as its keys. The value of each key is a [`Result`](../../swift/result.md) that contains either the corresponding fetched share participant, or an error that describes why CloudKit can’t fetch that share participant.
+
+## Discussion
+
+This method searches for share participants asynchronously and with a low priority. If you want the task to execute with a higher priority, create an instance of [`CKFetchShareParticipantsOperation`](../ckfetchshareparticipantsoperation.md) and configure it to use the necessary priority.

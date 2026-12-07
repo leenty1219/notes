@@ -1,0 +1,49 @@
+---
+title: "AVExperienceController.Experience"
+path: /documentation/avkit/avexperiencecontroller/experience-swift.enum
+url: https://developer.apple.com/documentation/avkit/avexperiencecontroller/experience-swift.enum
+kind: enum
+module: AVKit
+platforms: "visionOS 2.0+"
+---
+
+# AVExperienceController.Experience
+
+*Enumeration*
+
+The types of experiences the system supports.
+
+**Availability:** visionOS 2.0+
+
+```swift
+@preconcurrency enum Experience
+```
+
+## Topics
+
+### Supported experiences
+
+- [`AVExperienceController.Experience.embedded`](experience-swift.enum/embedded.md) — An experience where the video embeds within its original container.
+- [`AVExperienceController.Experience.expanded`](experience-swift.enum/expanded.md) — An experience where the system places the video outside of its original container.
+- [`AVExperienceController.Experience.multiview`](experience-swift.enum/multiview.md) — An experience where multiple videos play together.
+- [`AVExperienceController.Experience.immersive`](experience-swift.enum/immersive.md) — Indicates an experience in which the video extends beyond the app window boundaries/container.
+
+## Relationships
+
+### Conforms To
+
+- [`Equatable`](../../swift/equatable.md) — A type that can be compared for value equality.
+- [`Hashable`](../../swift/hashable.md) — A type that can be hashed into a `Hasher` to produce an integer hash value.
+- [`Sendable`](../../swift/sendable.md) — A thread-safe type whose values can be shared across arbitrary concurrent contexts without introducing a risk of data races.
+- [`SendableMetatype`](../../swift/sendablemetatype.md) — A type whose metatype can be shared across arbitrary isolation domains without introducing a risk of data races.
+
+## See Also
+
+### Configuring the experience
+
+- [`allowedExperiences`](allowedexperiences.md) — The set of experiences the app supports.
+- [`availableExperiences`](availableexperiences.md) — The allowed experiences that are available to use on the device at this time.
+- [`AVExperienceController.Experiences`](experiences.md) — A structure that represents a collection of experiences to use with an experience controller.
+- [`experience`](experience-swift.property.md) — The current experience.
+- [`configuration`](configuration-swift.property.md) — The configuration options per experience.
+- [`AVExperienceController.Configuration`](configuration-swift.struct.md) — Options that configure each experience.

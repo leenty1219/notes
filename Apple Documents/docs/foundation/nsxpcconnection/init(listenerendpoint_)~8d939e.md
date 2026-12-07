@@ -1,0 +1,36 @@
+---
+title: "init(listenerEndpoint:)"
+path: /documentation/foundation/nsxpcconnection/init(listenerendpoint:)
+url: https://developer.apple.com/documentation/foundation/nsxpcconnection/init(listenerendpoint:)
+kind: init
+module: Foundation
+platforms: "iOS 6.0+, iPadOS 6.0+, Mac Catalyst 13.1+, macOS 10.8+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# init(listenerEndpoint:)
+
+*Initializer*
+
+Initializes an [`NSXPCConnection`](../nsxpcconnection.md) object to connect to an [`NSXPCListener`](../nsxpclistener.md) object in another process, identified by an [`NSXPCListenerEndpoint`](../nsxpclistenerendpoint.md) object.
+
+**Availability:** iOS 6.0+, iPadOS 6.0+, Mac Catalyst 13.1+, macOS 10.8+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+init(listenerEndpoint endpoint: NSXPCListenerEndpoint)
+```
+
+## Parameters
+
+- `endpoint`: The desired listener endpoint for the service.
+
+## See Also
+
+### Related Documentation
+
+- [Daemons and Services Programming Guide](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/Introduction.html#//apple_ref/doc/uid/10000172i)
+
+### Creating a connection
+
+- [`init(machServiceName:options:)`](init(machservicename_options_)~53618e.md) — Initializes an [`NSXPCConnection`](../nsxpcconnection.md) object to connect to a LaunchAgent or LaunchDaemon with a name advertised in a `launchd.plist`.
+- [`NSXPCConnection.Options`](options.md) — Options that you can pass to a connection.
+- [`init(serviceName:)`](init(servicename_)~c0e994.md) — Initializes an [`NSXPCConnection`](../nsxpcconnection.md) object to connect to an [`NSXPCListener`](../nsxpclistener.md) object in an XPC service, identified by a service name.

@@ -1,0 +1,20 @@
+---
+title: "hash"
+path: /documentation/foundation/nshashtablecallbacks/hash
+url: https://developer.apple.com/documentation/foundation/nshashtablecallbacks/hash
+kind: property
+module: Foundation
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# hash
+
+*Instance Property*
+
+Points to the function that must produce hash code for elements of the hash table. If `NULL`, the pointer value is used as the hash code. Second parameter is the element for which hash code should be produced.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+var hash: ((NSHashTable<AnyObject>, UnsafeRawPointer) -> Int)?
+```

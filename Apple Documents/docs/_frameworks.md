@@ -1,0 +1,47 @@
+# Apple documentation frameworks
+
+Generated 2026-11-04 01:10. Each entry links to the framework root page; its Topics section lists everything below it.
+
+- [Accessory Live Activities](accessoryliveactivities.md) (`accessoryliveactivities`, 34 pages) — Forward Live Activity alerts from iPhone to an accessory you develop.
+- [ActivityKit](activitykit.md) (`activitykit`, 121 pages) — Share live updates from your app as Live Activities on iPhone, iPad, Apple Watch, and the Mac.
+- [App Intents](appintents.md) (`appintents`, 4449 pages) — Make content and actions discoverable by Apple Intelligence and support system experiences like Siri, Spotlight, Shortcuts, and widgets.
+- [Authentication Services](authenticationservices.md) (`authenticationservices`, 1454 pages) — Make it easy for users to log into apps and services.
+- [AVFAudio](avfaudio.md) (`avfaudio`, 1575 pages) — Play, record, and process audio; configure your app’s system audio behavior.
+- [AVFoundation](avfoundation.md) (`avfoundation`, 5606 pages) — Work with audiovisual assets, control device cameras, process audio, and configure system audio interactions.
+- [AVKit](avkit.md) (`avkit`, 706 pages) — Adopt the system’s video playback interfaces, and integrate your camera app with capture hardware.
+- [Background Assets](backgroundassets.md) (`backgroundassets`, 253 pages) — Improve or eliminate the time people wait while your app downloads assets.
+- [Background Tasks](backgroundtasks.md) (`backgroundtasks`, 64 pages) — Support background processing in your app by wrapping your app’s most critical work in framework-provided tasks.
+- [Swift Charts](charts.md) (`charts`, 595 pages) — Construct and customize charts on every Apple platform.
+- [CloudKit](cloudkit.md) (`cloudkit`, 1300 pages) — Store structured app and user data in iCloud containers that all users of your app can share.
+- [Combine](combine.md) (`combine`, 1062 pages) — Customize handling of asynchronous events by combining event-processing operators.
+- [Contacts](contacts.md) (`contacts`, 691 pages) — Access the user’s contacts, and format and localize contact information.
+- [Contacts UI](contactsui.md) (`contactsui`, 50 pages) — Provide an interface that allows people to display information about their contacts.
+- [Core Audio](coreaudio.md) (`coreaudio`, 977 pages) — Use the Core Audio framework to interact with device’s audio hardware.
+- [Core Audio Types](coreaudiotypes.md) (`coreaudiotypes`, 629 pages) — Use specialized data types to interact with audio streams, complex buffers, and audiovisual timestamps.
+- [Core Bluetooth](corebluetooth.md) (`corebluetooth`, 386 pages) — Communicate with Bluetooth low energy and BR/EDR (“Classic”) Devices.
+- [Core Data](coredata.md) (`coredata`, 1169 pages) — Persist or cache data on a single device, or sync data to multiple devices with CloudKit.
+- [Core Foundation](corefoundation.md) (`corefoundation`, 2700 pages) — Access low-level functions, primitive data types, and various collection types that are bridged seamlessly with the Foundation framework.
+- [Core Graphics](coregraphics.md) (`coregraphics`, 1966 pages) — Harness the power of Quartz technology to perform lightweight 2D rendering with high-fidelity output. Handle path-based drawing, antialiased rendering, gradient
+- [Core Haptics](corehaptics.md) (`corehaptics`, 221 pages) — Compose and play haptic patterns to customize your iOS app’s haptic feedback.
+- [Core Image](coreimage.md) (`coreimage`, 2115 pages) — Use built-in or custom filters to process still and video images.
+- [Core Location](corelocation.md) (`corelocation`, 568 pages) — Obtain the geographic location and orientation of a device.
+- [Core Location UI](corelocationui.md) (`corelocationui`, 30 pages) — Streamline access to users’ location data through a standard, secure UI.
+- [Core Media](coremedia.md) (`coremedia`, 2561 pages) — Represent time-based audio-visual assets with essential data types.
+- [Core ML](coreml.md) (`coreml`, 794 pages) — Integrate machine learning models into your app.
+- [Core Motion](coremotion.md) (`coremotion`, 434 pages) — Process accelerometer, gyroscope, pedometer, and environment-related events.
+- [Core NFC](corenfc.md) (`corenfc`, 494 pages) — Detect NFC tags, read messages that contain NDEF data, and save data to writable tags.
+- [Core Spotlight](corespotlight.md) (`corespotlight`, 813 pages) — Add search capabilities to your app, and index your content so people can find it from Spotlight and Safari.
+- [Core Telephony](coretelephony.md) (`coretelephony`, 179 pages) — Access information about a user’s cellular service provider, such as its unique identifier and whether the carrier allows VoIP.
+- [Core Text](coretext.md) (`coretext`, 2345 pages) — Create text layouts, optimize font handling, and access font metrics and glyph data.
+- [Core Transferable](coretransferable.md) (`coretransferable`, 69 pages) — Declare a transfer representation for your model types to participate in system sharing and data transfer operations.
+- [Core Video](corevideo.md) (`corevideo`, 1036 pages) — Process digital video, including manipulation of individual frames, using a pipeline-based API and support for both Metal and OpenGL.
+- [Apple CryptoKit](cryptokit.md) (`cryptokit`, 705 pages) — Perform cryptographic operations securely and efficiently.
+- [Dispatch](dispatch.md) (`dispatch`, 612 pages) — Execute code concurrently on multicore hardware by submitting work to dispatch queues managed by the system.
+- [Distributed](distributed.md) (`distributed`, 95 pages) — Build systems that run distributed code across multiple processes and devices.
+- [EventKit](eventkit.md) (`eventkit`, 425 pages) — Create, view, and edit calendar and reminder events.
+- [EventKit UI](eventkitui.md) (`eventkitui`, 55 pages) — Display an interface for viewing, selecting, and editing calendar events and reminders.
+- [Foundation](foundation.md) (`foundation`, 14117 pages) — Access essential data types, collections, and operating-system services to define the base layer of functionality for your app.
+- [HealthKit](healthkit.md) (`healthkit`, 2154 pages) — Access and share health and fitness data while maintaining the user’s privacy and control.
+- [Link Presentation](linkpresentation.md) (`linkpresentation`, 64 pages) — Fetch, provide, and present rich links in your app.
+- [Local Authentication](localauthentication.md) (`localauthentication`, 245 pages) — Authenticate users biometrically or with a passphrase they already know.
+- [MapKit](mapkit.md) (`mapkit`, 1295 pages) — Display map or satellite imagery within your app, call out points of interest, and determine placemark information for map coordinates.

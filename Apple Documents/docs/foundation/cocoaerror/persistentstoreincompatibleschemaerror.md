@@ -1,0 +1,18 @@
+---
+title: "persistentStoreIncompatibleSchemaError"
+path: /documentation/foundation/cocoaerror/persistentstoreincompatibleschemaerror
+url: https://developer.apple.com/documentation/foundation/cocoaerror/persistentstoreincompatibleschemaerror
+kind: property
+module: Foundation
+platforms: "iOS 3.0+, iPadOS 3.0+, Mac Catalyst 3.0+, macOS 10.4+, tvOS 3.0+, visionOS 1.0+, watchOS 1.0+"
+---
+
+# persistentStoreIncompatibleSchemaError
+
+*Type Property*
+
+**Availability:** iOS 3.0+, iPadOS 3.0+, Mac Catalyst 3.0+, macOS 10.4+, tvOS 3.0+, visionOS 1.0+, watchOS 1.0+
+
+```swift
+static var persistentStoreIncompatibleSchemaError: CocoaError.Code { get }
+```

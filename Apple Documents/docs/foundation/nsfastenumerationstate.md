@@ -1,0 +1,44 @@
+---
+title: "NSFastEnumerationState"
+path: /documentation/foundation/nsfastenumerationstate
+url: https://developer.apple.com/documentation/foundation/nsfastenumerationstate
+kind: struct
+module: Foundation
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# NSFastEnumerationState
+
+*Structure*
+
+This defines the structure used as contextual information in the [`NSFastEnumeration`](nsfastenumeration.md) protocol.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+struct NSFastEnumerationState
+```
+
+## Overview
+
+For more information, see [`countByEnumerating(with:objects:count:)`](nsfastenumeration/countbyenumerating(with_objects_count_)~591a8e.md).
+
+## Topics
+
+### Initializers
+
+- [`init()`](nsfastenumerationstate/init().md)
+- [`init(state:itemsPtr:mutationsPtr:extra:)`](nsfastenumerationstate/init(state_itemsptr_mutationsptr_extra_)~7bcbc8.md)
+
+### Instance Properties
+
+- [`extra`](nsfastenumerationstate/extra.md) — A C array that you can use to hold returned values.
+- [`itemsPtr`](nsfastenumerationstate/itemsptr.md) — A C array of objects.
+- [`mutationsPtr`](nsfastenumerationstate/mutationsptr.md) — Arbitrary state information used to detect whether the collection has been mutated.
+- [`state`](nsfastenumerationstate/state.md) — Arbitrary state information used by the iterator. Typically this is set to `0` at the beginning of the iteration.
+
+## Relationships
+
+### Conforms To
+
+- [`BitwiseCopyable`](../swift/bitwisecopyable.md)

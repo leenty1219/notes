@@ -1,0 +1,25 @@
+---
+title: "init(count:_:)"
+path: /documentation/regexbuilder/repeat/init(count:_:)-9nywm
+url: https://developer.apple.com/documentation/regexbuilder/repeat/init(count:_:)-9nywm
+kind: init
+module: RegexBuilder
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# init(count:_:)
+
+*Initializer*
+
+Creates a regex component that matches the given component repeated the specified number of times.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+init<W, C1, C2, C3, C4>(count: Int, @RegexComponentBuilder _ componentBuilder: () -> some RegexComponent) where Output == (Substring, C1?, C2?, C3?, C4?)
+```
+
+## Parameters
+
+- `count`: The number of times to repeat `component`. `count` must be greater than or equal to zero.
+- `componentBuilder`: A builder closure that creates the regex component to repeat.

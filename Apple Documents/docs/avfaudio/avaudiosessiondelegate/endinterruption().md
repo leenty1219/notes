@@ -1,0 +1,38 @@
+---
+title: "endInterruption()"
+path: /documentation/avfaudio/avaudiosessiondelegate/endinterruption()
+url: https://developer.apple.com/documentation/avfaudio/avaudiosessiondelegate/endinterruption()
+kind: method
+module: AVFAudio
+platforms: "Mac Catalyst 14.0+ (deprecated 14.0), visionOS 1.0+ (deprecated 1.0)"
+---
+
+# endInterruption()
+
+*Instance Method*
+
+Called after your audio session interruption ends.
+
+**Availability:** Mac Catalyst 14.0+ (deprecated 14.0), visionOS 1.0+ (deprecated 1.0)
+
+```swift
+optional func endInterruption()
+```
+
+## Discussion
+
+The [`endInterruption(withFlags:)`](endinterruption(withflags_)~2269b4.md) method provides you with more information upon interruption end than this method does. Apple recommends that you use [`endInterruption(withFlags:)`](endinterruption(withflags_)~2269b4.md) instead of this method.
+
+If you implement the [`endInterruption(withFlags:)`](endinterruption(withflags_)~2269b4.md) method, that method is called instead of this one when an interruption ends.
+
+To resume using audio after an interruption ends, you must ensure that your audio session is active. [`AVAudioPlayer`](../avaudioplayer.md) and [`AVAudioRecorder`](../avaudiorecorder.md) instances reactivate your audio session automatically when an interruption ends. If you are using another audio technology, such as OpenAL, audio units, or audio queues, you must reactivate your audio session yourself before you can again use audio.
+
+You can also use this method to update the user interface and application state, as necessary.
+
+## See Also
+
+### Responding to session events
+
+- [`beginInterruption()`](begininterruption().md) — Called after your audio session is interrupted. *(deprecated)*
+- [`endInterruption(withFlags:)`](endinterruption(withflags_)~2269b4.md) — Called after your audio session interruption ends, with flags indicating the state of the audio session. *(deprecated)*
+- [`inputIsAvailableChanged(_:)`](inputisavailablechanged(__)~c87cb7.md) — Called after the availability of audio input changes on a device. *(deprecated)*

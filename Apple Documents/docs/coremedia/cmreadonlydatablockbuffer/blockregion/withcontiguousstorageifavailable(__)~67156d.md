@@ -1,0 +1,24 @@
+---
+title: "withContiguousStorageIfAvailable(_:)"
+path: /documentation/coremedia/cmreadonlydatablockbuffer/blockregion/withcontiguousstorageifavailable(_:)
+url: https://developer.apple.com/documentation/coremedia/cmreadonlydatablockbuffer/blockregion/withcontiguousstorageifavailable(_:)
+kind: method
+module: Core Media
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# withContiguousStorageIfAvailable(_:)
+
+*Instance Method*
+
+Access contents of the buffer if available as contiguous memory block.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+func withContiguousStorageIfAvailable<R>(_ body: (UnsafeBufferPointer<UInt8>) throws -> R) rethrows -> R?
+```
+
+## Discussion
+
+This method calls body(buffer), where buffer is a pointer to the block buffers contiguous storage. If the contiguous storage doesn’t exist,  the method doesn’t call body — it immediately returns nil.

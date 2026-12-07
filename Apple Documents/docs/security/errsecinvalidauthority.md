@@ -1,0 +1,20 @@
+---
+title: "errSecInvalidAuthority"
+path: /documentation/security/errsecinvalidauthority
+url: https://developer.apple.com/documentation/security/errsecinvalidauthority
+kind: var
+module: Security
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# errSecInvalidAuthority
+
+*Global Variable*
+
+The authority is not valid.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+var errSecInvalidAuthority: OSStatus { get }
+```

@@ -1,0 +1,28 @@
+---
+title: "keyboardLanguage"
+path: /documentation/corespotlight/cssearchquerycontext/keyboardlanguage
+url: https://developer.apple.com/documentation/corespotlight/cssearchquerycontext/keyboardlanguage
+kind: property
+module: Core Spotlight
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, visionOS 1.0+"
+---
+
+# keyboardLanguage
+
+*Instance Property*
+
+The language used for the query.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, visionOS 1.0+
+
+```swift
+var keyboardLanguage: String? { get set }
+```
+
+## See Also
+
+### Configuring search behavior
+
+- [`fetchAttributes`](fetchattributes.md) — The attributes the system fetches for the searchable items.
+- [`sourceOptions`](sourceoptions-swift.property.md) — The query source options to allow or deny Mail messages in the search.
+- [`CSSearchQueryContext.SourceOptions`](sourceoptions-swift.struct.md) — The query source options to allow or deny Mail messages in the search.

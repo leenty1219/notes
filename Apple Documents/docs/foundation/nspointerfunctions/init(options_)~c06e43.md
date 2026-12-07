@@ -1,0 +1,34 @@
+---
+title: "init(options:)"
+path: /documentation/foundation/nspointerfunctions/init(options:)
+url: https://developer.apple.com/documentation/foundation/nspointerfunctions/init(options:)
+kind: init
+module: Foundation
+platforms: "iOS 6.0+, iPadOS 6.0+, Mac Catalyst 13.1+, macOS 10.5+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# init(options:)
+
+*Initializer*
+
+Returns an `NSPointerFunctions` object initialized with the given options.
+
+**Availability:** iOS 6.0+, iPadOS 6.0+, Mac Catalyst 13.1+, macOS 10.5+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+init(options: NSPointerFunctions.Options = [])
+```
+
+## Parameters
+
+- `options`: The options for the new `NSPointerFunctions` object.
+
+## Return Value
+
+The `NSPointerFunctions` object, initialized with the given options.
+
+## See Also
+
+### Related Documentation
+
+- [Collections Programming Topics](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/Collections/Collections.html#//apple_ref/doc/uid/10000034i)

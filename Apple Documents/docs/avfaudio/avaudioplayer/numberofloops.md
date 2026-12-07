@@ -1,0 +1,34 @@
+---
+title: "numberOfLoops"
+path: /documentation/avfaudio/avaudioplayer/numberofloops
+url: https://developer.apple.com/documentation/avfaudio/avaudioplayer/numberofloops
+kind: property
+module: AVFAudio
+platforms: "iOS 2.2+, iPadOS 2.2+, Mac Catalyst 13.1+, macOS 10.7+, tvOS 9.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# numberOfLoops
+
+*Instance Property*
+
+The number of times the audio repeats playback.
+
+**Availability:** iOS 2.2+, iPadOS 2.2+, Mac Catalyst 13.1+, macOS 10.7+, tvOS 9.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+var numberOfLoops: Int { get set }
+```
+
+## Discussion
+
+The default value of `0` results in the sound playing once. Set a positive integer value to specify the number of times to repeat the sound. For example, a value of `1` plays the sound twice: the original sound and one repetition. Set a negative integer value to loop the sound continuously until you call the [`stop()`](stop().md) method.
+
+## See Also
+
+### Configuring playback settings
+
+- [`volume`](volume.md) — The audio player’s volume relative to other audio output.
+- [`setVolume(_:fadeDuration:)`](setvolume(__fadeduration_)~40e976.md) — Changes the audio player’s volume over a duration of time.
+- [`pan`](pan.md) — The audio player’s stereo pan position.
+- [`enableRate`](enablerate.md) — A Boolean value that indicates whether you can adjust the playback rate of the audio player.
+- [`rate`](rate.md) — The audio player’s playback rate.

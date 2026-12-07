@@ -1,0 +1,74 @@
+---
+title: "note"
+path: /documentation/appintents/appschema/notesentity/note
+url: https://developer.apple.com/documentation/appintents/appschema/notesentity/note
+kind: property
+module: App Intents
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# note
+
+*Instance Property*
+
+An entity schema for a note.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+var note: some AppSchemaEntity { get }
+```
+
+## Discussion
+
+To make your app’s content available to Apple Intelligence, conform your [`AppEntity`](../../appentity.md) to a schema that describes your content to the system. If your app’s functionality aligns with the `notes` domain and its content matches the `note` schema, you can generate the properties and protocol conformance the schema requires for your app entity implementation with the `@AppEntity( .notes.note)` Swift macro. To make your app work with Siri, see [Apple Intelligence and Siri AI](../../apple-intelligence-and-siri-ai.md).
+
+The following example shows an app entity that conforms to the `note` schema:
+
+```swift
+@AppEntity(schema: .notes.note)
+struct NoteEntity {
+    // MARK: Static
+
+    static let defaultQuery = NoteEntityQuery()
+
+    // MARK: Properties
+
+    let id: <#Identifiable.ID#>
+
+    var name: AttributedString
+    var content: AttributedString?
+    var attachments: [IntentFile]
+    var isPinned: Bool
+    var creationDate: Date?
+    var modificationDate: Date?
+    var folder: <#FolderEntity#>?
+
+    var displayRepresentation: DisplayRepresentation {
+        <#DisplayRepresentation#>
+    }
+
+    // MARK: Query
+
+    struct NoteEntityQuery: EntityQuery {
+        func entities(for identifiers: [NoteEntity.ID]) async throws -> [NoteEntity] {
+            <#code#>
+        }
+    }
+}
+```
+
+The schema supports the following system experiences:
+
+- Siri
+- Shortcuts
+
+For more information about the App Intents framework and the experiences it supports, see [Getting started with the App Intents framework](../../getting-started-with-the-app-intents-framework.md).
+
+## See Also
+
+### Content and parameter types
+
+- [`account`](account.md) — An entity schema for an account.
+- [`folder`](folder.md) — An entity schema for a folder.
+- [`AppSchema.NotesEntity`](../notesentity.md) — Identifies entity schemas in the notes domain.

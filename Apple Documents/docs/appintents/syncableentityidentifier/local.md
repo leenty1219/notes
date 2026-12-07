@@ -1,0 +1,24 @@
+---
+title: "local"
+path: /documentation/appintents/syncableentityidentifier/local
+url: https://developer.apple.com/documentation/appintents/syncableentityidentifier/local
+kind: property
+module: App Intents
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+"
+---
+
+# local
+
+*Instance Property*
+
+The identifier you use to refer to the entity on the current device.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, tvOS 27.0+, visionOS 27.0+, watchOS 27.0+
+
+```swift
+let local: LocalID?
+```
+
+## Discussion
+
+Use this property to retrieve the local identifier value you specified at initialization time. When the framework performs entity resolution across devices, the value of this property is `nil`.

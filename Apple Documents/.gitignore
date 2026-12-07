@@ -1,0 +1,13 @@
+# 索引可由 docs/ 重建:python3 appledocs.py reindex
+index.db
+index.db-journal
+index.db-wal
+index.db-shm
+# 运行期文件
+state/runs/
+state/sync*.log
+state/launchd.log
+state/sync.pid
+state/ca.pem
+*.tmp
+.DS_Store

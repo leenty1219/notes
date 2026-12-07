@@ -1,0 +1,40 @@
+---
+title: "Developing a Safari Web Extension"
+path: /documentation/safariservices/developing-a-safari-web-extension
+url: https://developer.apple.com/documentation/safariservices/developing-a-safari-web-extension
+kind: sampleCode
+module: Safari Services
+platforms: "macOS 10.14+, Xcode 12.0+"
+---
+
+# Developing a Safari Web Extension
+
+*Sample Code*
+
+Customize and enhance web pages by building a Safari web extension.
+
+**Availability:** macOS 10.14+, Xcode 12.0+
+
+## Overview
+
+> **Note**
+>
+> This sample code project is associated with WWDC20 session [10665: Meet Safari Web Extensions](https://developer.apple.com/videos/play/wwdc2020/10665/).
+
+### Configure the Sample Code Project
+
+Before you run the sample code project in Xcode:
+
+1. Open Safari and choose Develop > Allow Unsigned Extensions.
+2. In the project settings in Xcode, select the Sea Creator target.
+3. Click the Signing & Capabilities tab.
+4. For Signing Certificate, choose Sign to Run Locally. (Leave Team set to None.)
+5. Repeat steps 3 and 4 for the Sea Creator Extension target.
+
+## See Also
+
+### New extensions
+
+- [Creating a Safari web extension](creating-a-safari-web-extension.md) — Build a Safari web extension in Xcode.
+- [Building and testing a Safari web extension](building-and-testing-a-safari-web-extension.md) — Get started with Safari web extensions by creating one from the ground up, using any code editor.
+- [Modernizing Safari Web Extensions](modernizing-safari-web-extensions.md) — Learn about enhancements to Safari Web Extensions.

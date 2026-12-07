@@ -1,0 +1,24 @@
+---
+title: "addObserver(_:)"
+path: /documentation/localauthentication/laenvironment/addobserver(_:)
+url: https://developer.apple.com/documentation/localauthentication/laenvironment/addobserver(_:)
+kind: method
+module: Local Authentication
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, visionOS 2.0+, watchOS 11.0+"
+---
+
+# addObserver(_:)
+
+*Instance Method*
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, visionOS 2.0+, watchOS 11.0+
+
+```swift
+func addObserver(_ observer: any LAEnvironment.Observer)
+```
+
+## Discussion
+
+Adds observer to monitor changes of the environment.
+
+The observer will be held weakly so its instance should be kept alive by the caller.

@@ -1,0 +1,27 @@
+---
+title: "mType"
+path: /documentation/coreaudiotypes/audioclassdescription/mtype
+url: https://developer.apple.com/documentation/coreaudiotypes/audioclassdescription/mtype
+kind: property
+module: Core Audio Types
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.2+, tvOS 9.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# mType
+
+*Instance Property*
+
+A four character code that a manufacturer defines for a codec type.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.2+, tvOS 9.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+var mType: OSType
+```
+
+## See Also
+
+### Accessing the Data
+
+- [`mSubType`](msubtype.md) — A four character code that a manufacturer defines for a codec subtype.
+- [`mManufacturer`](mmanufacturer.md) — A four character code that identifies a codec manufacturer.

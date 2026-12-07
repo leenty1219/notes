@@ -1,0 +1,104 @@
+---
+title: "NetService"
+path: /documentation/foundation/netservice
+url: https://developer.apple.com/documentation/foundation/netservice
+kind: class
+module: Foundation
+platforms: "iOS 2.0+ (deprecated 27.2), iPadOS 2.0+ (deprecated 27.2), Mac Catalyst 13.1+ (deprecated 27.2), macOS 10.2+ (deprecated 27.2), tvOS 9.0+ (deprecated 27.2), visionOS 1.0+ (deprecated 27.2)"
+---
+
+# NetService
+
+*Class*
+
+A network service that broadcasts its availability using multicast DNS.
+
+**Availability:** iOS 2.0+ (deprecated 27.2), iPadOS 2.0+ (deprecated 27.2), Mac Catalyst 13.1+ (deprecated 27.2), macOS 10.2+ (deprecated 27.2), tvOS 9.0+ (deprecated 27.2), visionOS 1.0+ (deprecated 27.2)
+
+```swift
+class NetService
+```
+
+## Overview
+
+The [`NetService`](netservice.md) class represents a network service, either one your application publishes or is a client of. This class and the [`NetServiceBrowser`](netservicebrowser.md) class use multicast DNS to convey information about network services to and from your application. The API of [`NetService`](netservice.md) provides a convenient way to publish the services offered by your application and to resolve the socket address for a service.
+
+The types of services you access using [`NetService`](netservice.md) are the same types that you access directly using BSD sockets. HTTP and FTP are two services commonly provided by systems. (For a list of common services and the ports used by those services, see the file `/etc/services`.) Applications can also define their own custom services to provide specific data to clients.
+
+You can use the [`NetService`](netservice.md) class as either a publisher of a service or a client of a service. If your application publishes a service, your code must acquire a port and prepare a socket to communicate with clients. Once your socket is ready, you use the [`NetService`](netservice.md) class to notify clients that your service is ready. If your application is the client of a network service, you can either create an [`NetService`](netservice.md) object directly (if you know the exact host and port information) or use an [`NetServiceBrowser`](netservicebrowser.md) object to browse for services.
+
+To publish a service, initialize your [`NetService`](netservice.md) object with the service name, domain, type, and port information. All of this information must be valid for the socket created by your application. Once initialized, call the [`publish()`](netservice/publish().md) method to broadcast your service information to the network.
+
+When connecting to a service, use the [`NetServiceBrowser`](netservicebrowser.md) class to locate the service on the network and obtain the corresponding [`NetService`](netservice.md) object. Once you have the object, call the [`resolve(withTimeout:)`](netservice/resolve(withtimeout_)~c2a3ac.md) method to verify that the service is available and ready for your application. If it is, the [`addresses`](netservice/addresses.md) property provides the socket information you can use to connect to the service.
+
+The methods of [`NetService`](netservice.md) operate asynchronously so your application is not impacted by the speed of the network. All information about a service is returned to your application through the [`NetService`](netservice.md) object’s delegate. You must provide a delegate object to respond to messages and to handle errors appropriately.
+
+## Topics
+
+### Creating Network Services
+
+- [`init(domain:type:name:)`](netservice/init(domain_type_name_)~937269.md) — Returns the receiver, initialized as a network service of a given type and sets the initial host information. *(deprecated)*
+- [`init(domain:type:name:port:)`](netservice/init(domain_type_name_port_)~d0ac98.md) — Initializes the receiver for publishing a network service of type `type` at the socket location specified by `domain`, `name`, and `port`. *(deprecated)*
+
+### Configuring Network Services
+
+- [`data(fromTXTRecord:)`](netservice/data(fromtxtrecord_)~b9ade0.md) — Returns an `NSData` object representing a TXT record formed from a given dictionary. *(deprecated)*
+- [`dictionary(fromTXTRecord:)`](netservice/dictionary(fromtxtrecord_)~0b59c7.md) — Returns a dictionary representing a TXT record given as an `NSData` object. *(deprecated)*
+- [`addresses`](netservice/addresses.md) — A read-only array containing `NSData` objects, each of which contains a socket address for the service. *(deprecated)*
+- [`domain`](netservice/domain.md) — A string containing the domain for this service. *(deprecated)*
+- [`includesPeerToPeer`](netservice/includespeertopeer.md) — Specifies whether to also publish, resolve, or monitor this service over peer-to-peer Bluetooth and Wi-Fi, if available. *(deprecated)*
+- [`getInputStream(_:outputStream:)`](netservice/getinputstream(__outputstream_)~d1fc6e.md) — Creates a pair of input and output streams for the receiver and returns a Boolean value that indicates whether they were retrieved successfully. *(deprecated)*
+- [`name`](netservice/name.md) — A string containing the name of this service. *(deprecated)*
+- [`type`](netservice/type.md) — The type of the published service. *(deprecated)*
+- [`txtRecordData()`](netservice/txtrecorddata().md) — Returns the TXT record for the receiver. *(deprecated)*
+- [`setTXTRecord(_:)`](netservice/settxtrecord(__)~001ea4.md) — Sets the TXT record for the receiver, and returns a Boolean value that indicates whether the operation was successful. *(deprecated)*
+- [`delegate`](netservice/delegate.md) — The delegate for the receiver. *(deprecated)*
+
+### Managing Run Loops
+
+- [`schedule(in:forMode:)`](netservice/schedule(in_formode_)~49b145.md) — Adds the service to the specified run loop. *(deprecated)*
+- [`remove(from:forMode:)`](netservice/remove(from_formode_)~0223a3.md) — Removes the service from the given run loop for a given mode. *(deprecated)*
+
+### Using Network Services
+
+- [`publish()`](netservice/publish().md) — Attempts to advertise the receiver’s on the network. *(deprecated)*
+- [`publish(options:)`](netservice/publish(options_)~d21358.md) — Attempts to advertise the receiver on the network, with the given options. *(deprecated)*
+- [`resolve()`](netservice/resolve().md) — Starts a resolve process for the service. *(deprecated)*
+- [`resolve(withTimeout:)`](netservice/resolve(withtimeout_)~c2a3ac.md) — Starts a resolve process of a finite duration for the service. *(deprecated)*
+- [`port`](netservice/port.md) — The port on which the service is listening for connections. *(deprecated)*
+- [`startMonitoring()`](netservice/startmonitoring().md) — Starts the monitoring of TXT-record updates for the receiver. *(deprecated)*
+- [`stop()`](netservice/stop().md) — Halts a currently running attempt to publish or resolve a service. *(deprecated)*
+- [`stopMonitoring()`](netservice/stopmonitoring().md) — Stops the monitoring of TXT-record updates for the receiver. *(deprecated)*
+
+### Obtaining the DNS Hostname
+
+- [`hostName`](netservice/hostname.md) — A string containing the DNS hostname for this service. *(deprecated)*
+
+### Constants
+
+- [NSNetServices Errors](nsnetservices-errors.md) — If an error occurs, the delegate error-handling methods return a dictionary with the following keys.
+- [`NetService.ErrorCode`](netservice/errorcode-swift.enum.md) — These constants identify errors that can occur when accessing net services.
+- [`NetService.Options`](netservice/options.md) — These constants specify options for a network service.
+
+## Relationships
+
+### Inherits From
+
+- [`NSObject`](../objectivec/nsobject-swift.class.md) — The root class of most Objective-C class hierarchies, from which subclasses inherit a basic interface to the runtime system and the ability to behave as Objective-C objects.
+
+### Conforms To
+
+- [`CVarArg`](../swift/cvararg.md) — A type whose instances can be encoded, and appropriately passed, as elements of a C `va_list`.
+- [`CustomDebugStringConvertible`](../swift/customdebugstringconvertible.md) — A type with a customized textual representation suitable for debugging purposes.
+- [`CustomStringConvertible`](../swift/customstringconvertible.md) — A type with a customized textual representation.
+- [`Equatable`](../swift/equatable.md) — A type that can be compared for value equality.
+- [`Hashable`](../swift/hashable.md) — A type that can be hashed into a `Hasher` to produce an integer hash value.
+- [`NSObjectProtocol`](../objectivec/nsobjectprotocol.md) — The group of methods that are fundamental to all Objective-C objects.
+
+## See Also
+
+### Local Network Services
+
+- [`NetServiceDelegate`](netservicedelegate.md) — The interface a net service uses to inform its delegate about the state of the service it offers.
+- [`NSBonjourServices`](../bundleresources/information-property-list/nsbonjourservices.md) — Bonjour service types browsed by the app.
+- [`NSLocalNetworkUsageDescription`](../bundleresources/information-property-list/nslocalnetworkusagedescription.md) — A message that tells people why the app is requesting access to the local network.

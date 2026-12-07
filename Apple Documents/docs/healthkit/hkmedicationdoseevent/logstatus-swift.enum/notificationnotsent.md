@@ -1,0 +1,24 @@
+---
+title: "HKMedicationDoseEvent.LogStatus.notificationNotSent"
+path: /documentation/healthkit/hkmedicationdoseevent/logstatus-swift.enum/notificationnotsent
+url: https://developer.apple.com/documentation/healthkit/hkmedicationdoseevent/logstatus-swift.enum/notificationnotsent
+kind: case
+module: HealthKit
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# HKMedicationDoseEvent.LogStatus.notificationNotSent
+
+*Case*
+
+The system assigns this status when it fails to deliver a scheduled medication notification.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+case notificationNotSent
+```
+
+## Discussion
+
+The system can generate this status because of a person’s notification restrictions or issues with notification delivery.

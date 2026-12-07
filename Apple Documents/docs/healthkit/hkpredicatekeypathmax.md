@@ -1,0 +1,35 @@
+---
+title: "HKPredicateKeyPathMax"
+path: /documentation/healthkit/hkpredicatekeypathmax
+url: https://developer.apple.com/documentation/healthkit/hkpredicatekeypathmax
+kind: var
+module: HealthKit
+platforms: "iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 6.0+"
+---
+
+# HKPredicateKeyPathMax
+
+*Global Variable*
+
+The key path for the sample’s maximum quantity.
+
+**Availability:** iOS 13.0+, iPadOS 13.0+, Mac Catalyst 13.0+, macOS 13.0+, visionOS 1.0+, watchOS 6.0+
+
+```swift
+let HKPredicateKeyPathMax: String
+```
+
+## Discussion
+
+Use this constant whenever you want to include a sample’s quantity in a predicate format string. Add a `%K` placeholder to the format string, and then pass this constant as an argument.
+
+## See Also
+
+### Specifying Predicate Key Paths
+
+- [`HKPredicateKeyPathMin`](hkpredicatekeypathmin.md) — The key path for the sample’s minimum quantity.
+- [`HKPredicateKeyPathAverage`](hkpredicatekeypathaverage.md) — The key path for the sample’s average quantity.
+- [`HKPredicateKeyPathMostRecent`](hkpredicatekeypathmostrecent.md) — The key path for the sample’s most recent quantity.
+- [`HKPredicateKeyPathMostRecentStartDate`](hkpredicatekeypathmostrecentstartdate.md) — The key path for the start date of the sample’s most recent quantity.
+- [`HKPredicateKeyPathMostRecentEndDate`](hkpredicatekeypathmostrecentenddate.md) — The key path for the end date of the sample’s most recent quantity.
+- [`HKPredicateKeyPathMostRecentDuration`](hkpredicatekeypathmostrecentduration.md) — A key path for the duration of the sample’s most recent quantity.

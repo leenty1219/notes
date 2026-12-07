@@ -1,0 +1,24 @@
+---
+title: "dateAddedToShare"
+path: /documentation/cloudkit/ckshare/participant/dateaddedtoshare
+url: https://developer.apple.com/documentation/cloudkit/ckshare/participant/dateaddedtoshare
+kind: property
+module: CloudKit
+platforms: "iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+"
+---
+
+# dateAddedToShare
+
+*Instance Property*
+
+The date and time when an originator or administrator added this participant to the share.
+
+**Availability:** iOS 26.0+, iPadOS 26.0+, Mac Catalyst 26.0+, macOS 26.0+, tvOS 26.0+, visionOS 26.0+, watchOS 26.0+
+
+```swift
+var dateAddedToShare: Date? { get }
+```
+
+## Discussion
+
+CloudKit sets this timestamp when the share is successfully saved to the server.

@@ -1,0 +1,37 @@
+---
+title: "init(data:)"
+path: /documentation/foundation/nsdata/init(data:)
+url: https://developer.apple.com/documentation/foundation/nsdata/init(data:)
+kind: init
+module: Foundation
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# init(data:)
+
+*Initializer*
+
+Initializes a data object with the contents of another data object.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.0+, macOS 10.0+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+init(data: Data)
+```
+
+## Parameters
+
+- `data`: A data object.
+
+## Return Value
+
+A data object initialized with the contents `data`.
+
+## See Also
+
+### Creating Data
+
+- [`init(bytes:length:)`](init(bytes_length_)~dc9026.md) — Initializes a data object filled with a given number of bytes copied from a given buffer.
+- [`init(bytesNoCopy:length:)`](init(bytesnocopy_length_)~bcd3a9.md) — Initializes a data object filled with a given number of bytes of data from a given buffer.
+- [`init(bytesNoCopy:length:deallocator:)`](init(bytesnocopy_length_deallocator_)~c2e8cd.md) — Initializes a data object filled with a given number of bytes of data from a given buffer, with a custom deallocator block.
+- [`init(bytesNoCopy:length:freeWhenDone:)`](init(bytesnocopy_length_freewhendone_)~4a65e5.md) — Initializes a newly allocated data object by adding the given number of bytes from the given buffer.

@@ -1,0 +1,28 @@
+---
+title: "init(description:default:displayStyle:requestValueDialog:inputConnectionBehavior:)"
+path: /documentation/appintents/intentparameter/init(description:default:displaystyle:requestvaluedialog:inputconnectionbehavior:)
+url: https://developer.apple.com/documentation/appintents/intentparameter/init(description:default:displaystyle:requestvaluedialog:inputconnectionbehavior:)
+kind: init
+module: App Intents
+platforms: "iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+"
+---
+
+# init(description:default:displayStyle:requestValueDialog:inputConnectionBehavior:)
+
+*Initializer*
+
+Creates an app intent parameter.
+
+**Availability:** iOS 18.0+, iPadOS 18.0+, Mac Catalyst 18.0+, macOS 15.0+, tvOS 18.0+, visionOS 2.0+, watchOS 11.0+
+
+```swift
+convenience init(description: LocalizedStringResource? = nil, default defaultValue: Value.UnwrappedType? = nil, displayStyle: IntentParameter<Value>.PlacemarkDisplayStyle = .name, requestValueDialog: IntentDialog? = nil, inputConnectionBehavior: InputConnectionBehavior = .default)
+```
+
+## Parameters
+
+- `description`: Additional details about this parameter.
+- `defaultValue`: The default value for this parameter. People can specify a different value.
+- `displayStyle`: The component of a selected location to display, such as a city or street address.
+- `requestValueDialog`: A prompt that asks a person to provide the parameter value.
+- `inputConnectionBehavior`: An enum that indicates how this parameter receives the output from a preceding app intent.

@@ -1,0 +1,26 @@
+---
+title: "translation"
+path: /documentation/foundation/attributescopes/translation
+url: https://developer.apple.com/documentation/foundation/attributescopes/translation
+kind: property
+module: Foundation
+platforms: "iOS 26.4+, iPadOS 26.4+, Mac Catalyst 26.4+, macOS 26.4+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# translation
+
+*Instance Property*
+
+Provides access to translation-related attributes.
+
+**Availability:** iOS 26.4+, iPadOS 26.4+, Mac Catalyst 26.4+, macOS 26.4+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+var translation: AttributeScopes.TranslationAttributes.Type { get }
+```
+
+## See Also
+
+### Translation-Defined Attributes
+
+- [`AttributeScopes.TranslationAttributes`](translationattributes.md) — A scope that defines translation-specific properties on attributed strings.

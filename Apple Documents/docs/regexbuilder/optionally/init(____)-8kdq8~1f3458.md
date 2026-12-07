@@ -1,0 +1,25 @@
+---
+title: "init(_:_:)"
+path: /documentation/regexbuilder/optionally/init(_:_:)-8kdq8
+url: https://developer.apple.com/documentation/regexbuilder/optionally/init(_:_:)-8kdq8
+kind: init
+module: RegexBuilder
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# init(_:_:)
+
+*Initializer*
+
+Creates a regex component that matches the given component zero or one times.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+init(_ behavior: RegexRepetitionBehavior? = nil, @RegexComponentBuilder _ componentBuilder: () -> some RegexComponent) where Output == Substring
+```
+
+## Parameters
+
+- `behavior`: The repetition behavior to use when repeating `component` in the match. If `behavior` is `nil`, the default repetition behavior is used, which can be changed from `eager` by calling `repetitionBehavior(_:)` on the resulting `Regex`.
+- `componentBuilder`: A builder closure that generates a regex component.

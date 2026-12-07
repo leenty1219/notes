@@ -1,0 +1,29 @@
+---
+title: "amperes"
+path: /documentation/foundation/unitelectriccurrent/amperes
+url: https://developer.apple.com/documentation/foundation/unitelectriccurrent/amperes
+kind: property
+module: Foundation
+platforms: "iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.1+, macOS 10.12+, tvOS 10.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# amperes
+
+*Type Property*
+
+The amperes unit of electric current.
+
+**Availability:** iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.1+, macOS 10.12+, tvOS 10.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+@NSCopying class var amperes: UnitElectricCurrent { get }
+```
+
+## See Also
+
+### Accessing Predefined Units
+
+- [`megaamperes`](megaamperes.md) — The megaamperes unit of electric current.
+- [`kiloamperes`](kiloamperes.md) — The kiloamperes unit of electric current.
+- [`milliamperes`](milliamperes.md) — The milliamperes unit of electric current.
+- [`microamperes`](microamperes.md) — The microamperes unit of electric current.

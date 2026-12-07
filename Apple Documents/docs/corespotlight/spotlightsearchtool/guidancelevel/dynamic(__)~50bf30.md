@@ -1,0 +1,35 @@
+---
+title: "SpotlightSearchTool.GuidanceLevel.dynamic(_:)"
+path: /documentation/corespotlight/spotlightsearchtool/guidancelevel/dynamic(_:)
+url: https://developer.apple.com/documentation/corespotlight/spotlightsearchtool/guidancelevel/dynamic(_:)
+kind: case
+module: CoreSpotlight
+platforms: "iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+"
+---
+
+# SpotlightSearchTool.GuidanceLevel.dynamic(_:)
+
+*Case*
+
+An option to search using only the specified techniques.
+
+**Availability:** iOS 27.0+, iPadOS 27.0+, Mac Catalyst 27.0+, macOS 27.0+, visionOS 27.0+
+
+```swift
+case dynamic(SpotlightSearchTool.GuidanceProfile)
+```
+
+## Mentioned in
+
+- [Making your indexed content available to Foundation Models](../../making-your-indexed-content-available-to-foundation-models.md)
+
+## Discussion
+
+Choose this option to specify the subset of search techniques to use on your content. The [`SpotlightSearchTool.GuidanceProfile`](../guidanceprofile.md) structure you specify contains properties with the available search techniques. Enable the ones that apply to your app’s content and disable any that don’t apply. For example, if you want to perform only literal searches on strings, enable the [`textMatch`](../guidanceprofile/textmatch.md) property and disable the [`similarityMatch`](../guidanceprofile/similaritymatch.md) property.
+
+## See Also
+
+### Getting the guidance levels
+
+- [`SpotlightSearchTool.GuidanceLevel.complete`](complete.md) — An option to use all available search techniques.
+- [`SpotlightSearchTool.GuidanceLevel.focused(_:)`](focused(__)~d2f584.md) — An option to search only specific types of content.

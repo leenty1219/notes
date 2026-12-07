@@ -1,0 +1,28 @@
+---
+title: "data"
+path: /documentation/foundation/cachedurlresponse/data
+url: https://developer.apple.com/documentation/foundation/cachedurlresponse/data
+kind: property
+module: Foundation
+platforms: "iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.1+, macOS 10.2+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# data
+
+*Instance Property*
+
+The cached response’s data.
+
+**Availability:** iOS 2.0+, iPadOS 2.0+, Mac Catalyst 13.1+, macOS 10.2+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+var data: Data { get }
+```
+
+## See Also
+
+### Getting cached URL response properties
+
+- [`response`](response.md) — The URL response object associated with the instance.
+- [`storagePolicy`](storagepolicy.md) — The cached response’s storage policy.
+- [`userInfo`](userinfo.md) — The cached response’s user info dictionary.

@@ -1,0 +1,24 @@
+---
+title: "makeInvocationEncoder()"
+path: /documentation/distributed/distributedactorsystem/makeinvocationencoder()
+url: https://developer.apple.com/documentation/distributed/distributedactorsystem/makeinvocationencoder()
+kind: method
+module: Distributed
+platforms: "iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+"
+---
+
+# makeInvocationEncoder()
+
+*Instance Method*
+
+Invoked by the Swift runtime when a distributed remote call is about to be made.
+
+**Availability:** iOS 16.0+, iPadOS 16.0+, Mac Catalyst 16.0+, macOS 13.0+, tvOS 16.0+, visionOS, watchOS 9.0+
+
+```swift
+func makeInvocationEncoder() -> Self.InvocationEncoder
+```
+
+## Discussion
+
+The returned `DistributedTargetInvocation` will be populated with all arguments, generic substitutions, and specific error and return types that are associated with this specific invocation.

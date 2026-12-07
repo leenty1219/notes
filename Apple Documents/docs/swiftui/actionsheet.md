@@ -1,0 +1,78 @@
+---
+title: "ActionSheet"
+path: /documentation/swiftui/actionsheet
+url: https://developer.apple.com/documentation/swiftui/actionsheet
+kind: struct
+module: SwiftUI
+platforms: "iOS 13.0+ (deprecated 27.2), iPadOS 13.0+ (deprecated 27.2), Mac Catalyst 13.0+ (deprecated 27.2), tvOS 13.0+ (deprecated 27.2), visionOS 1.0+ (deprecated 27.2), watchOS 6.0+ (deprecated 27.2)"
+---
+
+# ActionSheet
+
+*Structure*
+
+A representation of an action sheet presentation.
+
+**Availability:** iOS 13.0+ (deprecated 27.2), iPadOS 13.0+ (deprecated 27.2), Mac Catalyst 13.0+ (deprecated 27.2), tvOS 13.0+ (deprecated 27.2), visionOS 1.0+ (deprecated 27.2), watchOS 6.0+ (deprecated 27.2)
+
+```swift
+struct ActionSheet
+```
+
+## Overview
+
+Use an action sheet when you want the user to make a choice between two or more options, in response to their own action. If you want the user to act in response to the state of the app or the system, rather than a user action, use an [`Alert`](alert.md) instead.
+
+You show an action sheet by using the [`actionSheet(isPresented:content:)`](view/actionsheet(ispresented_content_)~b6179c.md) view modifier to create an action sheet, which then appears whenever the bound `isPresented` value is `true`. The `content` closure you provide to this modifier produces a customized instance of the `ActionSheet` type. To supply the options, create instances of [`ActionSheet.Button`](actionsheet/button.md) to distinguish between ordinary options, destructive options, and cancellation of the user’s original action.
+
+The action sheet handles its dismissal by setting the bound `isPresented` value back to `false` when the user taps a button in the action sheet.
+
+The following example creates an action sheet with three options: a Cancel button, a destructive button, and a default button. The second and third of these call methods are named `overwriteWorkout` and `appendWorkout`, respectively.
+
+```swift
+@State private var showActionSheet = false
+var body: some View {
+    Button("Tap to show action sheet") {
+        showActionSheet = true
+    }
+    .actionSheet(isPresented: $showActionSheet) {
+        ActionSheet(title: Text("Resume Workout Recording"),
+                    message: Text("Choose a destination for workout data"),
+                    buttons: [
+                        .cancel(),
+                        .destructive(
+                            Text("Overwrite Current Workout"),
+                            action: overwriteWorkout
+                        ),
+                        .default(
+                            Text("Append to Current Workout"),
+                            action: appendWorkout
+                        )
+                    ]
+        )
+    }
+}
+```
+
+The system may interpret the order of items as they appear in the `buttons` array to accommodate platform conventions. In this example, the Cancel button is the first member of the array, but the action sheet puts it in its standard position at the bottom of the sheet.
+
+![An action sheet with the title Resume Workout Recording in bold text and the message Choose a destination for workout data in smaller text. Below the text, three buttons: a destructive Overwrite Current Workout button in red, a default-styled Overwrite Current Workout button, and a Cancel button, farther below and set off in its own button group.](https://developer.apple.com/images/com.apple.SwiftUI/SwiftUI-ActionSheet-cancel-and-destructive@2x.png)
+
+## Topics
+
+### Creating an action sheet
+
+- [`init(title:message:buttons:)`](actionsheet/init(title_message_buttons_)~836590.md) — Creates an action sheet with the provided buttons. *(deprecated)*
+
+### Specifying the button type
+
+- [`ActionSheet.Button`](actionsheet/button.md) — A button representing an operation of an action sheet presentation. *(deprecated)*
+
+## See Also
+
+### Deprecated
+
+- [`Alert`](alert.md) — A representation of an alert presentation. *(deprecated)*
+- [`fileExporter(isPresented:document:contentType:defaultFilename:onCompletion:)`](view/fileexporter(ispresented_document_contenttype_defaultfilename_oncompletion_)~5b9cec.md) — Presents a system dialog for exporting a document that’s stored in a value type, like a structure, to a file on disk. *(deprecated)*
+- [`fileExporter(isPresented:documents:contentType:onCompletion:)`](view/fileexporter(ispresented_documents_contenttype_oncompletion_)~2b3855.md) — Presents a system dialog for exporting a collection of value type documents to files on disk. *(deprecated)*
+- [`fileExporter(isPresented:document:contentTypes:defaultFilename:onCompletion:onCancellation:)`](view/fileexporter(ispresented_document_contenttypes_defaultfilename_oncompletion_oncancellation_)~d6d852.md) — Presents a system dialog for allowing the user to export a `FileDocument` to a file on disk. *(deprecated)*

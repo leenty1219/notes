@@ -1,0 +1,43 @@
+---
+title: "formatOptions"
+path: /documentation/foundation/iso8601dateformatter/formatoptions
+url: https://developer.apple.com/documentation/foundation/iso8601dateformatter/formatoptions
+kind: property
+module: Foundation
+platforms: "iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.1+, macOS 10.12+, tvOS 10.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# formatOptions
+
+*Instance Property*
+
+Options for generating and parsing ISO 8601 date representations. See [`ISO8601DateFormatter.Options`](options.md) for possible values.
+
+**Availability:** iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.1+, macOS 10.12+, tvOS 10.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+var formatOptions: ISO8601DateFormatter.Options { get set }
+```
+
+## Discussion
+
+The ISO 8601 specification allows for dates to be expressed in a variety of ways. You can configure the format used to parse and generate representations by specifying various combinations of format options.
+
+| Format | Example | Options |
+|---|---|---|
+| Date with dash separators | `2016-06-13` | [`withFullDate`](options/withfulldate.md), [`withDashSeparatorInDate`](options/withdashseparatorindate.md) |
+| [RFC 3339](https://www.ietf.org/rfc/rfc3339) Date and Time | `2016-06-13T16:00:00+00:00` | [`withInternetDateTime`](options/withinternetdatetime.md) |
+| Date and Time with space separator between date and time | `20160613 160000` | [`withFullDate`](options/withfulldate.md), [`withFullTime`](options/withfulltime.md), [`withSpaceBetweenDateAndTime`](options/withspacebetweendateandtime.md) |
+| Week of Year | `2016-W24` | [`withYear`](options/withyear.md), [`withWeekOfYear`](options/withweekofyear.md), [`withDashSeparatorInDate`](options/withdashseparatorindate.md) |
+| Week of Year with Ordinal Weekday | `2016-W24-1` | [`withYear`](options/withyear.md), [`withWeekOfYear`](options/withweekofyear.md), [`withDay`](options/withday.md), [`withDashSeparatorInDate`](options/withdashseparatorindate.md) |
+| Ordinal Day of Year | `2016-165` | [`withYear`](options/withyear.md), [`withDay`](options/withday.md), [`withDashSeparatorInDate`](options/withdashseparatorindate.md) |
+
+> **Important**
+>
+>  Resetting this property can incur a significant performance cost, as it may cause internal state to be regenerated.
+
+## See Also
+
+### Configuring the Formatter
+
+- [`timeZone`](timezone.md) — The time zone used to create and parse date representations. When unspecified, GMT is used.

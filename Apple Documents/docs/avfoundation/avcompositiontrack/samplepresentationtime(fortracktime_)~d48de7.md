@@ -1,0 +1,36 @@
+---
+title: "samplePresentationTime(forTrackTime:)"
+path: /documentation/avfoundation/avcompositiontrack/samplepresentationtime(fortracktime:)
+url: https://developer.apple.com/documentation/avfoundation/avcompositiontrack/samplepresentationtime(fortracktime:)
+kind: method
+module: AVFoundation
+platforms: "iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS"
+---
+
+# samplePresentationTime(forTrackTime:)
+
+*Instance Method*
+
+Maps the specified track time through the appropriate time mapping and returns the resulting sample presentation time.
+
+**Availability:** iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS
+
+```swift
+func samplePresentationTime(forTrackTime trackTime: CMTime) -> CMTime
+```
+
+## Parameters
+
+- `trackTime`: The track time for which to request the sample presentation time.
+
+## Return Value
+
+The sample presentation time corresponding to the specified time; otherwise [`invalid`](../../coremedia/cmtime/invalid.md) if the time is out of range.
+
+## See Also
+
+### Accessing temporal information
+
+- [`timeRange`](timerange.md) — The time range of the track within the overall timeline of the asset.
+- [`naturalTimeScale`](naturaltimescale.md) — The natural time scale of the media that a track references.
+- [`estimatedDataRate`](estimateddatarate.md) — The estimated data rate, in bits per second, of the media that the track references.

@@ -1,0 +1,39 @@
+---
+title: "getCookiesFor(_:completionHandler:)"
+path: /documentation/foundation/httpcookiestorage/getcookiesfor(_:completionhandler:)
+url: https://developer.apple.com/documentation/foundation/httpcookiestorage/getcookiesfor(_:completionhandler:)
+kind: method
+module: Foundation
+platforms: "iOS 8.0+, iPadOS 8.0+, Mac Catalyst 13.1+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+"
+---
+
+# getCookiesFor(_:completionHandler:)
+
+*Instance Method*
+
+Fetches cookies relevant to the specified task and passes them to the completion handler.
+
+**Availability:** iOS 8.0+, iPadOS 8.0+, Mac Catalyst 13.1+, macOS 10.10+, tvOS 9.0+, visionOS 1.0+, watchOS 2.0+
+
+```swift
+func getCookiesFor(_ task: URLSessionTask, completionHandler: @escaping @Sendable ([HTTPCookie]?) -> Void)
+```
+*Platforms: iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS*
+
+```swift
+func cookies(for task: URLSessionTask) async -> [HTTPCookie]?
+```
+*Platforms: iOS, iPadOS, Mac Catalyst, macOS, tvOS, visionOS, watchOS*
+
+## Parameters
+
+- `task`: The task performing a request. The cookie storage can use the URL and other properties of this task’s request to determine which cookies to fetch.
+- `completionHandler`: A completion handler that receives an array of cookies as its argument.
+
+## See Also
+
+### Retrieving cookies
+
+- [`cookies`](cookies.md) — The cookie storage’s cookies.
+- [`cookies(for:)`](cookies(for_)~55dbad.md) — Returns all the cookie storage’s cookies that are sent to a specified URL.
+- [`sortedCookies(using:)`](sortedcookies(using_)~8ced2f.md) — Returns all of the cookie storage’s cookies, sorted according to a given set of sort descriptors.

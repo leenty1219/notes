@@ -1,0 +1,28 @@
+---
+title: "userIdentityLookupInfos"
+path: /documentation/cloudkit/ckfetchshareparticipantsoperation/useridentitylookupinfos
+url: https://developer.apple.com/documentation/cloudkit/ckfetchshareparticipantsoperation/useridentitylookupinfos
+kind: property
+module: CloudKit
+platforms: "iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.1+, macOS 10.12+, tvOS 10.0+, visionOS 1.0+, watchOS 3.0+"
+---
+
+# userIdentityLookupInfos
+
+*Instance Property*
+
+The user data for the participants.
+
+**Availability:** iOS 10.0+, iPadOS 10.0+, Mac Catalyst 13.1+, macOS 10.12+, tvOS 10.0+, visionOS 1.0+, watchOS 3.0+
+
+```swift
+var userIdentityLookupInfos: [CKUserIdentity.LookupInfo]? { get set }
+```
+
+## Discussion
+
+Use this property to view or change the participants user data. If you intend to specify or change the value of this property, do so before you execute the operation or submit it to a queue.
+
+> **Note**
+>
+> If you don’t set [`userIdentityLookupInfos`](useridentitylookupinfos.md) prior to executing the operation, it returns immediately with no results.
