@@ -4,66 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "143ca640f106d435",
-        "type": "split",
+        "id": "70a2d5c512358e01",
+        "type": "tabs",
         "children": [
           {
-            "id": "70a2d5c512358e01",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "5607d06f62dba173",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "iOS/Swift/Combine.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Combine"
-                }
-              }
-            ]
-          },
-          {
-            "id": "d3481fdcdda111c9",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "5033b880e0bed000",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Codes/Sui/Sui.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Sui"
-                }
+            "id": "5607d06f62dba173",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "客服值班/官方手册/382 恢复误删的流水.md",
+                "mode": "source",
+                "source": false
               },
-              {
-                "id": "c1baefd2ed37fbbf",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Sui/工作内容.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "工作内容"
-                }
-              }
-            ],
-            "currentTab": 1
+              "icon": "lucide-file",
+              "title": "382 恢复误删的流水"
+            }
           }
-        ],
-        "direction": "horizontal"
+        ]
       }
     ],
     "direction": "vertical"
@@ -97,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "贝",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -118,7 +76,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -186,9 +145,9 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Sui/工作内容.md",
-                "followCursor": false,
-                "showSearch": false,
+                "file": "客服值班/官方手册/382 恢复误删的流水.md",
+                "followCursor": true,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
@@ -213,43 +172,44 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "c1baefd2ed37fbbf",
+  "active": "6e6e7ff60785cffa",
   "lastOpenFiles": [
-    "feidee/test/pi-obsidian-memory write test.md",
-    "feidee/test/index.md",
-    "feidee/test",
-    "feidee/index.md",
-    "feidee",
-    "iphone-duo",
-    "Codes/Sui/Sui.md",
-    "Codes/Swift/RxSwift.md",
-    "Codes/Swift/Moya.md",
-    "Codes/Objc/代码库.md",
-    "Codes/Objc/YYKit.md",
-    "Codes/Objc/Runtime.md",
-    "Codes/Swift",
-    "Codes/Sui",
-    "Codes/Objc",
-    "Codes",
-    "Go/Codes/Objc/代码库.md",
-    "Go/Codes/Objc/YYKit.md",
-    "Go/Codes/Objc/Runtime.md",
-    "Go/Codes/Objc",
-    "Go/Codes/Swift/RxSwift.md",
-    "Go/Codes/Swift/Moya.md",
-    "Go/Codes/Swift",
-    "Go/Codes/Sui/Sui.md",
-    "Go/Codes/Sui",
-    "Sui/工作内容.md",
-    "Mac/Mac.md",
-    "iOS/Swift/Combine.md",
-    "iOS/Swift/SwiftUI.md",
-    "iOS/Swift/async&await.md",
-    "iOS/通用/FBPromise.md",
-    "iOS/通用/常用的库.md",
-    "iOS/通用/日期解析.md",
-    "iOS/通用/Carthage.md",
-    "iOS/通用/基础知识.md",
-    "逆向/frida/基础使用.md"
+    "feidee/git/ignored-files/Ignore any .derived-data-log file in git diffs and reports.md",
+    "feidee/archive/git/ignored-files/Ignore .derived-data-log-122YE3F3 in git diffs and reports.md",
+    "feidee/archive/git/ignored-files/index.md",
+    "feidee/archive/git/index.md",
+    "feidee/archive/git/ignored-files",
+    "feidee/archive/index.md",
+    "feidee/archive/git",
+    "feidee/archive",
+    "feidee/git/ignored-files/index.md",
+    "feidee/git/ignored-files/Ignore .derived-data-log-122YE3F3 in git diffs and reports.md",
+    "feidee/git/index.md",
+    "feidee/git/ignored-files",
+    "feidee/git",
+    "客服值班/官方手册/387 新建账本.md",
+    "未命名 1.base",
+    "客服值班/账号信息设置.md",
+    "客服值班/账号登录与退出.md",
+    "客服值班/手机号绑定与换绑.md",
+    "客服值班/客服值班知识库.md",
+    "未命名.base",
+    "客服值班/官方手册/457 支付宝网银导入 - 网页版.md",
+    "客服值班/官方手册/461 批量记账 - 网页版.md",
+    "客服值班/官方手册/459 AI 自动记账 - iOS 快捷指令.md",
+    "客服值班/官方手册/460 AI 自动记账 - 安卓.md",
+    "客服值班/官方手册/458 AI 图片语音识别.md",
+    "客服值班/官方手册/51 桌面小组件设置.md",
+    "客服值班/官方手册/47 查看账本与信息修改.md",
+    "客服值班/官方手册/39 鸿蒙智感握姿.md",
+    "客服值班/官方手册/官方手册全文目录.md",
+    "客服值班/官方手册/55 微信小程序.md",
+    "客服值班/官方手册/54 在电脑上使用.md",
+    "客服值班/官方手册/50 账本结转.md",
+    "客服值班/官方手册/48 删除账本与恢复账本.md",
+    "客服值班/官方手册",
+    "客服值班",
+    "未命名",
+    "Pasted image 20250918101237.png"
   ]
 }
